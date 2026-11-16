@@ -1,6 +1,6 @@
 # MealPilot
 
-Lokale Web-App für deinen HelloFresh-/Essens-Wochenplan. In der lokalen Entwicklung nutzt MealPilot JSON-Dateien unter `backend/data/`. Online kann dieselbe App auf Render laufen und ihre Daten in Supabase speichern.
+Web-App für deinen HelloFresh-/Essens-Wochenplan. In der lokalen Entwicklung nutzt MealPilot JSON-Dateien unter `backend/data/`. Online kann dieselbe App auf Railway laufen und ihre Daten in Neon Postgres speichern.
 
 ## Start
 
@@ -41,7 +41,7 @@ Beim ersten Start werden die Node-Abhängigkeiten installiert. Dafür brauchst d
 
 ## Daten
 
-Ohne Supabase-Environment-Variablen nutzt das Backend lokale Dateien:
+Ohne konfigurierte Online-Datenbank nutzt das Backend lokale Dateien:
 
 ```txt
 backend/data/recipes.json
@@ -51,7 +51,7 @@ backend/data/pantry.json
 backend/data/shoppingState.json
 ```
 
-Wenn `SUPABASE_URL` und `SUPABASE_SERVICE_ROLE_KEY` gesetzt sind, nutzt das Backend die Supabase-Tabelle `mealpilot_data`. Der Service Role Key bleibt ausschließlich im Backend/Render-Environment und darf nicht ins Frontend.
+Mit `DATABASE_URL` speichert das Backend in der Postgres-Tabelle `public.mealpilot_data`. Für bestehende Deployments unterstützt es auch Supabase über `SUPABASE_URL` und `SUPABASE_SERVICE_ROLE_KEY`, solange `DATABASE_URL` leer ist. Der Rezeptkatalog wird aus den Rezeptdateien im Repository gebaut. Verbindungsdaten bleiben ausschließlich im Backend-Environment.
 
 HelloFresh-Bilder werden standardmäßig als externe URLs gespeichert. Nur wenn `USE_LOCAL_IMAGE_DOWNLOAD=true` gesetzt ist, lädt das Backend importierte Bilder lokal nach `frontend/public/images/hellofresh/`.
 
@@ -66,35 +66,21 @@ Danach läuft das Express-Backend auf `http://localhost:3001` und liefert das ge
 
 Hinweis: Browser und mobile Homescreen-Verknüpfungen können App-Icons cachen. Nach Icon-Änderungen zum Testen ggf. die Homescreen-Verknüpfung löschen und neu hinzufügen oder den Browser-Cache leeren.
 
-## Online Hosting auf Railway + Supabase
+## Online-Hosting auf Railway mit Neon
 
-1. Supabase Projekt erstellen.
-2. In Supabase den SQL Editor öffnen.
-3. SQL aus `docs/supabase-schema.sql` ausführen.
-4. In Supabase die Project URL und den Service Role Key holen.
-5. Lokale Daten migrieren:
-
-```bash
-npm install --prefix backend
-npm run migrate --prefix backend
-```
-
-Dabei müssen `SUPABASE_URL` und `SUPABASE_SERVICE_ROLE_KEY` in deiner Shell gesetzt sein. Keine echten Keys in Dateien committen.
-
-6. GitHub Repo pushen.
-7. In Railway einen Service für dieses Repo erstellen.
-8. Railway Einstellungen:
+1. Ein Neon-Projekt anlegen. Für ein leeres Projekt `docs/postgres-schema.sql` im Neon SQL Editor ausführen. Für eine bestehende Supabase-Installation zuerst die [Migration](#bestehende-supabase-daten-migrieren) durchführen.
+2. In Railway einen Service für dieses Repo einrichten oder das bestehende Deployment verwenden.
+3. Die Build- und Startbefehle hinterlegen.
 
 ```txt
 Build Command: npm run build
 Start Command: npm start
 ```
 
-9. Render Environment Variables:
+4. Die Railway-Variablen setzen. Die Postgres-Verbindungszeichenfolge bleibt ein Secret. Für Neon TLS mit `sslmode=verify-full` verwenden.
 
 ```env
-SUPABASE_URL=<deine Supabase Project URL>
-SUPABASE_SERVICE_ROLE_KEY=<dein Service Role Key>
+DATABASE_URL=<Postgres-Verbindungszeichenfolge>
 NODE_ENV=production
 USE_LOCAL_IMAGE_DOWNLOAD=false
 MEALPILOT_ADMIN_PIN=
@@ -107,7 +93,7 @@ MEALPILOT_SESSION_SECRET=<langes-zufaelliges-secret>
 
 Mit `MEALPILOT_DEMO_ENABLED=true` und `MEALPILOT_DEMO_PATH` wird eine separate, nicht verlinkte Portfolio-Demo aktiviert. Die normale MealPilot-Anmeldung zeigt keinen Demo-Button. Der Portfolio-Link besteht aus der Railway-Domain und dem geheimen Pfad, beispielsweise `https://deine-app.up.railway.app/<geheimer-portfolio-pfad>`. Jeder Aufruf erstellt einen eigenen Demo-Bereich mit einem fertigen Wochenplan. Planen, Remixen, Einkauf, Verlauf, Einstellungen und Kochansicht funktionieren normal. Globale Rezeptimporte sind im Demo-Zugang gesperrt, damit Besucher den gemeinsamen Rezeptbestand nicht verändern. Demo-Sitzungen laufen nach 24 Stunden ab; ältere Demo-Daten werden automatisch bereinigt.
 
-Für mehrere PIN-Profile kann stattdessen `MEALPILOT_USERS_JSON` als Environment Variable beim Hoster gesetzt werden. Echte Werte gehören als Secret/Env-Var in Render oder den jeweiligen Hoster, nicht in committete Dateien und nicht ins Frontend.
+Für mehrere PIN-Profile kann stattdessen `MEALPILOT_USERS_JSON` als Environment Variable beim Hoster gesetzt werden. Echte Werte gehören als Secret in Railway.
 
 Format:
 
@@ -120,12 +106,29 @@ Format:
 
 Lokale Entwicklung kann weiterhin `backend/data/users.local.json` verwenden. Eine Vorlage mit Fake-PINs liegt in `backend/data/users.example.json`.
 
-Hinweise:
+## Bestehende Supabase-Daten migrieren
 
-- Railway-Instanzen und Deployments können neu gestartet werden.
-- Lokale Dateiänderungen auf Railway sind kein verlässlicher dauerhafter Speicher.
-- MealPilot speichert Online-Daten deshalb in Supabase.
-- Der Supabase Service Role Key darf niemals ins Frontend oder ins Repository.
+1. Falls Supabase pausiert ist, das Projekt reaktivieren. Die Anwendungsdaten liegen in `public.mealpilot_data`.
+2. Für den letzten Export den alten App-Server anhalten, damit während der Umstellung keine Änderungen mehr in Supabase geschrieben werden. Die bestehende PIN- und Sitzungskonfiguration in Railway für das neue Deployment beibehalten.
+3. `SUPABASE_DATABASE_URL` für die lokale Shell aus dem Supabase-Dialog **Connect** setzen. Bei einer IPv4-Verbindung den Session Pooler wählen. `DATABASE_URL` auf die neue Neon-Datenbank setzen. Die Befehle im Projektstamm ausführen.
+
+```bash
+npm install --prefix backend
+npm run migrate:neon --prefix backend -- export ../tmp/mealpilot-supabase.json
+npm run migrate:neon --prefix backend -- import ../tmp/mealpilot-supabase.json
+```
+
+Die Sicherung liegt im von Git ignorierten Verzeichnis `tmp/` und enthält private App-Daten. Das Exportkommando verlangt einen neuen Dateinamen. Der Import legt die Tabelle an, prüft jeden Inhalt und Zeitstempel und lehnt ein Ziel mit abweichenden Daten ab. Dieselbe Sicherung lässt sich erneut prüfen, indem der Importbefehl wiederholt wird.
+
+Falls der Zugang über **Connect** fehlt, kann dieselbe Sicherung im Supabase SQL Editor als JSON exportiert werden. Als Datei für den Import wird die Ergebnisliste dieser Abfrage verwendet.
+
+```sql
+select key, value::text as value, updated_at::text as updated_at
+from public.mealpilot_data
+order by key;
+```
+
+4. Nach dem erfolgreichen Vergleich `DATABASE_URL` im Railway-Service setzen und das neue Deployment starten. `/api/health` prüft die Verbindung zur neuen Tabelle. Anschließend den bisherigen Wochenplan, den Verlauf und die Häkchen in der App prüfen.
 
 ## Wichtig
 

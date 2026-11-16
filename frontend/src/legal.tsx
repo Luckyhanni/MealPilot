@@ -171,9 +171,10 @@ function PrivacyContent() {
       </section>
 
       <section>
-        <h2>3. App- und Nutzungsdaten in Supabase</h2>
+        <h2>3. App- und Nutzungsdaten in Neon Postgres</h2>
         <p>
-          Für die Online-Datenhaltung nutzt MealPilot Supabase. Abhängig von
+          Die Online-Daten von MealPilot werden in Neon Postgres in Frankfurt
+          gespeichert. Abhängig von
           der verwendeten Funktion können dort insbesondere Profilname und
           Profilkennung, Einstellungen, Wochenpläne, Rezept- und
           Planungsverlauf, Einkaufslistenstatus, Vorratsdaten sowie
@@ -189,14 +190,14 @@ function PrivacyContent() {
           DSGVO für den sicheren und zuverlässigen Betrieb.
         </p>
         <p>
-          Dienstanbieter ist Supabase, Inc., USA. Weitere Informationen
+          Dienstanbieter ist Databricks, Inc., USA. Weitere Informationen
           enthalten die{" "}
           <a
-            href="https://supabase.com/privacy"
+            href="https://www.databricks.com/legal/privacynotice"
             target="_blank"
             rel="noreferrer"
           >
-            Datenschutzhinweise von Supabase
+            Datenschutzhinweise von Databricks
           </a>
           .
         </p>
@@ -260,7 +261,7 @@ function PrivacyContent() {
       <section>
         <h2>7. Empfänger und Drittlandübermittlung</h2>
         <p>
-          Railway und Supabase verarbeiten Daten als technische Dienstleister.
+          Railway und Databricks verarbeiten Daten als technische Dienstleister.
           Beide Anbieter haben einen Sitz in den USA. Soweit Daten außerhalb
           des Europäischen Wirtschaftsraums verarbeitet werden, stützen die
           Anbieter die Übermittlung nach ihren Vertragsunterlagen insbesondere
@@ -279,11 +280,11 @@ function PrivacyContent() {
           </a>{" "}
           und das{" "}
           <a
-            href="https://supabase.com/legal/dpa"
+            href="https://www.databricks.com/legal/dpa"
             target="_blank"
             rel="noreferrer"
           >
-            Data Processing Addendum von Supabase
+            Data Processing Addendum von Databricks
           </a>
           .
         </p>

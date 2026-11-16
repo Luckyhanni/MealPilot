@@ -6,6 +6,7 @@ import crypto from "crypto";
 import { fileURLToPath } from "url";
 import { nanoid } from "nanoid";
 import { readStore, writeStore } from "./store.js";
+import { checkPostgresStore, isPostgresEnabled } from "./postgresStore.js";
 import {
   findIngredientPrice,
   resolveIngredientPrice,
@@ -32,6 +33,14 @@ const freshSpaetzleBaconSourceUrl =
 const app = express();
 const PORT = Number(process.env.PORT || 3001);
 const isProduction = process.env.NODE_ENV === "production";
+
+function asyncRoute(
+  handler: (...args: Parameters<express.RequestHandler>) => Promise<unknown>,
+): express.RequestHandler {
+  return (req, res, next) => {
+    void handler(req, res, next).catch(next);
+  };
+}
 
 app.use(cors());
 app.use(express.json({ limit: "3mb" }));
@@ -2416,9 +2425,18 @@ async function importHelloFreshData(recipe: Recipe) {
   return applyRecipeClassification(normalizeRecipeOverrides(next));
 }
 
-app.get("/api/health", (_req, res) => res.json({ ok: true }));
+app.get("/api/health", asyncRoute(async (_req, res) => {
+  if (isPostgresEnabled()) {
+    try {
+      await checkPostgresStore();
+    } catch {
+      return res.status(503).json({ ok: false });
+    }
+  }
+  return res.json({ ok: true });
+}));
 
-app.post("/api/auth/check-pin", async (req, res) => {
+app.post("/api/auth/check-pin", asyncRoute(async (req, res) => {
   const existingSession = requestSession(req);
   if (existingSession) {
     const user = await ensureUser(
@@ -2477,9 +2495,9 @@ app.post("/api/auth/check-pin", async (req, res) => {
     enabled: true,
     ok: false,
   });
-});
+}));
 
-app.post("/api/auth/demo/:accessPath", async (req, res) => {
+app.post("/api/auth/demo/:accessPath", asyncRoute(async (req, res) => {
   if (!demoEnabled() || !matchesDemoAccessPath(req.params.accessPath)) {
     return res.status(404).json({ error: "Demo-Zugang ist nicht aktiviert." });
   }
@@ -2503,9 +2521,9 @@ app.post("/api/auth/demo/:accessPath", async (req, res) => {
     user: publicUser(user),
     token: issueSession(user.id, "demo"),
   });
-});
+}));
 
-app.use("/api", async (req, res, next) => {
+app.use("/api", asyncRoute(async (req, res, next) => {
   const accounts = await readAccountConfig();
   const authRequired =
     accounts.length > 0 ||
@@ -2519,14 +2537,14 @@ app.use("/api", async (req, res, next) => {
   }
   requestSessions.set(req, session);
   next();
-});
+}));
 
-app.get("/api/users/current", async (req, res) => {
+app.get("/api/users/current", asyncRoute(async (req, res) => {
   const user = await ensureUser(currentUserId(req));
   res.json(publicUser(user));
-});
+}));
 
-app.get("/api/recipes", async (req, res) => {
+app.get("/api/recipes", asyncRoute(async (req, res) => {
   const all = (await readJson<Recipe[]>("recipes.json", [])).map(enrichRecipe);
 
   // Abwärtskompatibel: ohne limit/offset weiterhin das volle Array zurückgeben.
@@ -2591,7 +2609,7 @@ app.get("/api/recipes", async (req, res) => {
     hasMore: nextOffset < filtered.length,
     nextOffset,
   });
-});
+}));
 
 function parseShoppingListMode(value: unknown): ShoppingListMode {
   const mode = String(value || "package");
@@ -2605,7 +2623,7 @@ function parseMealprepFactor(value: unknown, mode: ShoppingListMode) {
   return fallback;
 }
 
-app.get("/api/recipes/:recipeId/shopping-list", async (req, res) => {
+app.get("/api/recipes/:recipeId/shopping-list", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const recipes = await readJson<Recipe[]>("recipes.json", []);
   const recipe = recipes.find((r) => r.id === req.params.recipeId);
@@ -2653,9 +2671,9 @@ app.get("/api/recipes/:recipeId/shopping-list", async (req, res) => {
     grouped: groupShoppingItems(items),
     items,
   });
-});
+}));
 
-app.post("/api/recipes/:recipeId/shopping-check", async (req, res) => {
+app.post("/api/recipes/:recipeId/shopping-check", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const { itemKey, checked } = req.body as {
     itemKey: string;
@@ -2672,18 +2690,18 @@ app.post("/api/recipes/:recipeId/shopping-check", async (req, res) => {
     Boolean(checked);
   await writeShoppingState(state);
   res.json({ ok: true });
-});
+}));
 
-app.get("/api/recipes/:id", async (req, res) => {
+app.get("/api/recipes/:id", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const recipes = await readJson<Recipe[]>("recipes.json", []);
   const recipe = recipes.find((r) => r.id === req.params.id);
   if (!recipe) return res.status(404).json({ error: "Rezept nicht gefunden." });
   await recordRecipeHistory(userId, recipe, "viewed");
   res.json(enrichRecipe(recipe));
-});
+}));
 
-app.post("/api/recipes/:id/import-source", async (req, res) => {
+app.post("/api/recipes/:id/import-source", asyncRoute(async (req, res) => {
   if (isDemoRequest(req)) {
     return res.status(403).json({
       error: "Rezeptimporte sind im Demo-Zugang nicht verfügbar.",
@@ -2706,9 +2724,9 @@ app.post("/api/recipes/:id/import-source", async (req, res) => {
           error instanceof Error ? error.message : "Import fehlgeschlagen.",
       });
   }
-});
+}));
 
-app.post("/api/recipes/import-all", async (req, res) => {
+app.post("/api/recipes/import-all", asyncRoute(async (req, res) => {
   if (isDemoRequest(req)) {
     return res.status(403).json({
       error: "Rezeptimporte sind im Demo-Zugang nicht verfügbar.",
@@ -2732,13 +2750,13 @@ app.post("/api/recipes/import-all", async (req, res) => {
     }
   }
   res.json({ imported, errors });
-});
+}));
 
-app.get("/api/settings", async (req, res) => {
+app.get("/api/settings", asyncRoute(async (req, res) => {
   res.json(await readSettingsForUser(currentUserId(req)));
-});
+}));
 
-app.patch("/api/settings", async (req, res) => {
+app.patch("/api/settings", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const current = await readSettingsForUser(userId);
   const body = req.body as Partial<Settings>;
@@ -2777,9 +2795,9 @@ app.patch("/api/settings", async (req, res) => {
   });
   await writeSettingsForUser(userId, next);
   res.json(next);
-});
+}));
 
-app.get("/api/history/recipes", async (req, res) => {
+app.get("/api/history/recipes", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const history = await readJson<SingleRecipeHistoryEntry[]>(
     "recipeHistory.json",
@@ -2788,9 +2806,9 @@ app.get("/api/history/recipes", async (req, res) => {
   res.json(
     history.filter((entry) => recipeHistoryEntryBelongsToUser(entry, userId)),
   );
-});
+}));
 
-app.post("/api/history/recipes", async (req, res) => {
+app.post("/api/history/recipes", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const { recipeId, action, viewedAt } = req.body as {
     recipeId?: string;
@@ -2809,14 +2827,14 @@ app.post("/api/history/recipes", async (req, res) => {
       : undefined;
   const entry = await recordRecipeHistory(userId, recipe, normalizedAction, timestamp);
   res.json(entry);
-});
+}));
 
-app.get("/api/history", async (req, res) => {
+app.get("/api/history", asyncRoute(async (req, res) => {
   const history = await readJson<HistoryEntry[]>("history.json", []);
   res.json(historyForUser(history, currentUserId(req)));
-});
+}));
 
-app.post("/api/history/:planId/activate", async (req, res) => {
+app.post("/api/history/:planId/activate", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const history = await readJson<HistoryEntry[]>("history.json", []);
   const entry = history.find(
@@ -2848,9 +2866,9 @@ app.post("/api/history/:planId/activate", async (req, res) => {
 
   await writeJson("history.json", prependHistoryForUser(history, activatedEntry, userId));
   res.json(enrichPlan(activatedPlan));
-});
+}));
 
-app.post("/api/plans/generate", async (req, res) => {
+app.post("/api/plans/generate", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const recipes = await readJson<Recipe[]>("recipes.json", []);
   const history = await readJson<HistoryEntry[]>("history.json", []);
@@ -2876,9 +2894,9 @@ app.post("/api/plans/generate", async (req, res) => {
   };
   await writeJson("history.json", prependHistoryForUser(history, entry, userId));
   res.json(enrichPlan(plan));
-});
+}));
 
-app.get("/api/plans/latest", async (req, res) => {
+app.get("/api/plans/latest", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const history = await readJson<HistoryEntry[]>("history.json", []);
   const latest = history.find(
@@ -2887,9 +2905,9 @@ app.get("/api/plans/latest", async (req, res) => {
   if (!latest?.plan)
     return res.status(404).json({ error: "Noch kein Wochenplan vorhanden." });
   res.json(enrichPlan(latest.plan));
-});
+}));
 
-app.post("/api/plans/:planId/remix", async (req, res) => {
+app.post("/api/plans/:planId/remix", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const { day, mealIndex } = req.body as { day: string; mealIndex: 1 | 2 };
   const recipes = await readJson<Recipe[]>("recipes.json", []);
@@ -2982,10 +3000,10 @@ app.post("/api/plans/:planId/remix", async (req, res) => {
   );
   await writeJson("history.json", history);
   res.json(enrichPlan(plan));
-});
+}));
 
 
-app.post("/api/plans/:planId/replace", async (req, res) => {
+app.post("/api/plans/:planId/replace", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const { day, mealIndex, recipeId } = req.body as {
     day: string;
@@ -3046,10 +3064,10 @@ app.post("/api/plans/:planId/replace", async (req, res) => {
   );
   await writeJson("history.json", history);
   res.json(enrichPlan(plan));
-});
+}));
 
 
-app.post("/api/plans/:planId/move-meal", async (req, res) => {
+app.post("/api/plans/:planId/move-meal", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const { fromDay, fromMealIndex, toDay, toMealIndex } = req.body as {
     fromDay: string;
@@ -3111,9 +3129,9 @@ app.post("/api/plans/:planId/move-meal", async (req, res) => {
 
   await writeJson("history.json", history);
   res.json(enrichPlan(plan));
-});
+}));
 
-app.get("/api/plans/:planId/shopping-list", async (req, res) => {
+app.get("/api/plans/:planId/shopping-list", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const history = await readJson<HistoryEntry[]>("history.json", []);
   const settings = await readSettingsForUser(userId);
@@ -3147,9 +3165,9 @@ app.get("/api/plans/:planId/shopping-list", async (req, res) => {
     pantryCatalog: pantryCatalogFromState(pantry),
     items,
   });
-});
+}));
 
-app.post("/api/plans/:planId/shopping-check", async (req, res) => {
+app.post("/api/plans/:planId/shopping-check", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const { range, itemKey, checked } = req.body as {
     range: ShoppingRange;
@@ -3164,13 +3182,13 @@ app.post("/api/plans/:planId/shopping-check", async (req, res) => {
     Boolean(checked);
   await writeShoppingState(state);
   res.json({ ok: true });
-});
+}));
 
-app.get("/api/pantry", async (req, res) => {
+app.get("/api/pantry", asyncRoute(async (req, res) => {
   res.json(await readPantryStateForUser(currentUserId(req)));
-});
+}));
 
-app.post("/api/pantry", async (req, res) => {
+app.post("/api/pantry", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const { itemKey, inPantry, name, category } = req.body as {
     itemKey: string;
@@ -3187,9 +3205,9 @@ app.post("/api/pantry", async (req, res) => {
   if (category) pantry.categories[itemKey] = category;
   await writePantryStateForUser(userId, pantry);
   res.json(pantry);
-});
+}));
 
-app.get("/api/plans/archive", async (req, res) => {
+app.get("/api/plans/archive", asyncRoute(async (req, res) => {
   const userId = currentUserId(req);
   const history = await readJson<HistoryEntry[]>("history.json", []);
   const archive = history
@@ -3214,7 +3232,15 @@ app.get("/api/plans/archive", async (req, res) => {
       recipeCount: entry.recipeIds.length,
     }));
   res.json(archive);
-});
+}));
+
+const handleApiError: express.ErrorRequestHandler = (error, req, res, next) => {
+  if (!req.path.startsWith("/api/") || res.headersSent) return next(error);
+  const status = error?.status === 400 || error?.status === 413 ? error.status : 500;
+  console.error(`MealPilot API-Anfrage fehlgeschlagen (${req.method}, ${status}).`);
+  res.status(status).json({ error: "Anfrage konnte nicht verarbeitet werden." });
+};
+app.use(handleApiError);
 
 if (isProduction) {
   app.use(express.static(frontendDistDir));

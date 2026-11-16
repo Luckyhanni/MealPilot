@@ -2,6 +2,11 @@ import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import fs from "fs/promises";
 import path from "path";
 import { fileURLToPath } from "url";
+import {
+  isPostgresEnabled,
+  readPostgresStore,
+  writePostgresStore,
+} from "./postgresStore.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -146,6 +151,11 @@ export async function readStore<T>(file: string, fallback: T): Promise<T> {
     return readLocalStore<T>(file, fallback);
   }
 
+  if (isPostgresEnabled()) {
+    const row = await readPostgresStore(storeKeyForFile(file));
+    return row ? (normalizeStoreValue(file, row.value) as T) : fallback;
+  }
+
   if (!isSupabaseEnabled()) {
     return readLocalStore<T>(file, fallback);
   }
@@ -177,6 +187,11 @@ export async function writeStore(file: string, value: unknown): Promise<void> {
   // use Supabase; recipes are rebuilt from committed recipe JSON files.
   if (file === "recipes.json") {
     await writeLocalStore(file, normalizedValue);
+    return;
+  }
+
+  if (isPostgresEnabled()) {
+    await writePostgresStore(storeKeyForFile(file), normalizedValue);
     return;
   }
 
