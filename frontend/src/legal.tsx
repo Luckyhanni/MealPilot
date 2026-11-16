@@ -119,7 +119,7 @@ function ImprintContent() {
 function PrivacyContent() {
   return (
     <>
-      <p className="eyebrow">Stand: 25. Juni 2026</p>
+      <p className="eyebrow">Stand: 16. November 2026</p>
       <h1>Datenschutzerklärung</h1>
 
       <section>
