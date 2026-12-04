@@ -2,6 +2,22 @@
 
 Web-App für deinen HelloFresh-/Essens-Wochenplan. In der lokalen Entwicklung nutzt MealPilot JSON-Dateien unter `backend/data/`. Online kann dieselbe App auf Railway laufen und ihre Daten in Neon Postgres speichern.
 
+## iPhone und iPad
+
+Das installierbare iOS-Projekt liegt in [`ios/MealPilot`](ios/MealPilot). Es öffnet `https://www.mealpilots.de/` in einem eingebetteten WebKit-Fenster und nutzt die vorhandene Anmeldung, Rezepte und Wochenpläne. Beim ersten Start ist eine eigene Anmeldung in der App nötig. Die App braucht eine Internetverbindung. Der Druckknopf in der Wochenübersicht öffnet den iOS-Druckdialog.
+
+Mit dem eingerichteten Windows-USB-Workflow und xtool in WSL kann die App direkt auf das per USB angeschlossene iPhone installiert werden. In PowerShell aus dem Repository ausführen
+
+```powershell
+Set-Location ios/MealPilot
+$route = wsl -d Ubuntu-24.04 --exec ip -4 route show default
+$gateway = ($route -split '\s+')[2]
+$socket = "USBMUXD_SOCKET_ADDRESS=${gateway}:27015"
+wsl -d Ubuntu-24.04 --exec env $socket xtool dev run --usb
+```
+
+Öffne anschließend **Meal Pilot** auf dem iPhone. Falls iOS beim ersten Start nach Vertrauen fragt, findest du dein Entwicklungsteam unter **Einstellungen → Allgemein → VPN & Geräteverwaltung**. Mit einem kostenlosen Personal Team erneuerst du die Installation nach Ablauf des Sieben-Tage-Profils mit demselben Befehl.
+
 ## Start
 
 1. ZIP entpacken.
