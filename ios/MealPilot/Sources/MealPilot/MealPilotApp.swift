@@ -4,7 +4,7 @@ import SwiftUI
 struct MealPilotApp: App {
     var body: some Scene {
         WindowGroup {
-            MealPilotWebView()
+            MealPilotShell()
         }
     }
 }

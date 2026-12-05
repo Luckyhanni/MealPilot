@@ -1,0 +1,137 @@
+@media screen {
+  html[data-mealpilot-ios] {
+    color-scheme: light;
+    background: #f5f8ef;
+  }
+
+  [data-mealpilot-ios] body {
+    min-height: 100dvh;
+    background: #f5f8ef;
+  }
+
+  [data-mealpilot-ios] .topbar {
+    min-height: 56px;
+    padding: 6px clamp(14px, 4vw, 36px);
+    border-bottom: 1px solid rgb(209 225 198 / 65%);
+    background: #f5f8ef;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  [data-mealpilot-ios] .header-user-menu {
+    min-height: 44px;
+  }
+
+  [data-mealpilot-ios] :is(.shopping-segmented, .recipe-tabs, .plan-day-tabs) {
+    background: rgb(255 255 255 / 79%);
+    border-color: rgb(209 225 198 / 75%);
+    box-shadow: 0 3px 14px rgb(23 53 31 / 7%);
+    -webkit-backdrop-filter: blur(12px) saturate(128%);
+    backdrop-filter: blur(12px) saturate(128%);
+  }
+
+  [data-mealpilot-ios] .plan-day-tabs {
+    grid-template-columns: repeat(7, minmax(44px, 1fr));
+    min-width: 0;
+    overflow-x: auto;
+  }
+
+  [data-mealpilot-ios] .plan-day-tab {
+    min-height: 44px;
+  }
+
+  [data-mealpilot-ios] :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea) {
+    font-size: max(16px, 1em);
+  }
+
+  [data-mealpilot-native-tabs] {
+    /* Clears the 62 pt native bar and its bottom margin. */
+    --mealpilot-tab-clearance: 76px;
+  }
+
+  [data-mealpilot-native-tabs] :is(.bottom-nav, .desktop-nav) {
+    display: none !important;
+  }
+
+  [data-mealpilot-native-tabs] .app:not(.view-print) {
+    padding-bottom: var(--mealpilot-tab-clearance);
+    overflow-x: clip;
+  }
+
+  [data-mealpilot-native-tabs] .app > main {
+    translate: var(--mealpilot-pan-offset, none);
+  }
+
+  [data-mealpilot-native-tabs] .app > :is(.page-wrap, .recipe-detail-wrap, .discover-page, .profile-page, .recipes-page, .plan-page, .shopping-page) {
+    padding-bottom: 20px;
+  }
+
+  [data-mealpilot-native-tabs] .app.view-home > .site-footer {
+    margin-bottom: 0;
+  }
+
+  [data-mealpilot-native-tabs] :is(.error, .loading) {
+    bottom: calc(var(--mealpilot-tab-clearance) + 10px);
+  }
+
+  @media (max-width: 900px) {
+    [data-mealpilot-native-tabs] .shopping-actions-bar {
+      bottom: var(--mealpilot-tab-clearance);
+    }
+  }
+
+  @media (prefers-reduced-transparency: reduce) {
+    [data-mealpilot-ios] :is(.shopping-segmented, .recipe-tabs, .plan-day-tabs) {
+      background: #fff;
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  html[data-mealpilot-transition] {
+    --mealpilot-slide-sign: 1;
+    --mealpilot-slide-in: 32px;
+    --mealpilot-slide-out: 18px;
+    --mealpilot-slide-time: 260ms;
+  }
+
+  html[data-mealpilot-transition="swipe"] {
+    --mealpilot-slide-in: 52%;
+    --mealpilot-slide-out: 34%;
+    --mealpilot-slide-time: 320ms;
+  }
+
+  html[data-mealpilot-direction="back"] {
+    --mealpilot-slide-sign: -1;
+  }
+
+  html[data-mealpilot-transition]::view-transition-group(root) {
+    animation-duration: var(--mealpilot-slide-time);
+  }
+
+  html[data-mealpilot-transition]::view-transition-old(root) {
+    animation: mealpilot-tab-out var(--mealpilot-slide-time) cubic-bezier(.22, .72, .24, 1) both;
+    mix-blend-mode: normal;
+  }
+
+  html[data-mealpilot-transition]::view-transition-new(root) {
+    animation: mealpilot-tab-in var(--mealpilot-slide-time) cubic-bezier(.22, .72, .24, 1) both;
+    mix-blend-mode: normal;
+  }
+
+  @keyframes mealpilot-tab-out {
+    to {
+      transform: translateX(calc(-1 * var(--mealpilot-slide-sign) * var(--mealpilot-slide-out)));
+      opacity: 0;
+    }
+  }
+
+  @keyframes mealpilot-tab-in {
+    from {
+      transform: translateX(calc(var(--mealpilot-slide-sign) * var(--mealpilot-slide-in)));
+      opacity: 0;
+    }
+  }
+}

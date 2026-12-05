@@ -6,17 +6,15 @@ Web-App für deinen HelloFresh-/Essens-Wochenplan. In der lokalen Entwicklung nu
 
 Das installierbare iOS-Projekt liegt in [`ios/MealPilot`](ios/MealPilot). Es öffnet `https://www.mealpilots.de/` in einem eingebetteten WebKit-Fenster und nutzt die vorhandene Anmeldung, Rezepte und Wochenpläne. Beim ersten Start ist eine eigene Anmeldung in der App nötig. Die App braucht eine Internetverbindung. Der Druckknopf in der Wochenübersicht öffnet den iOS-Druckdialog.
 
-Mit dem eingerichteten Windows-USB-Workflow und xtool in WSL kann die App direkt auf das per USB angeschlossene iPhone installiert werden. In PowerShell aus dem Repository ausführen
+Schließe dein entsperrtes iPhone per USB an. In PowerShell aus dem Repository baut und signiert das Skript die App mit xtool in WSL. `pymobiledevice3` installiert das Paket über USB und öffnet die App auf dem Gerät.
 
 ```powershell
-Set-Location ios/MealPilot
-$route = wsl -d Ubuntu-24.04 --exec ip -4 route show default
-$gateway = ($route -split '\s+')[2]
-$socket = "USBMUXD_SOCKET_ADDRESS=${gateway}:27015"
-wsl -d Ubuntu-24.04 --exec env $socket xtool dev run --usb
+.\ios\MealPilot\Install-MealPilot.ps1 -LauncherPath '<Pfad zur pymobiledevice3.exe>'
 ```
 
-Öffne anschließend **Meal Pilot** auf dem iPhone. Falls iOS beim ersten Start nach Vertrauen fragt, findest du dein Entwicklungsteam unter **Einstellungen → Allgemein → VPN & Geräteverwaltung**. Mit einem kostenlosen Personal Team erneuerst du die Installation nach Ablauf des Sieben-Tage-Profils mit demselben Befehl.
+Der Befehl verwendet die eingerichtete Weiterleitung des Windows-Dienstes Apple Mobile Device Service. Der Start wurde mit `pymobiledevice3` 11.69.1 aus einer separaten Windows-Python-Umgebung geprüft. Wenn `pymobiledevice3.exe` im PATH liegt, kannst du `-LauncherPath` weglassen. [pymobiledevice3 auf PyPI](https://pypi.org/project/pymobiledevice3/)
+
+Falls iOS beim ersten Start nach Vertrauen fragt, findest du dein Entwicklungsteam unter **Einstellungen → Allgemein → VPN & Geräteverwaltung**. Mit einem kostenlosen Personal Team erneuerst du die Installation nach Ablauf des Sieben-Tage-Profils mit demselben Befehl.
 
 ## Start
 

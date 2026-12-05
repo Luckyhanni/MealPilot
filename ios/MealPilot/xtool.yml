@@ -2,3 +2,7 @@ version: 1
 bundleID: de.mealpilots.ios
 infoPath: Info.plist
 iconPath: ../../frontend/public/icons/icon-512.png
+resources:
+  - Resources/MealPilotNavigation.js
+  - Resources/MealPilotSwipe.js
+  - Resources/MealPilotAppearance.css

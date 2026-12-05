@@ -7,9 +7,11 @@
     <key>CFBundleDisplayName</key>
     <string>Meal Pilot</string>
     <key>CFBundleShortVersionString</key>
-    <string>1.0</string>
+    <string>1.2</string>
     <key>CFBundleVersion</key>
-    <string>1</string>
+    <string>3</string>
+    <key>UIUserInterfaceStyle</key>
+    <string>Light</string>
     <key>UIDeviceFamily</key>
     <array>
         <integer>1</integer>
