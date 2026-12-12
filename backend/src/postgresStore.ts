@@ -41,3 +41,29 @@ export async function writePostgresStore(key: string, value: unknown) {
     [key, JSON.stringify(value)],
   );
 }
+
+export async function updatePostgresStore<T>(key: string, fallback: T, update: (value: T) => T): Promise<T> {
+  const client = await getPool().connect();
+  try {
+    await client.query("begin");
+    await client.query(
+      "insert into public.mealpilot_data (key, value) values ($1, $2::jsonb) on conflict (key) do nothing",
+      [key, JSON.stringify(fallback)],
+    );
+    const { rows } = await client.query<{ value: T }>(
+      "select value from public.mealpilot_data where key = $1 for update", [key],
+    );
+    const next = update(rows[0].value);
+    await client.query(
+      "update public.mealpilot_data set value = $2::jsonb, updated_at = now() where key = $1",
+      [key, JSON.stringify(next)],
+    );
+    await client.query("commit");
+    return next;
+  } catch (error) {
+    await client.query("rollback").catch(() => undefined);
+    throw error;
+  } finally {
+    client.release();
+  }
+}

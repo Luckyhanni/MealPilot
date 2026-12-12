@@ -34,6 +34,7 @@ export function isSupabaseEnabled(): boolean {
 }
 
 function storeKeyForFile(file: string): string {
+  if (/^account-sync\.[a-z0-9_-]+\.json$/.test(file)) return file;
   const key = storeKeys[file];
   if (!key) {
     throw new Error(`Kein Store-Key-Mapping für ${file} konfiguriert.`);

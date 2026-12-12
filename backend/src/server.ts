@@ -6,6 +6,7 @@ import crypto from "crypto";
 import { fileURLToPath } from "url";
 import { nanoid } from "nanoid";
 import { readStore, writeStore } from "./store.js";
+import { parseAccountChanges, readAccountSync, updateAccountSync } from "./accountSync.js";
 import { checkPostgresStore, isPostgresEnabled } from "./postgresStore.js";
 import {
   findIngredientPrice,
@@ -2542,6 +2543,20 @@ app.use("/api", asyncRoute(async (req, res, next) => {
 app.get("/api/users/current", asyncRoute(async (req, res) => {
   const user = await ensureUser(currentUserId(req));
   res.json(publicUser(user));
+}));
+
+app.get("/api/account-sync", asyncRoute(async (req, res) => {
+  const session = requestSessions.get(req);
+  if (session?.role !== "account") return res.status(403).json({ error: "Ein Konto ist erforderlich." });
+  res.set("Cache-Control", "no-store").json(await readAccountSync(session.userId));
+}));
+
+app.patch("/api/account-sync", asyncRoute(async (req, res) => {
+  const session = requestSessions.get(req);
+  if (session?.role !== "account") return res.status(403).json({ error: "Ein Konto ist erforderlich." });
+  const batch = parseAccountChanges(req.body);
+  if (!batch) return res.status(400).json({ error: "Ungültige Synchronisierungsdaten." });
+  res.set("Cache-Control", "no-store").json(await updateAccountSync(session.userId, batch.device, batch.changes));
 }));
 
 app.get("/api/recipes", asyncRoute(async (req, res) => {
