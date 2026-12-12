@@ -22,7 +22,12 @@
     "20 ml mittelscharfer Senf",
     "1 Stück Tomate (Roma)",
     "50 g Ketchup",
-    "6 g Gewürzmischung „Hello Paprika“",
+    "3,3 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,9 g Zwiebelpulver (für die Paprikamischung)",
+    "0,6 g Tomatenpulver (für die Paprikamischung)",
+    "0,3 g Knoblauchpulver (für die Paprikamischung)",
+    "0,3 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,6 g Salz (für die Paprikamischung)",
     "2 Esslöffel Mehl",
     "4 Esslöffel Wasser",
     "nach Geschmack Salz",
@@ -30,8 +35,12 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 4 oder 6 Spalten schneiden. Kartoffeln auf ein mit Backpapier belegtes Backblech geben, mit 1 EL [1,5 EL | 2 EL] Öl*, die Hälfte „Hello Paprika“, Salz* und Pfeffer* vermengen und im Ofen 25 – 30 Min. goldbraun backen.",
+      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 4 oder 6 Spalten schneiden. Kartoffeln auf ein mit Backpapier belegtes Backblech geben, mit 1 EL [1,5 EL | 2 EL] Öl*, die Hälfte Paprikamischung, Salz* und Pfeffer* vermengen und im Ofen 25 – 30 Min. goldbraun backen.",
       "imageUrl": "/images/hellofresh/beyond-meat-burger-mit-onion-rings-and-tomate-step-1.jpg"
     },
     {
@@ -41,7 +50,7 @@
     },
     {
       "title": "Schritt 3",
-      "text": "In einer großen Schüssel 2 EL [3 EL | 4 EL] Mehl*, restliche „Hello Paprika“, 50 ml [75 ml | 100 ml] Wasser*, Salz* und Pfeffer* vermischen. Zwiebelstreifen mit der Mehlmischung vermengen.",
+      "text": "In einer großen Schüssel 2 EL [3 EL | 4 EL] Mehl*, restliche Paprikamischung, 50 ml [75 ml | 100 ml] Wasser*, Salz* und Pfeffer* vermischen. Zwiebelstreifen mit der Mehlmischung vermengen.",
       "imageUrl": "/images/hellofresh/beyond-meat-burger-mit-onion-rings-and-tomate-step-3.jpg"
     },
     {

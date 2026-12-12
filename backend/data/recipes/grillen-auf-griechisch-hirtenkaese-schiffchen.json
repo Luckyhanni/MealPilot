@@ -22,7 +22,12 @@
     "10 g Minze/Petersilie",
     "150 g Naturjoghurt",
     "1 g Oregano, gerebelt",
-    "2 g Gewürzmischung „Hello Paprika“",
+    "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,3 g Zwiebelpulver (für die Paprikamischung)",
+    "0,2 g Tomatenpulver (für die Paprikamischung)",
+    "0,1 g Knoblauchpulver (für die Paprikamischung)",
+    "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,2 g Salz (für die Paprikamischung)",
     "2 Esslöffel Olivenöl",
     "1 Teelöffel Weißweinessig",
     "½ Teelöffel Honig",
@@ -32,8 +37,12 @@
   "lastUsed": null,
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Tipp: Alternativ kannst Du auch den Grill vorheizen. Spitzpaprika in feine Ringe schneiden Die Hälfte des Knoblauchs fein hacken. Restlichen Knoblauch abziehen. Aus Aluminiumfolie 2 [3 | 4] etwa 10 cm lange und 7 cm breite Schiffchen formen. Jedes Schiffchen mit etwas Olivenöl* beträufeln, Paprika hineingeben und mit etwas Oregano, Salz* und Pfeffer* würzen. Hirtenkäse darauf legen und mit „Hello Paprika“ und etwas Oregano toppen.",
+      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Tipp: Alternativ kannst Du auch den Grill vorheizen. Spitzpaprika in feine Ringe schneiden Die Hälfte des Knoblauchs fein hacken. Restlichen Knoblauch abziehen. Aus Aluminiumfolie 2 [3 | 4] etwa 10 cm lange und 7 cm breite Schiffchen formen. Jedes Schiffchen mit etwas Olivenöl* beträufeln, Paprika hineingeben und mit etwas Oregano, Salz* und Pfeffer* würzen. Hirtenkäse darauf legen und mit Paprikamischung und etwas Oregano toppen.",
       "imageUrl": "/images/hellofresh/grillen-auf-griechisch-hirtenkaese-schiffchen-step-1.jpg"
     },
     {

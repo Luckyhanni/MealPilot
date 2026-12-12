@@ -13,8 +13,20 @@
   "ingredients": [
     "1 Stück Orange",
     "1 Stück Zitrone, gewachst",
-    "2 g Gewürzmischung „Hello Kokos Curry“",
-    "2 g Gewürzmischung „Hello Curry“",
+    "0,8 g Kokosraspeln (für die Kokos-Curry-Mischung)",
+    "0,3 g Kreuzkümmel, gemahlen (für die Kokos-Curry-Mischung)",
+    "0,2 g Zucker (für die Kokos-Curry-Mischung)",
+    "0,2 g Bockshornklee, gemahlen (für die Kokos-Curry-Mischung)",
+    "0,2 g Kardamom, gemahlen (für die Kokos-Curry-Mischung)",
+    "0,1 g Chiliflocken (für die Kokos-Curry-Mischung)",
+    "0,1 g Nelken, gemahlen (für die Kokos-Curry-Mischung)",
+    "0,1 g Salz (für die Kokos-Curry-Mischung)",
+    "0,6 g Koriandersaat, gemahlen (für die Milde Curry-Mischung)",
+    "0,5 g Kurkuma, gemahlen (für die Milde Curry-Mischung)",
+    "0,4 g Kreuzkümmel, gemahlen (für die Milde Curry-Mischung)",
+    "0,2 g Bockshornklee, gemahlen (für die Milde Curry-Mischung)",
+    "0,2 g Paprikapulver edelsüß (für die Milde Curry-Mischung)",
+    "0,1 g Muskatnuss, gemahlen (für die Milde Curry-Mischung)",
     "150 g Basmatireis",
     "1 Stück Tomate",
     "1 Stück Paprika multicolor",
@@ -31,8 +43,12 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Kokos-Curry-Mischung, Milde Curry-Mischung)."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Orange heiß waschen und 1 TL [1,5 TL | 2 TL] der Schale fein abreiben. Orange halbieren, eine dünne Scheibe für die Deko abschneiden und halbieren. Dann die Hälften auspressen. Zitrone halbieren und eine Hälfte auspressen. In einer großen Schüssel „Hello Kokos Curry“, „Hello Curry“, Orangen- und Zitronensaft verrühren und salzen*. Fischfilets in 4 cm Stücke schneiden, in die Schüssel geben und vorsichtig mit der Marinade vermengen.",
+      "text": "Orange heiß waschen und 1 TL [1,5 TL | 2 TL] der Schale fein abreiben. Orange halbieren, eine dünne Scheibe für die Deko abschneiden und halbieren. Dann die Hälften auspressen. Zitrone halbieren und eine Hälfte auspressen. In einer großen Schüssel Kokos-Curry-Mischung, Milde Curry-Mischung, Orangen- und Zitronensaft verrühren und salzen*. Fischfilets in 4 cm Stücke schneiden, in die Schüssel geben und vorsichtig mit der Marinade vermengen.",
       "imageUrl": "/images/hellofresh/ecuador-encocado-de-pescado-fisch-in-kokosmilch-step-1.jpg"
     },
     {

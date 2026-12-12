@@ -2,6 +2,7 @@ import fs from "fs/promises";
 import path from "path";
 import { fileURLToPath } from "url";
 import { applyRecipeClassification, type DietaryType } from "./recipeClassification.js";
+import { normalizeRecipeSpices } from "./recipeSpices.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -507,7 +508,7 @@ export async function enrichRecipeFromSourceUrl(recipe: Recipe): Promise<Recipe>
       "accept-language": "de-DE,de;q=0.9,en;q=0.7",
     },
   });
-  if (!response.ok) throw new Error(`HelloFresh-Seite konnte nicht geladen werden: HTTP ${response.status}`);
+  if (!response.ok) throw new Error(`Die Rezeptquelle konnte nicht geladen werden: HTTP ${response.status}`);
 
   const html = await response.text();
   const jsonLd = collectRecipeJsonLd(html);
@@ -614,5 +615,5 @@ export async function enrichRecipeFromSourceUrl(recipe: Recipe): Promise<Recipe>
 
   next.importedAt = new Date().toISOString();
   next.needsDetailImport = !recipeHasCompleteDetails(next);
-  return applyRecipeClassification(normalizeRecipeOverrides(next));
+  return applyRecipeClassification(normalizeRecipeSpices(normalizeRecipeOverrides(next)));
 }

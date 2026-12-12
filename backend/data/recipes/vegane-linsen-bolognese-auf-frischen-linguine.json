@@ -26,7 +26,14 @@
     "2 Stück Knoblauchzehe",
     "1 Stück Zwiebel",
     "10 g Basilikum",
-    "4 g Gewürzmischung „Hello Buon Appetito“",
+    "1,6 g Tomatenpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,6 g Rosmarin, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,6 g Oregano, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,4 g Basilikum, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,2 g Thymian, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,2 g Zwiebelpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,2 g Knoblauchpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,2 g Chiliflocken (für die Tomaten-Kräuter-Mischung)",
     "4 g Gemüsebrühpulver",
     "390 g braune Linsen",
     "300 g Tomatensugo",
@@ -40,13 +47,17 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Tomaten-Kräuter-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
       "text": "Erhitze reichlich Wasser im Wasserkocher. Zwiebel fein würfeln. Karotte längs halbieren und grob raspeln. Tomaten in 1 cm Würfel schneiden. Basilikumblätter in feine Streifen schneiden. Linsen in ein Sieb gießen und mit Wasser abspülen. In einer großen Pfanne ohne Fettzugabe Pinienkernen 1 – 2 Min. rösten. Aus der Pfanne nehmen und beiseite stellen. In derselben Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Die Hälfte vom Knoblauch darein pressen, zusammen mit Zwiebel und Karotte darin 2 – 3 Min. farblos anschwitzen.",
       "imageUrl": "/images/hellofresh/vegane-linsen-bolognese-auf-frischen-linguine-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "Linsen, Tomatensugo, „Hello Buon Appetito“, Gemüsebrühe dazugeben und 1 – 2 weitere Min. anbraten. Mit 150 ml [225 ml | 300 ml] Wasser* ablöschen und kurz köcheln lassen. Mit Salz* und Pfeffer* abschmecken. In einer großen Schüssel Tomatenwürfel, Hälfte der Basilikumblätter, nach Belieben Knoblauch dazu pressen, 1 EL [1,5 EL | 2 EL] Olivenöl*, 1 TL [1,5 TL | 2 TL] Balsamicoessig*, Salz* und Pfeffer* vermengen und kurz marinieren lassen. Tipp: Falls Du keinen frischen Knoblauch magst, halte ihn zurück.",
+      "text": "Linsen, Tomatensugo, Tomaten-Kräuter-Mischung, Gemüsebrühe dazugeben und 1 – 2 weitere Min. anbraten. Mit 150 ml [225 ml | 300 ml] Wasser* ablöschen und kurz köcheln lassen. Mit Salz* und Pfeffer* abschmecken. In einer großen Schüssel Tomatenwürfel, Hälfte der Basilikumblätter, nach Belieben Knoblauch dazu pressen, 1 EL [1,5 EL | 2 EL] Olivenöl*, 1 TL [1,5 TL | 2 TL] Balsamicoessig*, Salz* und Pfeffer* vermengen und kurz marinieren lassen. Tipp: Falls Du keinen frischen Knoblauch magst, halte ihn zurück.",
       "imageUrl": "/images/hellofresh/vegane-linsen-bolognese-auf-frischen-linguine-step-2.jpg"
     },
     {

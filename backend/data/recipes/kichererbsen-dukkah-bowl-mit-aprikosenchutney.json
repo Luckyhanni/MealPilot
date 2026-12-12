@@ -26,8 +26,19 @@
     "100 g Feldsalat",
     "1 Stück Paprika multicolor",
     "10 g Petersilie, glatt",
-    "4 g Gewürzmischung „Hello Patatas“",
-    "4 g Gewürzmischung „Hello Dukkah“",
+    "1,6 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+    "0,8 g Zwiebelpulver (für die Kartoffelwürze)",
+    "0,6 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+    "0,4 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+    "0,2 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+    "0,4 g Salz (für die Kartoffelwürze)",
+    "2 g Sesamsamen, geröstet (für die Sesam-Dukkah)",
+    "0,6 g Koriandersaat, gemahlen (für die Sesam-Dukkah)",
+    "0,4 g Kreuzkümmel, gemahlen (für die Sesam-Dukkah)",
+    "0,4 g Senfpulver (für die Sesam-Dukkah)",
+    "0,2 g Kardamom, gemahlen (für die Sesam-Dukkah)",
+    "0,2 g Schwarzer Pfeffer, gemahlen (für die Sesam-Dukkah)",
+    "0,2 g Salz (für die Sesam-Dukkah)",
     "8 g Gemüsebrühpulver",
     "10 ml mittelscharfer Senf",
     "35 g Tomatenmark",
@@ -40,6 +51,10 @@
     "nach Geschmack Zucker"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Kartoffelwürze, Sesam-Dukkah)."
+    },
     {
       "title": "Schritt 1",
       "text": "Erhitze 300 ml [450 ml | 600 ml] Wasser im Wasserkocher. In einen kleinen Topf 300 ml [450 ml | 600 ml] heißes Wasser* füllen, Hälfte der Gemüsebrühe und Salz* zugeben und einmal aufkochen lassen. Perlencouscous hineinrühren und bei niedriger Hitze ca. 12 Min. abgedeckt köcheln lassen, bis der Couscous weich ist. Dabei gelegentlich umrühren. Dann Topf vom Herd nehmen und ohne Deckel ausdampfen lassen.",
@@ -62,7 +77,7 @@
     },
     {
       "title": "Schritt 5",
-      "text": "„Hello Dukkah“, „Hello Patatas“, Aprikosenchutney und Tomatenmark hinzufügen und 1 – 2 Min. anschwitzen. Pfanneninhalt mit restlicher Gemüsebrühe und 200 ml [300 ml | 400 ml] Wasser* ablöschen und 3 – 4 Min. einköcheln lassen, bis die Soße eingedickt ist. M it Salz* und Pfeffer* abschmecken.",
+      "text": "Sesam-Dukkah, Kartoffelwürze, Aprikosenchutney und Tomatenmark hinzufügen und 1 – 2 Min. anschwitzen. Pfanneninhalt mit restlicher Gemüsebrühe und 200 ml [300 ml | 400 ml] Wasser* ablöschen und 3 – 4 Min. einköcheln lassen, bis die Soße eingedickt ist. M it Salz* und Pfeffer* abschmecken.",
       "imageUrl": "/images/hellofresh/kichererbsen-dukkah-bowl-mit-aprikosenchutney-step-5.jpg"
     },
     {

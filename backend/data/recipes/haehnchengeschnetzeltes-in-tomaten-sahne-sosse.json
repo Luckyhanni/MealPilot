@@ -19,7 +19,12 @@
     "1 Stück Karotte",
     "10 g Petersilie",
     "70 g Tomatenmark",
-    "4 g Gewürzmischung „Hello Paprika“",
+    "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,6 g Zwiebelpulver (für die Paprikamischung)",
+    "0,4 g Tomatenpulver (für die Paprikamischung)",
+    "0,2 g Knoblauchpulver (für die Paprikamischung)",
+    "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,4 g Salz (für die Paprikamischung)",
     "4 g Hühnerbrühe",
     "400 ml Wasser",
     "nach Geschmack Salz",
@@ -28,6 +33,10 @@
   ],
   "lastUsed": null,
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Erhitze 300 ml [450 ml | 600 ml] Wasser im Wasserkocher. In einen kleinen Topf mit Deckel 300 ml [450 ml | 600 ml] heißes Wasser* füllen. Wasser salzen* und aufkochen lassen. Reis zugeben und bei niedriger Hitze 10 Min. abgedeckt köcheln lassen. Anschließend vom Herd nehmen und abgedeckt 10 Min. ziehen lassen.",
@@ -45,7 +54,7 @@
     },
     {
       "title": "Schritt 4",
-      "text": "Tomatenmark, Hühnerbrühe und „Hello Paprika\" in die große Pfanne geben und 1 Min. anbraten. Hitze reduzieren, 100 ml [150 ml | 200 ml] Wasser* und Kochsahne hinzufügen und abgedeckt 6 – 8 Min. köcheln lassen, dabei gelegentlich umrühren. Evtl. mit Salz* und Pfeffer* abschmecken.",
+      "text": "Tomatenmark, Hühnerbrühe und Paprikamischung in die große Pfanne geben und 1 Min. anbraten. Hitze reduzieren, 100 ml [150 ml | 200 ml] Wasser* und Kochsahne hinzufügen und abgedeckt 6 – 8 Min. köcheln lassen, dabei gelegentlich umrühren. Evtl. mit Salz* und Pfeffer* abschmecken.",
       "imageUrl": "/images/hellofresh/haehnchengeschnetzeltes-in-tomaten-sahne-sosse-step-4.jpg"
     },
     {

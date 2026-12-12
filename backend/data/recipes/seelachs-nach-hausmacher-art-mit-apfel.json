@@ -24,7 +24,12 @@
     "10 g Petersilie glatt/Schnittlauch",
     "1 Stück Knoblauchzehe",
     "200 g Crème fraîche",
-    "2 g Gewürzmischung „Hello Paprika“",
+    "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,3 g Zwiebelpulver (für die Paprikamischung)",
+    "0,2 g Tomatenpulver (für die Paprikamischung)",
+    "0,1 g Knoblauchpulver (für die Paprikamischung)",
+    "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,2 g Salz (für die Paprikamischung)",
     "1 Teelöffel Butter",
     "1 Esslöffel Öl",
     "nach Geschmack Pfeffer",
@@ -32,6 +37,10 @@
     "1 Teelöffel Zucker"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Erhitze reichlich Wasser im Wasserkocher. Kartoffeln schälen und je nach Größe halbieren oder vierteln. Petersilienblätter fein hacken. Schnittlauch in feine Röllchen schneiden. Zitrone vierteln. Apfel vierteln und entkernen. Apfelviertel längs halbieren und quer in sehr feine Scheibchen schneiden.",
@@ -54,7 +63,7 @@
     },
     {
       "title": "Schritt 5",
-      "text": "Knoblauchzehe abziehen. Kartoffeln durch das Sieb abgießen. Topf erneut erhitzen, „Hello Paprika“ und 1 TL [1,5 TL | 2 TL] Butter* hinzufügen. Knoblauch hineinpressen und erhitzen, bis die Butter geschmolzen ist. Kartoffeln hinzufügen und ca. 1 Min. durchschwenken.",
+      "text": "Knoblauchzehe abziehen. Kartoffeln durch das Sieb abgießen. Topf erneut erhitzen, Paprikamischung und 1 TL [1,5 TL | 2 TL] Butter* hinzufügen. Knoblauch hineinpressen und erhitzen, bis die Butter geschmolzen ist. Kartoffeln hinzufügen und ca. 1 Min. durchschwenken.",
       "imageUrl": "/images/hellofresh/seelachs-nach-hausmacher-art-mit-apfel-step-5.jpg"
     },
     {

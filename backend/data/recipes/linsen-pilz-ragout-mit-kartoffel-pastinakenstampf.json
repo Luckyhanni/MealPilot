@@ -26,7 +26,11 @@
     "10 ml mittelscharfer Senf",
     "35 g Tomatenmark",
     "1 Stück Knoblauchzehe",
-    "5 g Gewürzmischung „Hello Muskat“",
+    "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+    "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+    "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+    "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+    "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
     "200 g Champignons",
     "390 g braune Linsen",
     "10 g Petersilie glatt/Thymian",
@@ -40,6 +44,10 @@
     "1 Teelöffel Zucker"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Erhitze reichlich Wasser im Wasserkocher. Kartoffeln schälen und in 2 cm Würfel schneiden. Pastinake schälen und in 2 cm Würfel schneiden. Kartoffeln und Pastinake in einen großen Topf mit Wasser* geben, salzen*, aufkochen und 12 – 15 Min. garen, bis sie weich sind.",
@@ -57,12 +65,12 @@
     },
     {
       "title": "Schritt 4",
-      "text": "Pfanneninhalt mit Sojasoße, Senf, Tomatenmark, der Hälfte „Hello Muskat\", 1 TL [1,5 TL | 2 TL] Balsamicoessig*, 1 TL [1,5 TL | 2 TL] Zucker* und 150 ml [225 ml | 300 ml] Wasser* ablöschen. 4 – 5 Min. köcheln, bis die Soße leicht eindickt.",
+      "text": "Pfanneninhalt mit Sojasoße, Senf, Tomatenmark, der Hälfte Muskat-Gemüsewürze, 1 TL [1,5 TL | 2 TL] Balsamicoessig*, 1 TL [1,5 TL | 2 TL] Zucker* und 150 ml [225 ml | 300 ml] Wasser* ablöschen. 4 – 5 Min. köcheln, bis die Soße leicht eindickt.",
       "imageUrl": "/images/hellofresh/linsen-pilz-ragout-mit-kartoffel-pastinakenstampf-step-4.jpg"
     },
     {
       "title": "Schritt 5",
-      "text": "In einer großen Schüssel Balsamicocreme, 1 EL [1,5 EL | 2 EL] Olivenöl* und 1 EL [1,5 EL | 2 EL] Wasser* zu einem Dressing verrühren. Mit Salz* und Pfeffer* abschmecken. Salat mit Dressing marinieren. Kartoffeln abgießen und dabei ungefähr 50 ml [75 ml | 100 ml] Kochwasser* zurückhalten. Kartoffeln, Kochwasser*, restliche „Hello Muskat\" und 1 EL [1,5 EL | 2 EL] Margarine* mithilfe eines Kartoffelstampfers zu einem Püree verarbeiten, drei Viertel von der Petersilie unterheben. Mit Salz* und Pfeffer* abschmecken.",
+      "text": "In einer großen Schüssel Balsamicocreme, 1 EL [1,5 EL | 2 EL] Olivenöl* und 1 EL [1,5 EL | 2 EL] Wasser* zu einem Dressing verrühren. Mit Salz* und Pfeffer* abschmecken. Salat mit Dressing marinieren. Kartoffeln abgießen und dabei ungefähr 50 ml [75 ml | 100 ml] Kochwasser* zurückhalten. Kartoffeln, Kochwasser*, restliche Muskat-Gemüsewürze und 1 EL [1,5 EL | 2 EL] Margarine* mithilfe eines Kartoffelstampfers zu einem Püree verarbeiten, drei Viertel von der Petersilie unterheben. Mit Salz* und Pfeffer* abschmecken.",
       "imageUrl": "/images/hellofresh/linsen-pilz-ragout-mit-kartoffel-pastinakenstampf-step-5.jpg"
     },
     {

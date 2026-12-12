@@ -28,7 +28,16 @@
     "10 g Petersilie, glatt",
     "50 ml Buttermilch-Zitronen-Dressing",
     "20 ml mittelscharfer Senf",
-    "2 g Gewürzmischung „Hello Cajun“",
+    "0,8 g Paprikapulver edelsüß (für die Cajun-Mischung)",
+    "0,3 g Zwiebelpulver (für die Cajun-Mischung)",
+    "0,2 g Knoblauchpulver (für die Cajun-Mischung)",
+    "0,1 g Koriandersaat, gemahlen (für die Cajun-Mischung)",
+    "0,1 g Fenchelsaat, gemahlen (für die Cajun-Mischung)",
+    "0,1 g Thymian, getrocknet (für die Cajun-Mischung)",
+    "0,1 g Oregano, getrocknet (für die Cajun-Mischung)",
+    "0,1 g Schwarzer Pfeffer, gemahlen (für die Cajun-Mischung)",
+    "0,1 g Cayennepfeffer (für die Cajun-Mischung)",
+    "0,1 g Salz (für die Cajun-Mischung)",
     "3 Esslöffel Olivenöl",
     "1 Esslöffel Butter",
     "1 Esslöffel Weißweinessig",
@@ -37,6 +46,10 @@
     "½ Teelöffel Honig"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Cajun-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Zwiebel in sehr feine Streifen schneiden. Gurke längs halbieren und in 0,5 cm Halbmonde schneiden. Kräuter fein hacken. Romanasalat in feine Streifen schneiden.",
@@ -59,7 +72,7 @@
     },
     {
       "title": "Schritt 5",
-      "text": "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Butter* erhitzen. Mais und Zwiebelstreifen darin 3 – 4 Min. scharf anbraten. Mit Salz* und Pfeffer* würzen. Herausnehmen. In der großen Pfanne erneut 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Garnelen mit „Hello Cajun“ würzen und darin 2 – 3 Min. scharf anbraten, bis sie innen nicht mehr glasig sind.",
+      "text": "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Butter* erhitzen. Mais und Zwiebelstreifen darin 3 – 4 Min. scharf anbraten. Mit Salz* und Pfeffer* würzen. Herausnehmen. In der großen Pfanne erneut 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Garnelen mit Cajun-Mischung würzen und darin 2 – 3 Min. scharf anbraten, bis sie innen nicht mehr glasig sind.",
       "imageUrl": "/images/hellofresh/golf-von-mexico-cannellini-bohnen-und-mais-salad-step-5.jpg"
     },
     {

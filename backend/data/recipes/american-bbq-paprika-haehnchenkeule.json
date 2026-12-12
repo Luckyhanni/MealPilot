@@ -17,11 +17,22 @@
     "50 g Ketchup",
     "16 ml Sriracha Sauce",
     "16 ml Worcester Sauce",
-    "4 g Gewürzmischung „Hello Paprika“",
+    "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,6 g Zwiebelpulver (für die Paprikamischung)",
+    "0,4 g Tomatenpulver (für die Paprikamischung)",
+    "0,2 g Knoblauchpulver (für die Paprikamischung)",
+    "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,4 g Salz (für die Paprikamischung)",
     "50 g Mayonnaise",
     "10 ml mittelscharfer Senf",
     "1 Stück Salatherz (Romana)",
-    "3 g Gewürzmischung „Hello Smoky Paprika“",
+    "1,4 g Paprikapulver geräuchert (für die Rauchpaprikamischung)",
+    "0,6 g Paprikapulver edelsüß (für die Rauchpaprikamischung)",
+    "0,3 g Schwarzer Pfeffer, gemahlen (für die Rauchpaprikamischung)",
+    "0,3 g Senfpulver (für die Rauchpaprikamischung)",
+    "0,1 g Chiliflocken (für die Rauchpaprikamischung)",
+    "0,2 g Zucker (für die Rauchpaprikamischung)",
+    "0,1 g Salz (für die Rauchpaprikamischung)",
     "40 g Hartkäse ital. Art, gerieben",
     "2 Esslöffel Butter",
     "1 Esslöffel Weißweinessig",
@@ -32,8 +43,12 @@
   "lastUsed": null,
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Paprikamischung, Rauchpaprikamischung)."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Tipp: Alternativ kannst Du auch den Grill vorheizen. Kartoffeln längs halbieren und mehrfach mit einer Gabel einstechen. Tipp: Wenn Du grillen möchtest, wickle die Kartoffeln ganz in Alufolie ein und gare sie 30 – 40 Min. in der heißen Glut. In einer großen Schüssel Hähnchenschenkel in Kräutermarinade mit „Hello Paprika“, Salz* und Pfeffer* vermengen.",
+      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Tipp: Alternativ kannst Du auch den Grill vorheizen. Kartoffeln längs halbieren und mehrfach mit einer Gabel einstechen. Tipp: Wenn Du grillen möchtest, wickle die Kartoffeln ganz in Alufolie ein und gare sie 30 – 40 Min. in der heißen Glut. In einer großen Schüssel Hähnchenschenkel in Kräutermarinade mit Paprikamischung, Salz* und Pfeffer* vermengen.",
       "imageUrl": "/images/hellofresh/american-bbq-paprika-haehnchenkeule-step-1.jpg"
     },
     {
@@ -53,7 +68,7 @@
     },
     {
       "title": "Schritt 5",
-      "text": "In einen kleinen Topf Ketchup, Sriracha (Achtung: scharf!), „Hello Smoky Paprika“, restliche Worcestersauce, 1 TL [1,5 TL | 2 TL] Zucker*, Salz* und Pfeffer* geben und 1 – 2 Min. darin aufkochen. Hitze reduzieren und 2 EL [3 EL | 4 EL] kalte Butter* unterrühren. Ggf. warm halten.",
+      "text": "In einen kleinen Topf Ketchup, Sriracha (Achtung: scharf!), Rauchpaprikamischung, restliche Worcestersauce, 1 TL [1,5 TL | 2 TL] Zucker*, Salz* und Pfeffer* geben und 1 – 2 Min. darin aufkochen. Hitze reduzieren und 2 EL [3 EL | 4 EL] kalte Butter* unterrühren. Ggf. warm halten.",
       "imageUrl": "/images/hellofresh/american-bbq-paprika-haehnchenkeule-step-5.jpg"
     },
     {

@@ -15,7 +15,12 @@
     "250 g Schweinelachssteaks",
     "25 g Weizenmehl",
     "100 g Semmelbrösel",
-    "4 g Gewürzmischung „Hello Paprika“",
+    "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,6 g Zwiebelpulver (für die Paprikamischung)",
+    "0,4 g Tomatenpulver (für die Paprikamischung)",
+    "0,2 g Knoblauchpulver (für die Paprikamischung)",
+    "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,4 g Salz (für die Paprikamischung)",
     "34 ml Mayonnaise",
     "50 g Sahnejoghurt",
     "1 Stück Tomate",
@@ -32,8 +37,12 @@
   "lastUsed": null,
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 1,5 cm breite Spalten (Wedges) schneiden. In einer großen Schüssel mit 1 EL [1,5 EL | 2 EL] Öl*, Gewürzmischung „Paprikagewürz“ und etwas Salz* und Pfeffer* mischen.",
+      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 1,5 cm breite Spalten (Wedges) schneiden. In einer großen Schüssel mit 1 EL [1,5 EL | 2 EL] Öl*, Paprikamischung und etwas Salz* und Pfeffer* mischen.",
       "imageUrl": "/images/hellofresh/schnitzel-mit-ofenkartoffeln-step-1.jpg"
     },
     {

@@ -23,7 +23,14 @@
     "25 g Tomatenpesto",
     "1 Stück Aubergine",
     "1 Stück rote Spitzpaprika",
-    "6 g Gewürzmischung „Hello Buon Appetito“",
+    "2,4 g Tomatenpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,9 g Rosmarin, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,9 g Oregano, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,6 g Basilikum, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,3 g Thymian, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,3 g Zwiebelpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,3 g Knoblauchpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,3 g Chiliflocken (für die Tomaten-Kräuter-Mischung)",
     "1 Stück rote Zwiebel",
     "35 g Tomatenmark",
     "1 Stück Knoblauchzehe",
@@ -36,13 +43,17 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Tomaten-Kräuter-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
       "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Zwiebel halbieren und in 0,5 cm Streifen schneiden. Spitzpaprika halbieren, entkernen und in 2 cm Stücke schneiden. Aubergine längs halbieren und in 0,5 cm Halbmonde schneiden. Knoblauch abziehen.",
       "imageUrl": "/images/hellofresh/frische-sauerteig-pinsa-mit-aubergine-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "In einer großen Pfanne 2 EL [3 EL | 4 EL] Olivenöl* erhitzen. Zwiebel, Paprika und Aubergine darin 4 – 6 Min. scharf anbraten. „Hello Buon Appetito“ hinzugeben und 30 Sek. weiter anbraten. Mit Salz* und Pfeffer* würzen. In der Zwischenzeit in einer kleinen Schüssel Tomatenmark, Tomatenpesto, 1 EL [1,5 EL | 2 EL] Olivenöl*, 1 EL [1,5 EL | 2 EL] Wasser*, Salz* und Pfeffer* zu einem Dip verrühren.",
+      "text": "In einer großen Pfanne 2 EL [3 EL | 4 EL] Olivenöl* erhitzen. Zwiebel, Paprika und Aubergine darin 4 – 6 Min. scharf anbraten. Tomaten-Kräuter-Mischung hinzugeben und 30 Sek. weiter anbraten. Mit Salz* und Pfeffer* würzen. In der Zwischenzeit in einer kleinen Schüssel Tomatenmark, Tomatenpesto, 1 EL [1,5 EL | 2 EL] Olivenöl*, 1 EL [1,5 EL | 2 EL] Wasser*, Salz* und Pfeffer* zu einem Dip verrühren.",
       "imageUrl": "/images/hellofresh/frische-sauerteig-pinsa-mit-aubergine-step-2.jpg"
     },
     {

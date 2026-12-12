@@ -26,7 +26,14 @@
     "50 g vegane Mayonnaise",
     "25 g vegane weiße Misopaste",
     "20 g Erdnüsse, geröstet, gesalzen",
-    "4 g Gewürzmischung „Hello Fiesta“",
+    "1,6 g Paprikapulver edelsüß (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,8 g Kreuzkümmel, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,4 g Tomatenpulver (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,4 g Knoblauchpulver (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,2 g Piment, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,2 g Zimt, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,2 g Chiliflocken (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,2 g Salz (für die Paprika-Kreuzkümmel-Mischung)",
     "250 g Hähnchenbrustfilet in Lake",
     "nach Geschmack Zucker",
     "1 Esslöffel Öl",
@@ -35,8 +42,12 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprika-Kreuzkümmel-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Süßkartoffel schälen und in 2 cm Würfel schneiden. Zwiebel halbieren und in feine Streifen schneiden. Süßkartoffel und drei Viertel der Zwiebelstreifen auf ein mit Backpapier belegtes Backblech geben. Mit „Hello Fiesta“, 1 EL [1,5 EL | 2 EL] Öl*, Salz* und Pfeffer* vermengen und im Ofen 20 – 25 Min. backen.",
+      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Süßkartoffel schälen und in 2 cm Würfel schneiden. Zwiebel halbieren und in feine Streifen schneiden. Süßkartoffel und drei Viertel der Zwiebelstreifen auf ein mit Backpapier belegtes Backblech geben. Mit Paprika-Kreuzkümmel-Mischung, 1 EL [1,5 EL | 2 EL] Öl*, Salz* und Pfeffer* vermengen und im Ofen 20 – 25 Min. backen.",
       "imageUrl": "/images/hellofresh/tropische-salat-bowl-mit-susskartoffel-step-1.jpg"
     },
     {

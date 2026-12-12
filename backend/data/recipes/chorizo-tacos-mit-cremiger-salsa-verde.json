@@ -23,7 +23,13 @@
     "2 Stück Frühlingszwiebel",
     "20 g Koriander/Petersilie glatt",
     "100 g Crème fraîche",
-    "3 g Gewürzmischung „Hello Smoky Paprika“",
+    "1,4 g Paprikapulver geräuchert (für die Rauchpaprikamischung)",
+    "0,6 g Paprikapulver edelsüß (für die Rauchpaprikamischung)",
+    "0,3 g Schwarzer Pfeffer, gemahlen (für die Rauchpaprikamischung)",
+    "0,3 g Senfpulver (für die Rauchpaprikamischung)",
+    "0,1 g Chiliflocken (für die Rauchpaprikamischung)",
+    "0,2 g Zucker (für die Rauchpaprikamischung)",
+    "0,1 g Salz (für die Rauchpaprikamischung)",
     "1 Esslöffel Öl",
     "1 Esslöffel Olivenöl",
     "½ Teelöffel Salz",
@@ -31,8 +37,12 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Rauchpaprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 1 cm Würfel schneiden. Chorizo in 1 cm Würfel schneiden. Kartoffeln und Chorizo auf einem mit Backpapier belegten Backblech verteilen, mit 1 EL [1,5 EL | 2 EL] Öl*, „Hello Smokey Paprika“, Salz* und Pfeffer* vermengen und 25 – 30 Min. im Ofen garen, bis sie goldbraun sind.",
+      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 1 cm Würfel schneiden. Chorizo in 1 cm Würfel schneiden. Kartoffeln und Chorizo auf einem mit Backpapier belegten Backblech verteilen, mit 1 EL [1,5 EL | 2 EL] Öl*, Rauchpaprikamischung, Salz* und Pfeffer* vermengen und 25 – 30 Min. im Ofen garen, bis sie goldbraun sind.",
       "imageUrl": "/images/hellofresh/chorizo-tacos-mit-cremiger-salsa-verde-step-1.jpg"
     },
     {

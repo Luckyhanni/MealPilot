@@ -28,7 +28,12 @@
     "10 g Ingwerpaste (im Kühlbeutel)",
     "10 g Koriander",
     "4 g Madras-Curry-Pulver",
-    "4 g Gewürzmischung „Hello Curry“",
+    "1,2 g Koriandersaat, gemahlen (für die Milde Curry-Mischung)",
+    "1 g Kurkuma, gemahlen (für die Milde Curry-Mischung)",
+    "0,8 g Kreuzkümmel, gemahlen (für die Milde Curry-Mischung)",
+    "0,4 g Bockshornklee, gemahlen (für die Milde Curry-Mischung)",
+    "0,4 g Paprikapulver edelsüß (für die Milde Curry-Mischung)",
+    "0,2 g Muskatnuss, gemahlen (für die Milde Curry-Mischung)",
     "4 g Gemüsebrühpulver",
     "½ Teelöffel Salz",
     "1 Teelöffel Zucker",
@@ -36,13 +41,17 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Milde Curry-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
       "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Knoblauch fein reiben. Die Menge von einer Messerspitze beiseitelegen. Zwiebel fein würfeln. Bohnen-Mix durch ein Sieb abgießen und mit Wasser abspülen.",
       "imageUrl": "/images/hellofresh/veganes-dal-makhani-pikantes-bohnen-curry-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "In einer großen Pfanne 2 EL [3 EL | 4 EL] pflanzliche Margarine* erhitzen. Zwiebeln darin 3 – 4 Min. anschwitzen. Bohnen, Knoblauch, Ingwerpaste, „Hello Curry“, Madras Curry, 0,5 TL [0,75 TL | 1 TL] Salz*, Pfeffer* und 1 TL [1,5 TL | 2 TL] Zucker* in die Pfanne geben und 1 Min. mitbraten. Mit stückigen Tomaten, Dalsoße und Gemüsebrühe ablöschen. Soße 10 – 15 Min. köcheln lassen.",
+      "text": "In einer großen Pfanne 2 EL [3 EL | 4 EL] pflanzliche Margarine* erhitzen. Zwiebeln darin 3 – 4 Min. anschwitzen. Bohnen, Knoblauch, Ingwerpaste, Milde Curry-Mischung, Madras Curry, 0,5 TL [0,75 TL | 1 TL] Salz*, Pfeffer* und 1 TL [1,5 TL | 2 TL] Zucker* in die Pfanne geben und 1 Min. mitbraten. Mit stückigen Tomaten, Dalsoße und Gemüsebrühe ablöschen. Soße 10 – 15 Min. köcheln lassen.",
       "imageUrl": "/images/hellofresh/veganes-dal-makhani-pikantes-bohnen-curry-step-2.jpg"
     },
     {

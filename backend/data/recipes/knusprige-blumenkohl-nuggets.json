@@ -20,7 +20,12 @@
     "100 g Naturjoghurt",
     "50 g Mayonnaise",
     "25 g Pankomehl",
-    "4 g Gewürzmischung „Hello Patatas“",
+    "1,6 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+    "0,8 g Zwiebelpulver (für die Kartoffelwürze)",
+    "0,6 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+    "0,4 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+    "0,2 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+    "0,4 g Salz (für die Kartoffelwürze)",
     "nach Geschmack Pfeffer",
     "nach Geschmack Salz",
     "2.5 Esslöffel Öl",
@@ -30,13 +35,17 @@
   "lastUsed": null,
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Kartoffelwürze die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
       "text": "Heize den Backofen auf 230 °C Ober-/Unterhitze (210 °C Umluft) vor. Zitronenthymianblätter hacken. Gewaschene Kartoffeln je nach Größe halbieren und auf einer Hälfte eines mit Backpapier belegten Backblechs verteilen. Kartoffeln mit Zitronenthymianblättern, 1 EL [1,5 EL | 2 EL] Öl* und Salz* vermengen. Tipp: Für 3 und 4 Pers. verwende 2 separate Bleche für die Kartoffeln und den Blumenkohl.",
       "imageUrl": "/images/hellofresh/knusprige-blumenkohl-nuggets-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "Blumenkohl in mundgerechte Röschen teilen. In einer großen Schüssel Mayonnaise, „Hello Patatas“ und 1 TL [1,5 TL | 2 TL] Öl* verrühren. Blumenkohlröschen hinzufügen und gründlich mit der Mayo-Mischung vermengen.",
+      "text": "Blumenkohl in mundgerechte Röschen teilen. In einer großen Schüssel Mayonnaise, Kartoffelwürze und 1 TL [1,5 TL | 2 TL] Öl* verrühren. Blumenkohlröschen hinzufügen und gründlich mit der Mayo-Mischung vermengen.",
       "imageUrl": "/images/hellofresh/knusprige-blumenkohl-nuggets-step-2.jpg"
     },
     {

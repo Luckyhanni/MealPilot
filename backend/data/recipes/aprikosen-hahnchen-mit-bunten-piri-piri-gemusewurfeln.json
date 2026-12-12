@@ -26,15 +26,36 @@
     "1 Stück Blumenkohl",
     "1 Stück Ofenkartoffel",
     "1 Stück Karotte",
-    "6 g Gewürzmischung „Hello Piri Piri“",
+    "2,1 g Paprikapulver edelsüß (für die Piri-Piri-Mischung)",
+    "0,6 g Paprikapulver geräuchert (für die Piri-Piri-Mischung)",
+    "0,6 g Chiliflocken (für die Piri-Piri-Mischung)",
+    "0,3 g Ingwer, gemahlen (für die Piri-Piri-Mischung)",
+    "0,3 g Schwarzer Pfeffer, gemahlen (für die Piri-Piri-Mischung)",
+    "0,3 g Koriandersaat, gemahlen (für die Piri-Piri-Mischung)",
+    "0,3 g Knoblauchpulver (für die Piri-Piri-Mischung)",
+    "0,3 g Orangenschale, getrocknet (für die Piri-Piri-Mischung)",
+    "0,3 g Majoran, getrocknet (für die Piri-Piri-Mischung)",
+    "0,6 g Zucker (für die Piri-Piri-Mischung)",
+    "0,3 g Salz (für die Piri-Piri-Mischung)",
     "75 g Joghurt",
     "1 Stück Knoblauchzehe",
-    "2 g Gewürzmischung „Hello Kokos Curry“",
+    "0,8 g Kokosraspeln (für die Kokos-Curry-Mischung)",
+    "0,3 g Kreuzkümmel, gemahlen (für die Kokos-Curry-Mischung)",
+    "0,2 g Zucker (für die Kokos-Curry-Mischung)",
+    "0,2 g Bockshornklee, gemahlen (für die Kokos-Curry-Mischung)",
+    "0,2 g Kardamom, gemahlen (für die Kokos-Curry-Mischung)",
+    "0,1 g Chiliflocken (für die Kokos-Curry-Mischung)",
+    "0,1 g Nelken, gemahlen (für die Kokos-Curry-Mischung)",
+    "0,1 g Salz (für die Kokos-Curry-Mischung)",
     "nach Geschmack Pfeffer",
     "nach Geschmack Salz",
     "2 Esslöffel Öl"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Piri-Piri-Mischung, Kokos-Curry-Mischung)."
+    },
     {
       "title": "Schritt 1",
       "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Knoblauch fein hacken. Zwiebel halbieren und in 1 cm dicke Spalten schneiden. Karotte nach Belieben schälen und quer in 1 cm Scheiben schneiden. Gewaschene Kartoffel in 1 cm Würfel schneiden.",
@@ -47,7 +68,7 @@
     },
     {
       "title": "Schritt 3",
-      "text": "Zwiebel, Paprika, Karotte, Blumenkohl und Kartoffelwürfel auf ein mit Backpapier belegtes Backblech geben und mit „Hello Piri Piri\", 2 EL [3 EL | 4 EL] Öl*, Salz* und Pfeffer* vermengen. Gemüse im Ofen in 25 – 30 Min. goldbraun backen. Währenddessen mit dem Rezept fortfahren.",
+      "text": "Zwiebel, Paprika, Karotte, Blumenkohl und Kartoffelwürfel auf ein mit Backpapier belegtes Backblech geben und mit Piri-Piri-Mischung, 2 EL [3 EL | 4 EL] Öl*, Salz* und Pfeffer* vermengen. Gemüse im Ofen in 25 – 30 Min. goldbraun backen. Währenddessen mit dem Rezept fortfahren.",
       "imageUrl": "/images/hellofresh/aprikosen-hahnchen-mit-bunten-piri-piri-gemusewurfeln-step-3.jpg"
     },
     {
@@ -57,7 +78,7 @@
     },
     {
       "title": "Schritt 5",
-      "text": "In einer kleinen Schüssel Joghurt zusammen mit der „Hello Kokos Curry“ Gewürzmischung vermengen und mit Salz* und Pfeffer* abschmecken.",
+      "text": "In einer kleinen Schüssel Joghurt zusammen mit der Kokos-Curry-Mischung vermengen und mit Salz* und Pfeffer* abschmecken.",
       "imageUrl": "/images/hellofresh/aprikosen-hahnchen-mit-bunten-piri-piri-gemusewurfeln-step-5.jpg"
     },
     {

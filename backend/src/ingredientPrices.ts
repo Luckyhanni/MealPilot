@@ -1,3 +1,5 @@
+import { isSpiceMixIngredient } from "./recipeSpices.js";
+
 // Zentrale, realistische Preis-Datenbank für Zutaten.
 //
 // Idee:
@@ -48,11 +50,21 @@ const M = "Milchprodukte";
 const S = "Saucen, Gewürze & Vorrat";
 const SH = "Shakes";
 
+const driedSpice: IngredientPriceEntry = {
+  key: "gewuerz",
+  match: /(gewuerz|hello |gerebelt|curry|paprikapulver|harissa|piri|muskat|chiliflocken|kraeutermischung|oregano, gerebelt)/,
+  category: S,
+  baseUnit: "g",
+  packageSize: 50,
+  packagePrice: 1.49,
+  pantryDefault: true,
+};
+
 // Reihenfolge ist wichtig: spezifischere Begriffe stehen vor generischen
 // (z. B. olivenöl vor öl, hartkäse vor käse, süßkartoffel vor kartoffel).
 export const INGREDIENT_PRICES: IngredientPriceEntry[] = [
   // --- Gewürze / Gewürzmischungen zuerst (fangen "Hello Paprika", "gerebelter Oregano" ab) ---
-  { key: "gewuerz", match: /(gewuerz|hello |gerebelt|curry|paprikapulver|harissa|piri|muskat|chiliflocken|kraeutermischung|oregano, gerebelt)/, category: S, baseUnit: "g", packageSize: 50, packagePrice: 1.49, pantryDefault: true },
+  driedSpice,
 
   // --- Saucen / Pasten / Vorrat (überlappende Tokens vor generischen Namen) ---
   { key: "tomatenmark", match: /tomatenmark/, category: S, baseUnit: "g", packageSize: 200, packagePrice: 0.39, pantryDefault: true },
@@ -187,6 +199,7 @@ export function normalizeIngredientName(raw: string): string {
 }
 
 export function findIngredientPrice(name: string): IngredientPriceEntry | undefined {
+  if (isSpiceMixIngredient(name)) return driedSpice;
   const normalized = normalizeIngredientName(name);
   return INGREDIENT_PRICES.find((entry) => entry.match.test(normalized));
 }

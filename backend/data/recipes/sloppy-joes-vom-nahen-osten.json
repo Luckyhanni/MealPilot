@@ -18,7 +18,13 @@
     "10 g Minze/Petersilie",
     "200 g Tomatensugo",
     "100 g Naturjoghurt",
-    "4 g Gewürzmischung „Hello Harissa“",
+    "1,6 g Paprikapulver edelsüß (für die Harissa-Trockenmischung)",
+    "0,6 g Chiliflocken (für die Harissa-Trockenmischung)",
+    "0,6 g Kreuzkümmel, gemahlen (für die Harissa-Trockenmischung)",
+    "0,4 g Koriandersaat, gemahlen (für die Harissa-Trockenmischung)",
+    "0,4 g Knoblauchpulver (für die Harissa-Trockenmischung)",
+    "0,2 g Piment, gemahlen (für die Harissa-Trockenmischung)",
+    "0,2 g Salz (für die Harissa-Trockenmischung)",
     "nach Geschmack Salz",
     "nach Geschmack Pfeffer",
     "nach Geschmack Zucker",
@@ -28,8 +34,12 @@
   "lastUsed": null,
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Harissa-Trockenmischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Weißen und grünen Teil der Frühlingszwiebel getrennt voneinander in feine Ringe schneiden. Eine große Pfanne ohne Fettzugabe erhitzen. Hackfleisch, weiße Frühlingszwiebelringe, „Hello Harissa“, Salz* und Pfeffer* zusammen 3 – 4 Min. braten, bis das Fleisch nicht mehr rosa ist. Währenddessen Kräuter fein hacken. Brötchen waagerecht halbieren.",
+      "text": "Weißen und grünen Teil der Frühlingszwiebel getrennt voneinander in feine Ringe schneiden. Eine große Pfanne ohne Fettzugabe erhitzen. Hackfleisch, weiße Frühlingszwiebelringe, Harissa-Trockenmischung, Salz* und Pfeffer* zusammen 3 – 4 Min. braten, bis das Fleisch nicht mehr rosa ist. Währenddessen Kräuter fein hacken. Brötchen waagerecht halbieren.",
       "imageUrl": "/images/hellofresh/sloppy-joes-vom-nahen-osten-step-1.jpg"
     },
     {

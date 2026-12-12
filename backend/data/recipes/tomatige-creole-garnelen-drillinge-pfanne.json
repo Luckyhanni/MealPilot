@@ -25,7 +25,16 @@
     "2 Stück Knoblauchzehe",
     "50 ml Veganes Western Dressing",
     "4 g Hühnerbrühe",
-    "4 g Gewürzmischung „Hello Cajun“",
+    "1,6 g Paprikapulver edelsüß (für die Cajun-Mischung)",
+    "0,6 g Zwiebelpulver (für die Cajun-Mischung)",
+    "0,4 g Knoblauchpulver (für die Cajun-Mischung)",
+    "0,2 g Koriandersaat, gemahlen (für die Cajun-Mischung)",
+    "0,2 g Fenchelsaat, gemahlen (für die Cajun-Mischung)",
+    "0,2 g Thymian, getrocknet (für die Cajun-Mischung)",
+    "0,2 g Oregano, getrocknet (für die Cajun-Mischung)",
+    "0,2 g Schwarzer Pfeffer, gemahlen (für die Cajun-Mischung)",
+    "0,2 g Cayennepfeffer (für die Cajun-Mischung)",
+    "0,2 g Salz (für die Cajun-Mischung)",
     "2 Esslöffel Öl",
     "1 Esslöffel Butter",
     "nach Geschmack Salz",
@@ -34,6 +43,10 @@
     "100 ml Wasser"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Cajun-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Erhitze reichlich Wasser im Wasserkocher. Drillinge vierteln oder halbieren. In einen großen Topf reichlich heißes Wasser* füllen, salzen* und aufkochen lassen. Drillinge zugeben und 10 – 12 Min. garen, bis sie weich sind.",
@@ -46,7 +59,7 @@
     },
     {
       "title": "Schritt 3",
-      "text": "In einer großen Pfanne mit Deckel 2 EL [3 EL | 4 EL] Öl* und 1 EL [1,5 EL | 2 EL] Butter* erhitzen. Zwiebel darin 3 – 4 Min. glasig anschwitzen. Kirschtomaten dazugeben und Knoblauch dazu pressen. Mit Hühnerbrühe, „Hello Cajun\", 1 TL [1,5 TL | 2 TL] Balsamicoessig* und 100 ml [150 ml | 200 ml] Wasser* ablöschen. Deckel aufsetzen und 10 Min. köcheln lassen.",
+      "text": "In einer großen Pfanne mit Deckel 2 EL [3 EL | 4 EL] Öl* und 1 EL [1,5 EL | 2 EL] Butter* erhitzen. Zwiebel darin 3 – 4 Min. glasig anschwitzen. Kirschtomaten dazugeben und Knoblauch dazu pressen. Mit Hühnerbrühe, Cajun-Mischung, 1 TL [1,5 TL | 2 TL] Balsamicoessig* und 100 ml [150 ml | 200 ml] Wasser* ablöschen. Deckel aufsetzen und 10 Min. köcheln lassen.",
       "imageUrl": "/images/hellofresh/tomatige-creole-garnelen-drillinge-pfanne-step-3.jpg"
     },
     {

@@ -27,15 +27,28 @@
     "nach Geschmack Pfeffer",
     "nach Geschmack Salz",
     "450 g Geräucherte Kartoffeln",
-    "2 g Gewürzmischung „Hello Paprika“",
+    "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,3 g Zwiebelpulver (für die Paprikamischung)",
+    "0,2 g Tomatenpulver (für die Paprikamischung)",
+    "0,1 g Knoblauchpulver (für die Paprikamischung)",
+    "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,2 g Salz (für die Paprikamischung)",
     "200 ml Milch",
     "6 g Maisstärke",
-    "5 g Gewürzmischung „Hello Muskat“"
+    "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+    "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+    "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+    "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+    "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)"
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Paprikamischung, Muskat-Gemüsewürze)."
+    },
+    {
       "title": "Schritt 1",
-      "text": "EL [1,5 EL | 2 EL] Öl* in einer großen Pfanne erhitzen. Die rauchigen Kartoffeln in der Pfanne verteilen und ca. 8 - 10 Min. unter gelegentlichem Wenden goldbraun braten. Währenddessen in einem hohen Rührgefäß Milch, Gewürzmischungen „Hello Muskat“ und „Hello Paprika“ und Maisstärke miteinander verrühren.",
+      "text": "EL [1,5 EL | 2 EL] Öl* in einer großen Pfanne erhitzen. Die rauchigen Kartoffeln in der Pfanne verteilen und ca. 8 - 10 Min. unter gelegentlichem Wenden goldbraun braten. Währenddessen in einem hohen Rührgefäß Milch, Muskat-Gemüsewürze und Paprikamischung und Maisstärke miteinander verrühren.",
       "imageUrl": "/images/hellofresh/schweinelachssteak-mit-rauchigen-kartoffeln-step-1.jpg"
     },
     {

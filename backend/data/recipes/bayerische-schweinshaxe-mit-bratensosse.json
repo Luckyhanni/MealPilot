@@ -20,7 +20,11 @@
     "10 g Dill/Schnittlauch",
     "100 g saure Sahne, Bio",
     "17 g süßer Senf",
-    "5 g Gewürzmischung „Hello Muskat“",
+    "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+    "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+    "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+    "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+    "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
     "4 g Maisstärke",
     "1 Esslöffel Öl",
     "1 Teelöffel Weißweinessig",
@@ -32,6 +36,10 @@
     "100 ml Milch"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Erhitze reichlich Wasser im Wasserkocher. Grillhaxe aus der Folie nehmen und mitsamt der Flüssigkeit in eine Auflaufform geben und im Ofen 30 – 35 Min. garen.",
@@ -49,7 +57,7 @@
     },
     {
       "title": "Schritt 4",
-      "text": "Schalotten fein würfeln. In einer kleinen Schüssel Maisstärke mit 50 ml [75 ml | 100 ml] kaltem Wasser* glatt rühren Kartoffeln nach der Garzeit zusammen mit 100 ml [150 ml | 200 ml] Milch*, 2 EL [3 EL | 4 EL] Butter*, „Hello Muskat“, Salz* und Pfeffer* zurück in den großen Topf geben und mithilfe eines Kartoffelstampfers zu einem Stampf verarbeiten. Ggfs. warm halten.",
+      "text": "Schalotten fein würfeln. In einer kleinen Schüssel Maisstärke mit 50 ml [75 ml | 100 ml] kaltem Wasser* glatt rühren Kartoffeln nach der Garzeit zusammen mit 100 ml [150 ml | 200 ml] Milch*, 2 EL [3 EL | 4 EL] Butter*, Muskat-Gemüsewürze, Salz* und Pfeffer* zurück in den großen Topf geben und mithilfe eines Kartoffelstampfers zu einem Stampf verarbeiten. Ggfs. warm halten.",
       "imageUrl": "/images/hellofresh/bayerische-schweinshaxe-mit-bratensosse-step-4.jpg"
     },
     {

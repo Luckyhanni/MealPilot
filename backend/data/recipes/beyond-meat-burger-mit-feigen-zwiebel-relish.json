@@ -23,7 +23,12 @@
     "8 ml Worcester Sauce",
     "50 g vegane Mayonnaise",
     "10 ml mittelscharfer Senf",
-    "6 g Gewürzmischung „Hello Patatas“",
+    "2,4 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+    "1,2 g Zwiebelpulver (für die Kartoffelwürze)",
+    "0,9 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+    "0,6 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+    "0,3 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+    "0,6 g Salz (für die Kartoffelwürze)",
     "nach Geschmack Pfeffer",
     "nach Geschmack Salz",
     "3.5 Esslöffel Öl",
@@ -32,8 +37,12 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Kartoffelwürze die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 4 oder 6 Spalten schneiden. Kartoffeln auf ein mit Backpapier belegtes Backblech geben, mit 1 EL [1,5 EL | 2 EL] Öl*, „Hello Patatas“, Salz* und Pfeffer* vermengen.",
+      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 4 oder 6 Spalten schneiden. Kartoffeln auf ein mit Backpapier belegtes Backblech geben, mit 1 EL [1,5 EL | 2 EL] Öl*, Kartoffelwürze, Salz* und Pfeffer* vermengen.",
       "imageUrl": "/images/hellofresh/beyond-meat-burger-mit-feigen-zwiebel-relish-step-1.jpg"
     },
     {

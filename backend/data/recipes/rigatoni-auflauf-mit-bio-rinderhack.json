@@ -21,7 +21,14 @@
     "150 g Kochsahne",
     "75 g junger Gouda, gerieben",
     "25 g Pankomehl",
-    "6 g Gewürzmischung „Hello Buon Appetito“",
+    "2,4 g Tomatenpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,9 g Rosmarin, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,9 g Oregano, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,6 g Basilikum, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,3 g Thymian, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,3 g Zwiebelpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,3 g Knoblauchpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,3 g Chiliflocken (für die Tomaten-Kräuter-Mischung)",
     "6 g Rinderbrühe",
     "nach Geschmack Salz",
     "200 ml Wasser",
@@ -29,6 +36,10 @@
   ],
   "lastUsed": null,
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Tomaten-Kräuter-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Erhitze reichlich Wasser im Wasserkocher. Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Karotten nach Belieben schälen und grob raspeln. Basilikum in Streifen schneiden.",
@@ -46,7 +57,7 @@
     },
     {
       "title": "Schritt 4",
-      "text": "Rinderbrühe, „Hello Buon Appetito\", 1 EL [1,5 EL | 2 EL] Balsamicoessig* hinzufügen, umrühren und 1 Min. mitbraten. Hitze reduzieren, Tomatensugo, Kochwasser* und Kochsahne hinzufügen, alles gut vermengen und 3 – 4 Min. köcheln lassen.",
+      "text": "Rinderbrühe, Tomaten-Kräuter-Mischung, 1 EL [1,5 EL | 2 EL] Balsamicoessig* hinzufügen, umrühren und 1 Min. mitbraten. Hitze reduzieren, Tomatensugo, Kochwasser* und Kochsahne hinzufügen, alles gut vermengen und 3 – 4 Min. köcheln lassen.",
       "imageUrl": "/images/hellofresh/rigatoni-auflauf-mit-bio-rinderhack-step-4.jpg"
     },
     {

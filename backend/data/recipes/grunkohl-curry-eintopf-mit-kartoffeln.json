@@ -25,7 +25,12 @@
     "160 g würzige Dalsoße",
     "180 ml Kokosmilch",
     "20 g Erdnüsse, geröstet, gesalzen",
-    "2 g Gewürzmischung „Hello Curry“",
+    "0,6 g Koriandersaat, gemahlen (für die Milde Curry-Mischung)",
+    "0,5 g Kurkuma, gemahlen (für die Milde Curry-Mischung)",
+    "0,4 g Kreuzkümmel, gemahlen (für die Milde Curry-Mischung)",
+    "0,2 g Bockshornklee, gemahlen (für die Milde Curry-Mischung)",
+    "0,2 g Paprikapulver edelsüß (für die Milde Curry-Mischung)",
+    "0,1 g Muskatnuss, gemahlen (für die Milde Curry-Mischung)",
     "4 g Gemüsebrühpulver",
     "nach Geschmack Salz",
     "nach Geschmack Pfeffer",
@@ -35,6 +40,10 @@
     "100 g Wasser"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Milde Curry-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Limette heiß abwaschen und 1 TL [1,5 TL | 2 TL] der Schale fein abreiben. Limette vierteln. Koriander in grobe Stücke schneiden. Minzblätter abzupfen. Kräuter in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und mit dem Spatel nach unten schieben. Erdnüsse, Limettenschale, Saft von 1 [2 | 2] Limettenviertel, 30 g [45 g | 60 g] Olivenöl*, Salz* und Pfeffer* zugeben und 10 Sek./Stufe 6 vermischen. Gremolata umfüllen.",
@@ -47,7 +56,7 @@
     },
     {
       "title": "Schritt 3",
-      "text": "g [15 g | 20 g] Öl*, Zwiebel, Karotte und „Hello Curry“ in den Mixtopf geben und 4 Min./120 °C/Reverse/Stufe 1 dünsten. .",
+      "text": "g [15 g | 20 g] Öl*, Zwiebel, Karotte und Milde Curry-Mischung in den Mixtopf geben und 4 Min./120 °C/Reverse/Stufe 1 dünsten. .",
       "imageUrl": "/images/hellofresh/grunkohl-curry-eintopf-mit-kartoffeln-step-3.jpg"
     },
     {

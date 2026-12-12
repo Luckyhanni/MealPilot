@@ -27,8 +27,17 @@
     "100 g Naturjoghurt",
     "40 g Pflaumenkonfitüre",
     "40 g körniger Senf",
-    "6 g Gewürzmischung „Hello Harissa“",
-    "4 g Gewürzmischung „Hello Mezze“",
+    "2,4 g Paprikapulver edelsüß (für die Harissa-Trockenmischung)",
+    "0,9 g Chiliflocken (für die Harissa-Trockenmischung)",
+    "0,9 g Kreuzkümmel, gemahlen (für die Harissa-Trockenmischung)",
+    "0,6 g Koriandersaat, gemahlen (für die Harissa-Trockenmischung)",
+    "0,6 g Knoblauchpulver (für die Harissa-Trockenmischung)",
+    "0,3 g Piment, gemahlen (für die Harissa-Trockenmischung)",
+    "0,3 g Salz (für die Harissa-Trockenmischung)",
+    "1,8 g Tomatenpulver (für die Tomaten-Kreuzkümmel-Mischung)",
+    "1 g Knoblauchpulver (für die Tomaten-Kreuzkümmel-Mischung)",
+    "1 g Kreuzkümmel, gemahlen (für die Tomaten-Kreuzkümmel-Mischung)",
+    "0,2 g Chiliflocken (für die Tomaten-Kreuzkümmel-Mischung)",
     "3 Esslöffel Olivenöl",
     "nach Geschmack Salz",
     "nach Geschmack Pfeffer",
@@ -37,13 +46,17 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Harissa-Trockenmischung, Tomaten-Kreuzkümmel-Mischung)."
+    },
+    {
       "title": "Schritt 1",
       "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kürbis vierteln und mit einem Löffel entkernen. Kürbisviertel in 1 cm Spalten schneiden. Zwiebel halbieren und in Streifen schneiden.",
       "imageUrl": "/images/hellofresh/schweinelachssteak-auf-gerostetem-kurbis-salat-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "Kürbisspalten und Zwiebel auf ein mit Backpapier belegtes Backblech geben und mit 1 EL [1,5 EL | 2 EL] Olivenöl*, „Hello Harissa“, Salz* und Pfeffer* vermengen. Kürbis im Ofen 20 – 25 Min. garen.",
+      "text": "Kürbisspalten und Zwiebel auf ein mit Backpapier belegtes Backblech geben und mit 1 EL [1,5 EL | 2 EL] Olivenöl*, Harissa-Trockenmischung, Salz* und Pfeffer* vermengen. Kürbis im Ofen 20 – 25 Min. garen.",
       "imageUrl": "/images/hellofresh/schweinelachssteak-auf-gerostetem-kurbis-salat-step-2.jpg"
     },
     {
@@ -53,7 +66,7 @@
     },
     {
       "title": "Schritt 4",
-      "text": "Min. vor Ende der Ofengarzeit Schweinelachssteaks von beiden Seiten salzen* und mit „Hello Mezze“ einreiben. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Schweinelachssteaks darin 3 – 5 Min. je Seite braten, bis das Fleisch in der Mitte nur noch leicht rosa ist.",
+      "text": "Min. vor Ende der Ofengarzeit Schweinelachssteaks von beiden Seiten salzen* und mit Tomaten-Kreuzkümmel-Mischung einreiben. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Schweinelachssteaks darin 3 – 5 Min. je Seite braten, bis das Fleisch in der Mitte nur noch leicht rosa ist.",
       "imageUrl": "/images/hellofresh/schweinelachssteak-auf-gerostetem-kurbis-salat-step-4.jpg"
     },
     {

@@ -18,7 +18,12 @@
     "10 g Petersilie glatt/Rosmarin",
     "8 g Honig",
     "600 g Kartoffeln (Drillinge)",
-    "2 g Gewürzmischung „Hello Paprika“",
+    "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,3 g Zwiebelpulver (für die Paprikamischung)",
+    "0,2 g Tomatenpulver (für die Paprikamischung)",
+    "0,1 g Knoblauchpulver (für die Paprikamischung)",
+    "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,2 g Salz (für die Paprikamischung)",
     "½ Stück Zitrone, gewachst",
     "100 g Sahnejoghurt",
     "3 Esslöffel Öl",
@@ -28,13 +33,17 @@
   "lastUsed": null,
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
       "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Erhitze reichlich Wasser im Wasserkocher. Die Hälfte [drei Viertel | gesamten] Knoblauch abziehen und fein hacken. Zitrone heiß abwaschen. Schale der Zitrone abreiben und Zitrone in 6 Spalten schneiden. Nadeln vom Rosmarin abzupfen und fein hacken. 1 TL [1,5 TL | 2 TL] Zitronenabrieb, Saft von 2 [3 | 4] Zitronenspalten, gehackten Rosmarin und Knoblauch zusammen mit Honig, 0,5 EL [0,75 EL | 1 EL] Öl*, Salz* und Pfeffer* in einem tiefen Teller verrühren. Hähnchenbrust in der Marinade wenden und für ca. 5 Min. ziehen lassen.",
       "imageUrl": "/images/hellofresh/haehnchenfilet-in-honig-zitronen-marinade-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "Gewaschene Kartoffeln ungeschält in 0,5 cm breite Scheiben schneiden. Kartoffelscheiben in einer großen Schüssel mit Gewürzmischung „Hello Paprika“, 1 EL [1,5 EL | 2 EL] Öl*, Pfeffer* und Salz* vermengen. Die Kartoffeln auf einem mit Backpapier belegten Backblech verteilen, dabei etwas Platz für eine kleine Auflaufform lassen und für 20 – 25 Min. backen, bis die Kartoffeln innen weich und außen goldbraun sind.",
+      "text": "Gewaschene Kartoffeln ungeschält in 0,5 cm breite Scheiben schneiden. Kartoffelscheiben in einer großen Schüssel mit Paprikamischung, 1 EL [1,5 EL | 2 EL] Öl*, Pfeffer* und Salz* vermengen. Die Kartoffeln auf einem mit Backpapier belegten Backblech verteilen, dabei etwas Platz für eine kleine Auflaufform lassen und für 20 – 25 Min. backen, bis die Kartoffeln innen weich und außen goldbraun sind.",
       "imageUrl": "/images/hellofresh/haehnchenfilet-in-honig-zitronen-marinade-step-2.jpg"
     },
     {

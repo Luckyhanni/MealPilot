@@ -1342,7 +1342,7 @@ function App() {
 
   async function importRecipe(recipe: Recipe) {
     setLoading(true);
-    setLoadingText("HelloFresh-Bilder und Anleitung werden importiert...");
+    setLoadingText("Rezeptbilder und Anleitung werden importiert...");
     setError(null);
     try {
       const imported = await api<Recipe>(
@@ -1352,7 +1352,7 @@ function App() {
       setSelectedRecipe(imported);
       if (plan) setPlan(replaceRecipeEverywhere(plan, imported));
     } catch (e) {
-      setError(e instanceof Error ? e.message : "Import fehlgeschlagen. Tipp: Prüfe im Serverfenster, ob HelloFresh den Zugriff blockiert hat.");
+      setError(e instanceof Error ? e.message : "Die Rezeptquelle konnte nicht importiert werden.");
     } finally {
       setLoading(false);
     }
@@ -1361,7 +1361,7 @@ function App() {
   async function importAll() {
     setLoading(true);
     setLoadingText(
-      "Alle HelloFresh-Bilder werden importiert. Das kann dauern...",
+      "Die Rezeptbilder werden importiert. Das kann dauern...",
     );
     setError(null);
     try {
@@ -4225,7 +4225,7 @@ function RecipeDetail({
                 </p>
                 {recipe.sourceUrl && !isDemo && (
                   <button type="button" className="primary" onClick={() => importRecipe(recipe)}>
-                    <DownloadCloud size={18} /> Von HelloFresh importieren
+                    <DownloadCloud size={18} /> Aus Rezeptquelle importieren
                   </button>
                 )}
               </article>

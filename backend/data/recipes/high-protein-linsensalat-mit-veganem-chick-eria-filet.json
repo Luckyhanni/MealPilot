@@ -29,7 +29,12 @@
     "10 g Petersilie, glatt",
     "1 Stück Apfel",
     "50 ml Veganes Knoblauch Dressing",
-    "2 g Gewürzmischung „Hello Paprika“",
+    "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,3 g Zwiebelpulver (für die Paprikamischung)",
+    "0,2 g Tomatenpulver (für die Paprikamischung)",
+    "0,1 g Knoblauchpulver (für die Paprikamischung)",
+    "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,2 g Salz (für die Paprikamischung)",
     "75 g Feldsalat",
     "1 Esslöffel Öl",
     "nach Geschmack Weißweinessig",
@@ -39,13 +44,17 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
       "text": "Gurke längs halbieren und in 0.5 cm Halbmonde schneiden. Zwiebel halbieren und in feine Streifen schneiden. Petersilie fein hacken. Apfel vierteln, entkernen und in 0.5 cm Scheiben schneiden. Linsen in ein Sieb giessen und mit Wasser abspülen. In einer kleinen Schüssel Gurke, ein Drittel Petersilie und ein Viertel Zwiebel mit Essig*, Zucker*, Salz*, Pfeffer* und Olivenöl* vermengen.",
       "imageUrl": "/images/hellofresh/high-protein-linsensalat-mit-veganem-chick-eria-filet-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "In einer grossen Bratpfanne 1 EL [2 EL] Öl* erhitzen. Linsen, ein Drittel Petersilie, Hälfte „Hello Paprika“, Salz* und Pfeffer* 2 – 3 Min. scharf anbraten. Linsen aus der Bratpfanne nehmen und bis Schritt 4 abkühlen lassen.",
+      "text": "In einer grossen Bratpfanne 1 EL [2 EL] Öl* erhitzen. Linsen, ein Drittel Petersilie, Hälfte Paprikamischung, Salz* und Pfeffer* 2 – 3 Min. scharf anbraten. Linsen aus der Bratpfanne nehmen und bis Schritt 4 abkühlen lassen.",
       "imageUrl": "/images/hellofresh/high-protein-linsensalat-mit-veganem-chick-eria-filet-step-2.jpg"
     },
     {
@@ -60,7 +69,7 @@
     },
     {
       "title": "Schritt 5",
-      "text": "Chick-Eria Filets mit restlichem „Hello Paprika“, etwas Öl*, Salz* und Pfeffer* würzen. In der grossen Bratpfanne erneut etwas Öl* erhitzen. Chick-Eria Filets 3 – 4 Min. rundum goldbraun anbraten. Dann mit 2 EL [4 EL] Wasser* ablöschen.",
+      "text": "Chick-Eria Filets mit restlichem Paprikamischung, etwas Öl*, Salz* und Pfeffer* würzen. In der grossen Bratpfanne erneut etwas Öl* erhitzen. Chick-Eria Filets 3 – 4 Min. rundum goldbraun anbraten. Dann mit 2 EL [4 EL] Wasser* ablöschen.",
       "imageUrl": "/images/hellofresh/high-protein-linsensalat-mit-veganem-chick-eria-filet-step-5.jpg"
     },
     {

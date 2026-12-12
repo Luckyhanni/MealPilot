@@ -22,14 +22,24 @@
     "1 Stück Limette, gewachst",
     "75 g Naturjoghurt",
     "50 g Sweet Chili Soße",
-    "3 g Gewürzmischung „Hello Smoky Paprika“",
+    "1,4 g Paprikapulver geräuchert (für die Rauchpaprikamischung)",
+    "0,6 g Paprikapulver edelsüß (für die Rauchpaprikamischung)",
+    "0,3 g Schwarzer Pfeffer, gemahlen (für die Rauchpaprikamischung)",
+    "0,3 g Senfpulver (für die Rauchpaprikamischung)",
+    "0,1 g Chiliflocken (für die Rauchpaprikamischung)",
+    "0,2 g Zucker (für die Rauchpaprikamischung)",
+    "0,1 g Salz (für die Rauchpaprikamischung)",
     "2 Esslöffel Olivenöl"
   ],
   "lastUsed": null,
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Rauchpaprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Limette vierteln. Hähnchenbrust waagerecht aufschneiden, aber nicht durchschneiden und wie ein Buch aufklappen. In einer großen Schüssel Hähnchenbrust mit „Hello Smokey Paprika“, Saft von 1 [2 | 2] Limettenviertel etwas Öl, Salz* und Pfeffer* mischen und marinieren lassen.",
+      "text": "Limette vierteln. Hähnchenbrust waagerecht aufschneiden, aber nicht durchschneiden und wie ein Buch aufklappen. In einer großen Schüssel Hähnchenbrust mit Rauchpaprikamischung, Saft von 1 [2 | 2] Limettenviertel etwas Öl, Salz* und Pfeffer* mischen und marinieren lassen.",
       "imageUrl": "/images/hellofresh/pollo-asado-mit-kidneybohnen-mais-salat-step-1.jpg"
     },
     {

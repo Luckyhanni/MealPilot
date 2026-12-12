@@ -25,7 +25,13 @@
     "10 g Dill/Schnittlauch",
     "25 g Semmelbrösel",
     "75 g Naturjoghurt",
-    "4 g Hello Umami",
+    "1,2 g Getrocknete Steinpilze, gemahlen (für die Pilz-Tomaten-Würze)",
+    "0,8 g Tomatenpulver (für die Pilz-Tomaten-Würze)",
+    "0,4 g Zwiebelpulver (für die Pilz-Tomaten-Würze)",
+    "0,4 g Knoblauchpulver (für die Pilz-Tomaten-Würze)",
+    "0,4 g Sumach (für die Pilz-Tomaten-Würze)",
+    "0,4 g Paprikapulver geräuchert (für die Pilz-Tomaten-Würze)",
+    "0,4 g Salz (für die Pilz-Tomaten-Würze)",
     "10 ml mittelscharfer Senf",
     "2 Esslöffel Öl",
     "1 Teelöffel Salz",
@@ -33,6 +39,10 @@
     "2 Teelöffel Mehl"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Pilz-Tomaten-Würze die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Kräuter fein hacken. Zitrone vierteln. Gurke längs halbieren und in dünne Halbmonde schneiden. Romanasalat in 2 cm Streifen schneiden. Auf einem weiteren Schneidebrett Fisch in 1 cm Würfel schneiden.",
@@ -45,7 +55,7 @@
     },
     {
       "title": "Schritt 3",
-      "text": "In einer großen Schüssel Fischwürfel zusammen mit 2 TL [3 TL I 4 TL] Mehl*, 0,5 TL [0,75 TL I 1 TL] Salz*, Hälfte der Kräuter, Senf, „Hello Umami“ und der Hälfte der Semmelbrösel in eine große Schüssel geben. Fischstücke ca. 1 Min. richtig gut mit den Restliche Semmelbrösel auf einen Teller geben, aus der Masse 2 [3 | 4] flache Bouletten formen und diese in den restlichen Semmelbröseln wälzen und diese andrücken.",
+      "text": "In einer großen Schüssel Fischwürfel zusammen mit 2 TL [3 TL I 4 TL] Mehl*, 0,5 TL [0,75 TL I 1 TL] Salz*, Hälfte der Kräuter, Senf, Pilz-Tomaten-Würze und der Hälfte der Semmelbrösel in eine große Schüssel geben. Fischstücke ca. 1 Min. richtig gut mit den Restliche Semmelbrösel auf einen Teller geben, aus der Masse 2 [3 | 4] flache Bouletten formen und diese in den restlichen Semmelbröseln wälzen und diese andrücken.",
       "imageUrl": "/images/hellofresh/wurzige-fischboulette-in-krauterpanade-step-3.jpg"
     },
     {

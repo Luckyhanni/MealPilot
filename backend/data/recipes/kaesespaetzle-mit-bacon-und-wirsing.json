@@ -20,7 +20,11 @@
     "75 g würziger Gouda, gerieben",
     "150 g Kochsahne",
     "4 g Rinderbrühe",
-    "5 g Gewürzmischung „Hello Muskat“",
+    "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+    "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+    "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+    "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+    "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
     "1 Stück Knoblauchzehe",
     "nach Geschmack Salz",
     "nach Geschmack Pfeffer",
@@ -30,6 +34,10 @@
   ],
   "lastUsed": null,
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Knoblauch abziehen. Petersilie in grobe Stücke schneiden, in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und in eine kleine Schüssel umfüllen.",
@@ -42,7 +50,7 @@
     },
     {
       "title": "Schritt 3",
-      "text": "Kochsahne, geschnittenen Wirsing, „Hello Muskat“, Rinderbrühe und 50 g [75 g | 75 g] ml] Wasser* in den Mixtopf zugeben, einmal mit dem Spatel unterheben und 10 Min./100 °C/Reverse/Stufe 1 garen. Währenddessen fortfahren.",
+      "text": "Kochsahne, geschnittenen Wirsing, Muskat-Gemüsewürze, Rinderbrühe und 50 g [75 g | 75 g] ml] Wasser* in den Mixtopf zugeben, einmal mit dem Spatel unterheben und 10 Min./100 °C/Reverse/Stufe 1 garen. Währenddessen fortfahren.",
       "imageUrl": "/images/hellofresh/kaesespaetzle-mit-bacon-und-wirsing-step-3.jpg"
     },
     {

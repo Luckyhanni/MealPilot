@@ -18,7 +18,13 @@
   ],
   "ingredients": [
     "250 g Seelachs",
-    "4 g Gewürzmischung „Hello Grünzeug“",
+    "1 g Zwiebelpulver (für die Zitronen-Kräuter-Würze)",
+    "0,8 g Thymian, getrocknet (für die Zitronen-Kräuter-Würze)",
+    "0,8 g Basilikum, getrocknet (für die Zitronen-Kräuter-Würze)",
+    "0,6 g Schnittlauch, getrocknet (für die Zitronen-Kräuter-Würze)",
+    "0,4 g Zitronenschale, getrocknet (für die Zitronen-Kräuter-Würze)",
+    "0,2 g Chiliflocken (für die Zitronen-Kräuter-Würze)",
+    "0,2 g Salz (für die Zitronen-Kräuter-Würze)",
     "1 Stück Zucchini",
     "10 g Sonnenblumenkerne",
     "400 g Kartoffeln (Drillinge)",
@@ -32,6 +38,10 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Zitronen-Kräuter-Würze die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
       "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Enden der Zucchini abschneiden und Zucchini in 0,5 cm dicke Scheiben schneiden. Chilischote halbieren, entkernen und quer in feine Streifen schneiden (Achtung: scharf!). Weißen und grünen Teil der Frühlingszwiebel getrennt voneinander in feine Ringe schneiden.",
       "imageUrl": "/images/hellofresh/pikantes-seelachsfilet-an-krautermarinade-step-1.jpg"
@@ -43,7 +53,7 @@
     },
     {
       "title": "Schritt 3",
-      "text": "Seelachsfilets salzen* und mit der Gewürzmischung „Hello Grünzeug“ von allen Seiten würzen.",
+      "text": "Seelachsfilets salzen* und mit der Zitronen-Kräuter-Würze von allen Seiten würzen.",
       "imageUrl": "/images/hellofresh/pikantes-seelachsfilet-an-krautermarinade-step-3.jpg"
     },
     {

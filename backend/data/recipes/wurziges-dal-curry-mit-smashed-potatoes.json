@@ -24,7 +24,12 @@
   ],
   "ingredients": [
     "600 g Kartoffeln (Drillinge)",
-    "4 g Gewürzmischung „Hello Patatas“",
+    "1,6 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+    "0,8 g Zwiebelpulver (für die Kartoffelwürze)",
+    "0,6 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+    "0,4 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+    "0,2 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+    "0,4 g Salz (für die Kartoffelwürze)",
     "160 g würzige Dalsoße",
     "4 g Gemüsebrühpulver",
     "1 Stück Fenchelknolle",
@@ -41,6 +46,10 @@
     "400 ml Wasser"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Kartoffelwürze die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Erhitze 1000 ml [1500 ml | 2000 ml] Wasser im Wasserkocher. Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. In einen großen Topf mit Deckel 1000 ml [1500 ml | 2000 ml] heißes Wasser* geben, 1 TL [1,5 TL | 2 TL] und aufkochen lassen. Gewaschene Drillinge darin 18 – 22 Min. weich garen. Danach durch ein Sieb abgießen.",
@@ -63,7 +72,7 @@
     },
     {
       "title": "Schritt 5",
-      "text": "Ofen auf die Grillfunktion umstellen. Kartoffeln neben den Fenchel auf das Backblech geben und mithilfe eines Topfdeckels leicht andrücken, sodass sie aufplatzen. Tipp: Wenn du für 3 oder 4 Personen kochst, benutze 2 Backbleche. Smashed Potatoes mit „Hello Patatas“, 1 EL [1,5 EL | 2 EL] Olivenöl*, Salz* und Pfeffer* würzen und im oberen Drittel des Ofens 5 Min. knusprig backen.",
+      "text": "Ofen auf die Grillfunktion umstellen. Kartoffeln neben den Fenchel auf das Backblech geben und mithilfe eines Topfdeckels leicht andrücken, sodass sie aufplatzen. Tipp: Wenn du für 3 oder 4 Personen kochst, benutze 2 Backbleche. Smashed Potatoes mit Kartoffelwürze, 1 EL [1,5 EL | 2 EL] Olivenöl*, Salz* und Pfeffer* würzen und im oberen Drittel des Ofens 5 Min. knusprig backen.",
       "imageUrl": "/images/hellofresh/wurziges-dal-curry-mit-smashed-potatoes-step-5.jpg"
     },
     {

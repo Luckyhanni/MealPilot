@@ -15,7 +15,12 @@
   ],
   "ingredients": [
     "250 g Seelachs ohne Haut",
-    "4 g Gewürzmischung „Hello Paprika“",
+    "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,6 g Zwiebelpulver (für die Paprikamischung)",
+    "0,4 g Tomatenpulver (für die Paprikamischung)",
+    "0,2 g Knoblauchpulver (für die Paprikamischung)",
+    "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,4 g Salz (für die Paprikamischung)",
     "50 g Mayonnaise",
     "160 g Brioche Bun, natur",
     "400 g vorw. festk. Kartoffeln",
@@ -31,13 +36,17 @@
   "lastUsed": null,
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
       "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Gewaschene Kartoffeln in je vier Spalten schneiden. Kartoffelspalten auf ein mit Backpapier belegtes Backblech verteilen. Für später auf dem Blech etwas Platz für den Fisch und die Brötchen lassen. Kartoffeln mit 1 EL [1,5 EL | 2 EL] Öl*, etwas Salz* und Pfeffer* vermengen und im Ofen für ca. 30 Min. goldbraun backen.",
       "imageUrl": "/images/hellofresh/fish-and-chips-seelachs-burger-mit-gruenem-salat-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "In einer großen Schüssel Mayonnaise mit der „Hello Paprika“ Gewürzmischung vermengen. Fischfilets von beiden Seiten mit Salz* und Pfeffer* würzen, in die große Schüssel geben und gründlich mit der Mayonnaise marinieren. Danach Pankomehl in die Schüssel zu dem Fisch geben und diesen damit rundherum panieren. Pankomehl gut andrücken.",
+      "text": "In einer großen Schüssel Mayonnaise mit der Paprikamischung vermengen. Fischfilets von beiden Seiten mit Salz* und Pfeffer* würzen, in die große Schüssel geben und gründlich mit der Mayonnaise marinieren. Danach Pankomehl in die Schüssel zu dem Fisch geben und diesen damit rundherum panieren. Pankomehl gut andrücken.",
       "imageUrl": "/images/hellofresh/fish-and-chips-seelachs-burger-mit-gruenem-salat-step-2.jpg"
     },
     {

@@ -19,7 +19,12 @@
     "1 Stück rote Zwiebel",
     "120 g Salatherz (Romana)",
     "5 ml mittelscharfer Senf",
-    "6 g Gewürzmischung „Hello Patatas“",
+    "2,4 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+    "1,2 g Zwiebelpulver (für die Kartoffelwürze)",
+    "0,9 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+    "0,6 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+    "0,3 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+    "0,6 g Salz (für die Kartoffelwürze)",
     "1 Stück Ofenkartoffel",
     "1 Stück Knoblauchzehe",
     "4 g Gemüsebrühpulver",
@@ -34,8 +39,12 @@
   "lastUsed": null,
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Kartoffelwürze die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Karotten schälen und in 1 cm Scheiben schneiden. Kartoffel schälen, längs halbieren und in 0,5 cm Scheiben schneiden. Hälfte der Zwiebel in 1 cm Spalten schneiden. Karotten, Kartoffel und Zwiebelspalten auf ein mit Backpapier belegtes Backblech geben, dabei Platz für das Fleisch lassen. Gemüse mit 1 EL [1,5 EL | 2 EL] Olivenöl*, „Hello Patatas“, Salz* und Pfeffer* vermengen und 20 – 25 Min. goldbraun backen.",
+      "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Karotten schälen und in 1 cm Scheiben schneiden. Kartoffel schälen, längs halbieren und in 0,5 cm Scheiben schneiden. Hälfte der Zwiebel in 1 cm Spalten schneiden. Karotten, Kartoffel und Zwiebelspalten auf ein mit Backpapier belegtes Backblech geben, dabei Platz für das Fleisch lassen. Gemüse mit 1 EL [1,5 EL | 2 EL] Olivenöl*, Kartoffelwürze, Salz* und Pfeffer* vermengen und 20 – 25 Min. goldbraun backen.",
       "imageUrl": "/images/hellofresh/schweinefilet-in-aprikosen-sosse-step-1.jpg"
     },
     {

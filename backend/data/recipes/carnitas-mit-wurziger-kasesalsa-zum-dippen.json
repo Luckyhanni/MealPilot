@@ -16,8 +16,20 @@
   "ingredients": [
     "250 g Pulled Pork",
     "200 g Weizentortillas",
-    "4 g Gewürzmischung „Hello Fiesta“",
-    "2 g Gewürzmischung „Hello Patatas“",
+    "1,6 g Paprikapulver edelsüß (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,8 g Kreuzkümmel, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,4 g Tomatenpulver (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,4 g Knoblauchpulver (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,2 g Piment, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,2 g Zimt, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,2 g Chiliflocken (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,2 g Salz (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,8 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+    "0,4 g Zwiebelpulver (für die Kartoffelwürze)",
+    "0,3 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+    "0,2 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+    "0,1 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+    "0,2 g Salz (für die Kartoffelwürze)",
     "1 Stück Karotte",
     "2 Stück Tomate",
     "150 g Kochsahne",
@@ -31,6 +43,10 @@
     "2 Esslöffel Weißweinessig"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Paprika-Kreuzkümmel-Mischung, Kartoffelwürze)."
+    },
     {
       "title": "Schritt 1",
       "text": "Erhitze 100 ml [150 ml | 200 ml] Wasser im Wasserkocher. Zwiebel halbieren und in feine Streifen schneiden. In einen kleinen Topf mit Deckel 100 ml [150 ml | 200 ml] Wasser* füllen, 2 EL [3 EL | 4 EL] Essig*, 1 TL [1,5 TL | 2 TL] Zucker* und Salz* aufkochen. Hälfte der Zwiebelstreifen dazugeben und 5 Min. köcheln lassen, bis die Zwiebeln weich sind. Topfinhalt in eine kleine Schüssel geben.",
@@ -48,12 +64,12 @@
     },
     {
       "title": "Schritt 4",
-      "text": "In dem kleinen Topf Kochsahne, 2 EL [3 EL | 4 EL] Wasser*, Gouda, „Hello Patatas“ und Pfeffer* vermengen und bis zum Ende des Rezepts erhitzen, bis der Käse geschmolzen ist. Tipp: Falls die Soße zu dick ist, gib esslöffelweiße Wasser* dazu.",
+      "text": "In dem kleinen Topf Kochsahne, 2 EL [3 EL | 4 EL] Wasser*, Gouda, Kartoffelwürze und Pfeffer* vermengen und bis zum Ende des Rezepts erhitzen, bis der Käse geschmolzen ist. Tipp: Falls die Soße zu dick ist, gib esslöffelweiße Wasser* dazu.",
       "imageUrl": "/images/hellofresh/carnitas-mit-wurziger-kasesalsa-zum-dippen-step-4.jpg"
     },
     {
       "title": "Schritt 5",
-      "text": "In der großen Pfanne aus Schritt 3 erneut 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Pulled Pork, Karotte und restliche Zwiebeln darin 3 – 5 Min. scharf anbraten. Pfanneninhalt mit Ketchup, „Hello Fiesta“ und 50 ml [75 ml | 100 ml] Wasser* ablöschen und 1 – 2 Min. einköcheln lassen. Mit Salz*, Pfeffer* und Zucker* abschmecken.",
+      "text": "In der großen Pfanne aus Schritt 3 erneut 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Pulled Pork, Karotte und restliche Zwiebeln darin 3 – 5 Min. scharf anbraten. Pfanneninhalt mit Ketchup, Paprika-Kreuzkümmel-Mischung und 50 ml [75 ml | 100 ml] Wasser* ablöschen und 1 – 2 Min. einköcheln lassen. Mit Salz*, Pfeffer* und Zucker* abschmecken.",
       "imageUrl": "/images/hellofresh/carnitas-mit-wurziger-kasesalsa-zum-dippen-step-5.jpg"
     },
     {

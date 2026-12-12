@@ -24,8 +24,16 @@
     "1 Stück Knoblauchzehe",
     "25 g Pankomehl",
     "100 g Naturjoghurt",
-    "4 g Gewürzmischung „Hello Patatas“",
-    "4 g Gewürzmischung „Hello Mezze“",
+    "1,6 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+    "0,8 g Zwiebelpulver (für die Kartoffelwürze)",
+    "0,6 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+    "0,4 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+    "0,2 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+    "0,4 g Salz (für die Kartoffelwürze)",
+    "1,8 g Tomatenpulver (für die Tomaten-Kreuzkümmel-Mischung)",
+    "1 g Knoblauchpulver (für die Tomaten-Kreuzkümmel-Mischung)",
+    "1 g Kreuzkümmel, gemahlen (für die Tomaten-Kreuzkümmel-Mischung)",
+    "0,2 g Chiliflocken (für die Tomaten-Kreuzkümmel-Mischung)",
     "¾ Teelöffel Salz",
     "nach Geschmack Pfeffer",
     "nach Geschmack Zucker",
@@ -36,8 +44,12 @@
   "lastUsed": null,
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Kartoffelwürze, Tomaten-Kreuzkümmel-Mischung)."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Zwiebel und Knoblauch fein hacken. In einem großen Topf 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Zwiebel und die Hälfte vom Knoblauch darin 1 Min. farblos anschwitzen. Reis, „Hello Patatas“ und Sultaninen hineinrühren. Mit 350 ml [525 ml | 700 ml] Wasser* ablöschen, 0,5 TL [0,75 TL | 1 TL] Salz* hineinrühren und bei niedriger Hitze ca. 10 Min. abgedeckt köcheln lassen. Dann Topf vom Herd nehmen und Reis mindestens 10 Min. abgedeckt ziehen lassen.",
+      "text": "Zwiebel und Knoblauch fein hacken. In einem großen Topf 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Zwiebel und die Hälfte vom Knoblauch darin 1 Min. farblos anschwitzen. Reis, Kartoffelwürze und Sultaninen hineinrühren. Mit 350 ml [525 ml | 700 ml] Wasser* ablöschen, 0,5 TL [0,75 TL | 1 TL] Salz* hineinrühren und bei niedriger Hitze ca. 10 Min. abgedeckt köcheln lassen. Dann Topf vom Herd nehmen und Reis mindestens 10 Min. abgedeckt ziehen lassen.",
       "imageUrl": "/images/hellofresh/bio-rindfleisch-koefte-auf-goldenem-sultaninen-reis-step-1.jpg"
     },
     {
@@ -47,7 +59,7 @@
     },
     {
       "title": "Schritt 3",
-      "text": "Restlichen Knoblauch und die Hälfte vom Schnittlauch in eine große Schüssel geben. Rinderhackfleisch, „Hello Mezze“, 1 EL [1,5 EL | 2 EL] Joghurt und Panko-Mehl hinzufügen. Mit 0,25 TL [0,3 TL | 0,5 TL] Salz* und Pfeffer* würzen und gut vermischen. Aus dieser Mischung 6 [9 | 12] längliche, ca. 1,5 cm dicke Köfte formen.",
+      "text": "Restlichen Knoblauch und die Hälfte vom Schnittlauch in eine große Schüssel geben. Rinderhackfleisch, Tomaten-Kreuzkümmel-Mischung, 1 EL [1,5 EL | 2 EL] Joghurt und Panko-Mehl hinzufügen. Mit 0,25 TL [0,3 TL | 0,5 TL] Salz* und Pfeffer* würzen und gut vermischen. Aus dieser Mischung 6 [9 | 12] längliche, ca. 1,5 cm dicke Köfte formen.",
       "imageUrl": "/images/hellofresh/bio-rindfleisch-koefte-auf-goldenem-sultaninen-reis-step-3.jpg"
     },
     {

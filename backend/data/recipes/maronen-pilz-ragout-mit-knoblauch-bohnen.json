@@ -29,7 +29,11 @@
     "1 Stück rote Zwiebel",
     "10 g Petersilie glatt/Thymian",
     "2 Stück Knoblauchzehe",
-    "5 g Gewürzmischung „Hello Muskat“",
+    "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+    "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+    "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+    "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+    "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
     "20 ml Sojasoße",
     "5 ml mittelscharfer Senf",
     "35 g Tomatenmark",
@@ -41,6 +45,10 @@
     "2.5 Esslöffel pflanzliche Margarine"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Erhitze reichlich Wasser im Wasserkocher. Champignons je nach Größe halbieren oder vierteln. Maronen grob hacken. Zwiebel halbieren und fein würfeln. Knoblauch fein hacken. Petersilien- und Thymianblätter getrennt voneinander fein hacken.",
@@ -58,12 +66,12 @@
     },
     {
       "title": "Schritt 4",
-      "text": "Pfanneninhalt mit Sojasoße, der Hälfte [drei Viertel | gesamten] Senf, der Hälfte „Hello Muskat“, 1 EL [1,5 EL | 2 EL] Balsamicoessig* und 200 ml [300 ml | 400 ml] Wasser* ablöschen. Thymian und Hälfte der Petersilie dazugeben und alles 2 – 4 Min. einkochen lassen, bis die Soße leicht eindickt. Zum Schluss 1 EL [1,5 EL | 2 EL] Margarine* unterrühren und mit Salz* und Pfeffer* abschmecken.",
+      "text": "Pfanneninhalt mit Sojasoße, der Hälfte [drei Viertel | gesamten] Senf, der Hälfte Muskat-Gemüsewürze, 1 EL [1,5 EL | 2 EL] Balsamicoessig* und 200 ml [300 ml | 400 ml] Wasser* ablöschen. Thymian und Hälfte der Petersilie dazugeben und alles 2 – 4 Min. einkochen lassen, bis die Soße leicht eindickt. Zum Schluss 1 EL [1,5 EL | 2 EL] Margarine* unterrühren und mit Salz* und Pfeffer* abschmecken.",
       "imageUrl": "/images/hellofresh/maronen-pilz-ragout-mit-knoblauch-bohnen-step-4.jpg"
     },
     {
       "title": "Schritt 5",
-      "text": "Bohnen durch ein Sieb abgießen und zurück in den Topf geben. Mit restlichem Knoblauch und 0,5 EL [0,75 EL | 1 EL] Margarine* 1 – 2 Min. durchschwenken. Mit Salz* und Pfeffer* abschmecken. Kartoffeln durch das Sieb abgießen, dabei 125 ml [200 ml | 230 ml] Kochwasser auffangen. Kartoffeln zurück in den Topf geben und mit dem aufgefangenen Kochwasser*, restlichem „Hello Muskat“, 1 EL [1,5 EL | 2 EL] Margarine*, Salz* und Pfeffer* mithilfe eines Kartoffelstampfers zu Püree verarbeiten.",
+      "text": "Bohnen durch ein Sieb abgießen und zurück in den Topf geben. Mit restlichem Knoblauch und 0,5 EL [0,75 EL | 1 EL] Margarine* 1 – 2 Min. durchschwenken. Mit Salz* und Pfeffer* abschmecken. Kartoffeln durch das Sieb abgießen, dabei 125 ml [200 ml | 230 ml] Kochwasser auffangen. Kartoffeln zurück in den Topf geben und mit dem aufgefangenen Kochwasser*, restlichem Muskat-Gemüsewürze, 1 EL [1,5 EL | 2 EL] Margarine*, Salz* und Pfeffer* mithilfe eines Kartoffelstampfers zu Püree verarbeiten.",
       "imageUrl": "/images/hellofresh/maronen-pilz-ragout-mit-knoblauch-bohnen-step-5.jpg"
     },
     {

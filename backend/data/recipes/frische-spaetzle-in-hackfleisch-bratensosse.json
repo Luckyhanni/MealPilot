@@ -19,7 +19,12 @@
     "35 g Tomatenmark",
     "12.5 ml Sojasoße",
     "4 g Rinderbrühe",
-    "4 g Gewürzmischung „Hello Paprika“",
+    "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,6 g Zwiebelpulver (für die Paprikamischung)",
+    "0,4 g Tomatenpulver (für die Paprikamischung)",
+    "0,2 g Knoblauchpulver (für die Paprikamischung)",
+    "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,4 g Salz (für die Paprikamischung)",
     "1 Stück Karotte",
     "75 g Sahnejoghurt",
     "1 Stück kleine Salatgurke",
@@ -31,6 +36,10 @@
   ],
   "lastUsed": null,
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Gurke längs halbieren und quer in dünne Halbmonde schneiden. In einer großen Schüssel ein Drittel des Joghurts, süßer Senf, Salz* und Pfeffer* zu einem Dressing verrühren. Gurken hinzugeben und marinieren lassen.",
@@ -48,7 +57,7 @@
     },
     {
       "title": "Schritt 4",
-      "text": "In einer zweiten großen Pfanne ohne Fettzugabe gemischtes Hackfleisch, Karotte und Zwiebel 5 – 6 Min. scharf anbraten. Tomatenmark und „Hello Paprika“ hinzugeben und 1 weitere Min. anbraten.",
+      "text": "In einer zweiten großen Pfanne ohne Fettzugabe gemischtes Hackfleisch, Karotte und Zwiebel 5 – 6 Min. scharf anbraten. Tomatenmark und Paprikamischung hinzugeben und 1 weitere Min. anbraten.",
       "imageUrl": "/images/hellofresh/frische-spaetzle-in-hackfleisch-bratensosse-step-4.jpg"
     },
     {

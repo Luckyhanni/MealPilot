@@ -26,7 +26,15 @@
     "1 Stück Knoblauchzehe",
     "10 ml mittelscharfer Senf",
     "20 g Erdnüsse, geröstet, gesalzen",
-    "4 g Gewürzmischung „Hello Aloha“",
+    "1,2 g Getrocknete Mango, fein gehackt (für die Mango-Zitronen-Würze)",
+    "0,6 g Zucker (für die Mango-Zitronen-Würze)",
+    "0,6 g Kurkuma, gemahlen (für die Mango-Zitronen-Würze)",
+    "0,4 g Zitronenschale, getrocknet (für die Mango-Zitronen-Würze)",
+    "0,4 g Kreuzkümmel, gemahlen (für die Mango-Zitronen-Würze)",
+    "0,2 g Rosmarin, getrocknet (für die Mango-Zitronen-Würze)",
+    "0,2 g Basilikum, getrocknet (für die Mango-Zitronen-Würze)",
+    "0,2 g Chiliflocken (für die Mango-Zitronen-Würze)",
+    "0,2 g Salz (für die Mango-Zitronen-Würze)",
     "4 Esslöffel Olivenöl",
     "1 Esslöffel Honig",
     "nach Geschmack Salz",
@@ -34,6 +42,10 @@
     "1 Teelöffel Weißweinessig"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Mango-Zitronen-Würze die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Kiwis schälen und vierteln. Chilischote (Achtung: scharf!) halbieren, entkernen und grob würfeln. In einem hohen Rührgefäß Kiwi, Chilischote nach Belieben, Senf, 2 EL [3 EL | 4 EL] Olivenöl*, 1 EL [1,5 EL | 2 EL] Honig*, 1 TL [1,5 TL | 2 TL] Essig*, 1 EL [1,5 EL | 2 EL] Wasser*, Salz* und Pfeffer* mithilfe eines Pürierstabs zu einem Dressing verarbeiten.",
@@ -46,12 +58,12 @@
     },
     {
       "title": "Schritt 3",
-      "text": "Hähnchenbrust waagerecht aufschneiden, aber nicht durchschneiden und wie ein Buch aufklappen. Hähnchenbrust rundum mit der Hälfte „Hello Aloha“ und Salz* würzen.",
+      "text": "Hähnchenbrust waagerecht aufschneiden, aber nicht durchschneiden und wie ein Buch aufklappen. Hähnchenbrust rundum mit der Hälfte Mango-Zitronen-Würze und Salz* würzen.",
       "imageUrl": "/images/hellofresh/karibischer-hahnchensalat-mit-kiwi-chili-dressing-step-3.jpg"
     },
     {
       "title": "Schritt 4",
-      "text": "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Bohnen, Zwiebel, Knoblauch und restliches „Hello Aloha“ darin 5 – 6 Min. anbraten. Mit Salz* und Pfeffer* abschmecken. In der Zwischenzeit mit dem Rezept fortfahren.",
+      "text": "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Bohnen, Zwiebel, Knoblauch und restliches Mango-Zitronen-Würze darin 5 – 6 Min. anbraten. Mit Salz* und Pfeffer* abschmecken. In der Zwischenzeit mit dem Rezept fortfahren.",
       "imageUrl": "/images/hellofresh/karibischer-hahnchensalat-mit-kiwi-chili-dressing-step-4.jpg"
     },
     {

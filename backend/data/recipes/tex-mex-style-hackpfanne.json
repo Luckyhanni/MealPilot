@@ -21,7 +21,14 @@
     "100 g saure Sahne, Bio",
     "50 g junger Gouda, gerieben",
     "25 g Ketchup",
-    "4 g Gewürzmischung „Hello Fiesta“",
+    "1,6 g Paprikapulver edelsüß (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,8 g Kreuzkümmel, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,4 g Tomatenpulver (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,4 g Knoblauchpulver (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,2 g Piment, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,2 g Zimt, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,2 g Chiliflocken (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,2 g Salz (für die Paprika-Kreuzkümmel-Mischung)",
     "4 g Hühnerbrühe",
     "1 Esslöffel Öl",
     "1 Esslöffel Butter",
@@ -31,13 +38,17 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprika-Kreuzkümmel-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
       "text": "Erhitze 1.000 ml [1.500 ml | 2.000 ml] Wasser im Wasserkocher. In einen großen Topf 1.000 ml [1.500 ml | 2.000 ml] heißes Wasser* füllen. Reis einrühren und leicht salzen*. Beides zusammen zum Kochen bringen und ca. 12 Min. abgedeckt kochen, bis der Reis gar ist. Nach der Garzeit durch ein Sieb abgießen.",
       "imageUrl": "/images/hellofresh/tex-mex-style-hackpfanne-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "Zwiebel in Streifen schneiden. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Hackfleisch und Zwiebelstreifen 4 – 6 Min. darin anbraten. Coleslaw-Mix, „Hello Fiesta“, Hühnerbrühe, Salz* und Pfeffer* dazugeben und weitere 2 – 3 Min. anbraten. Pfanne mit Ketchup und 50 ml [75 ml | 100 ml] Wasser* ablöschen. Mit Käse bedecken und 1 – 2 Min. abgedeckt kochen, bis er geschmolzen ist.",
+      "text": "Zwiebel in Streifen schneiden. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Hackfleisch und Zwiebelstreifen 4 – 6 Min. darin anbraten. Coleslaw-Mix, Paprika-Kreuzkümmel-Mischung, Hühnerbrühe, Salz* und Pfeffer* dazugeben und weitere 2 – 3 Min. anbraten. Pfanne mit Ketchup und 50 ml [75 ml | 100 ml] Wasser* ablöschen. Mit Käse bedecken und 1 – 2 Min. abgedeckt kochen, bis er geschmolzen ist.",
       "imageUrl": "/images/hellofresh/tex-mex-style-hackpfanne-step-2.jpg"
     },
     {

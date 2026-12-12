@@ -16,7 +16,11 @@
     "250 g Hähnchengeschnetzeltes",
     "25 g Pankomehl",
     "20 g Aioli",
-    "4 g Gewürzmischung „Hello Souflaki“",
+    "1,2 g Knoblauchpulver (für die Griechische Oregano-Mischung)",
+    "1 g Oregano, getrocknet (für die Griechische Oregano-Mischung)",
+    "0,8 g Tomatenpulver (für die Griechische Oregano-Mischung)",
+    "0,8 g Paprikapulver edelsüß (für die Griechische Oregano-Mischung)",
+    "0,2 g Cayennepfeffer (für die Griechische Oregano-Mischung)",
     "150 g Salatherz (Romana)",
     "1 Stück rote Spitzpaprika",
     "1 Stück kleine Salatgurke",
@@ -29,13 +33,17 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Griechische Oregano-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Spitzpaprika in 0,5 cm Ringe schneiden. Kichererbsen durch ein Sieb abgießen. In einer großen Schüssel Hähnchengeschnetzeltes mit Aioli und Hälfte „Hello Souflaki“ vermengen. Pankomehl in die Schüssel geben und durchmischen, sodass das Hähnchen damit gut ummantelt ist.",
+      "text": "Spitzpaprika in 0,5 cm Ringe schneiden. Kichererbsen durch ein Sieb abgießen. In einer großen Schüssel Hähnchengeschnetzeltes mit Aioli und Hälfte Griechische Oregano-Mischung vermengen. Pankomehl in die Schüssel geben und durchmischen, sodass das Hähnchen damit gut ummantelt ist.",
       "imageUrl": "/images/hellofresh/hahnchen-souflaki-bites-auf-griechischem-salat-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Paniertes Hähnchen, Kichererbsen, Spitzpaprika und restliches „Hello Souflaki“ darin 3 – 4 Min. braten, bis das Fleisch innen nicht mehr rosa ist. Gurke längs halbieren und in 0,5 cm Halbmonde schneiden. Salat in 2 cm Streifen schneiden. In einer zweiten großen Schüssel Buttermilch-Zitronen-Dressing mit Gurke und Salat vermengen. Mit Salz*, Pfeffer* und etwas Essig* abschmecken.",
+      "text": "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Paniertes Hähnchen, Kichererbsen, Spitzpaprika und restliches Griechische Oregano-Mischung darin 3 – 4 Min. braten, bis das Fleisch innen nicht mehr rosa ist. Gurke längs halbieren und in 0,5 cm Halbmonde schneiden. Salat in 2 cm Streifen schneiden. In einer zweiten großen Schüssel Buttermilch-Zitronen-Dressing mit Gurke und Salat vermengen. Mit Salz*, Pfeffer* und etwas Essig* abschmecken.",
       "imageUrl": "/images/hellofresh/hahnchen-souflaki-bites-auf-griechischem-salat-step-2.jpg"
     },
     {

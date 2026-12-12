@@ -19,6 +19,7 @@ import {
 } from "./recipeClassification.js";
 import { enrichRecipeFromSourceUrl } from "./hellofreshImporter.js";
 import { defaultCategoryThresholds } from "./categoryThresholds.js";
+import { isSpiceMixIngredient, normalizeRecipeSpices } from "./recipeSpices.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -246,7 +247,7 @@ const defaultDailyMealCounts = Object.fromEntries(
 async function readJson<T>(file: string, fallback: T): Promise<T> {
   const value = await readStore<T>(file, fallback);
   if (file === "recipes.json" && Array.isArray(value)) {
-    return value.map(normalizeRecipeOverrides) as T;
+    return value.map((recipe) => normalizeRecipeSpices(normalizeRecipeOverrides(recipe))) as T;
   }
   return value;
 }
@@ -866,6 +867,7 @@ function getRecipeNutritionPerServing(recipe: Recipe) {
 }
 
 function enrichRecipe(recipe: Recipe): Recipe {
+  recipe = normalizeRecipeSpices(recipe);
   const price = estimateRecipeCost(recipe);
   const nutritionPerServing = getRecipeNutritionPerServing(recipe);
   return {
@@ -1296,6 +1298,7 @@ const FLEISCH_REGEX =
   /(hähnchen|chicken|rind|steak|hack|hackfleisch|bacon|schwein|schnitzel|bratwurst|köfte|koefte|pulled chicken)/i;
 
 function categoryForItem(name: string) {
+  if (isSpiceMixIngredient(name)) return "Saucen, Gewürze & Vorrat";
   const n = name.toLowerCase();
   if (FLEISCH_REGEX.test(n) || /(garnelen|fisch|seelachs|lachs|ribs|spareribs|\bei\b|eier)/.test(n))
     return "Protein";
@@ -1459,6 +1462,7 @@ function getRecipeShoppingItems(
   settings: Settings,
   recipeMultiplier = 1,
 ): NormalizedShoppingItem[] {
+  recipe = normalizeRecipeSpices(recipe);
   const peopleFactor = 1 + settings.girlfriendPortionFactor;
   const parsed: NormalizedShoppingItem[] = [];
 
@@ -1490,6 +1494,7 @@ function getRecipeShoppingItems(
 }
 
 function normalizeShoppingKey(name: string, unit: string) {
+  if (isSpiceMixIngredient(name)) return `${name}__${unit.toLowerCase()}`;
   const n = name.toLowerCase().trim();
   const aliases: [RegExp, string][] = [
     [/^bio\s+/, ""],
@@ -1548,8 +1553,10 @@ function formatAmount(amount: number, unit: string) {
     const suffix = unit.includes("trocken") ? " kg trocken" : " kg";
     return `${String(kg).replace(".", ",")}${suffix}`;
   }
-  rounded = Math.max(1, Math.round(amount));
-  return `${rounded} ${unit}`;
+  rounded = unit === "g" && amount < 10
+    ? Math.max(0.1, Math.round(amount * 10) / 10)
+    : Math.max(1, Math.round(amount));
+  return `${String(rounded).replace(".", ",")} ${unit}`;
 }
 
 function roundUpToPackage(amount: number, packageSize: number) {
@@ -1811,7 +1818,7 @@ function buildShoppingListForSlots(
         priceEstimatedFallback: price.fallback,
         priceEntryKey: price.entryKey,
         pantryDefault: price.pantryDefault,
-        source: v.sources.has("hellofresh") ? "HelloFresh-Zutaten" : v.sources.has("fallback") ? "geschätzt" : "Shake",
+        source: v.sources.has("hellofresh") ? "Rezeptzutaten" : v.sources.has("fallback") ? "geschätzt" : "Shake",
       };
     })
     .sort(

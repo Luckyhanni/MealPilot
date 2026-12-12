@@ -22,7 +22,12 @@
     "100 g Sweet Chili Soße",
     "25 g vegane Mayonnaise",
     "16 ml Sriracha Sauce",
-    "2 g Gewürzmischung „Hello Paprika“",
+    "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,3 g Zwiebelpulver (für die Paprikamischung)",
+    "0,2 g Tomatenpulver (für die Paprikamischung)",
+    "0,1 g Knoblauchpulver (für die Paprikamischung)",
+    "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,2 g Salz (für die Paprikamischung)",
     "10 g Sesamsamen",
     "4 g Maisstärke",
     "350 ml Wasser",
@@ -31,6 +36,10 @@
     "nach Geschmack Zucker"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "In einen kleinen Topf mit Deckel 350 ml [525 ml | 700 ml] heißes Wasser* füllen. 0,25 TL [0,5 TL | 0,5 TL] Salz* dazugeben und aufkochen lassen. Reis zugeben und bei niedriger Hitze 12 Min. abgedeckt köcheln lassen, bis das Wasser* aufgesaugt ist.",
@@ -53,7 +62,7 @@
     },
     {
       "title": "Schritt 5",
-      "text": "Vegane Filets in Streifen schneiden. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Filetstreifen darin 4 – 6 Min. rundherum goldbraun anbraten. Maisstärke und „Hello Paprika“ darüber verteilen und 30 Sek. weiterbraten. Mit 2 EL vom Sweet-Chili-Dip und 50 ml [75 ml | 100 ml] Wasser* ablöschen und kurz einköcheln lassen.",
+      "text": "Vegane Filets in Streifen schneiden. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Filetstreifen darin 4 – 6 Min. rundherum goldbraun anbraten. Maisstärke und Paprikamischung darüber verteilen und 30 Sek. weiterbraten. Mit 2 EL vom Sweet-Chili-Dip und 50 ml [75 ml | 100 ml] Wasser* ablöschen und kurz einköcheln lassen.",
       "imageUrl": "/images/hellofresh/veganes-bang-bang-chicken-step-5.jpg"
     },
     {

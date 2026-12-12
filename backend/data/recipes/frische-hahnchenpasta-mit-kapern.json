@@ -22,7 +22,14 @@
     "390 g stückige Tomaten",
     "35 g Kapern",
     "20 g Hartkäse ital. Art, gerieben",
-    "4 g Gewürzmischung „Hello Buon Appetito“",
+    "1,6 g Tomatenpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,6 g Rosmarin, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,6 g Oregano, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,4 g Basilikum, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,2 g Thymian, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,2 g Zwiebelpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,2 g Knoblauchpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,2 g Chiliflocken (für die Tomaten-Kräuter-Mischung)",
     "4 g Hühnerbrühe",
     "1 Teelöffel Butter",
     "1 Teelöffel Honig",
@@ -31,8 +38,12 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Tomaten-Kräuter-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Erhitze reichlich Wasser im Wasserkocher. In einen großen Topf reichlich heißes Wasser* füllen, salzen* und aufkochen lassen. Porreeenden abschneiden und längs halbieren. Dann unter fließendem, kalten Wasser waschen und anschließend in feine Halbmonde schneiden. Eine Pfanne auf mittelhoher Stufe erhitzen. Hähnchenstreifen, Porree und stückige Tomaten hineingeben und mit Hühnerbrühe und „Hello Buon Appetito“ würzen. Zugedeckt 10 – 12 Min. köcheln lassen.",
+      "text": "Erhitze reichlich Wasser im Wasserkocher. In einen großen Topf reichlich heißes Wasser* füllen, salzen* und aufkochen lassen. Porreeenden abschneiden und längs halbieren. Dann unter fließendem, kalten Wasser waschen und anschließend in feine Halbmonde schneiden. Eine Pfanne auf mittelhoher Stufe erhitzen. Hähnchenstreifen, Porree und stückige Tomaten hineingeben und mit Hühnerbrühe und Tomaten-Kräuter-Mischung würzen. Zugedeckt 10 – 12 Min. köcheln lassen.",
       "imageUrl": "/images/hellofresh/frische-hahnchenpasta-mit-kapern-step-1.jpg"
     },
     {

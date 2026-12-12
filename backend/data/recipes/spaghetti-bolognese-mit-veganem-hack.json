@@ -25,7 +25,14 @@
     "390 g stückige Tomaten",
     "20 g Sonnenblumenkerne",
     "25 ml Sojasoße",
-    "2 g Gewürzmischung „Hello Buon Appetito“",
+    "0,8 g Tomatenpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,3 g Rosmarin, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,3 g Oregano, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,2 g Basilikum, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,1 g Thymian, getrocknet (für die Tomaten-Kräuter-Mischung)",
+    "0,1 g Zwiebelpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,1 g Knoblauchpulver (für die Tomaten-Kräuter-Mischung)",
+    "0,1 g Chiliflocken (für die Tomaten-Kräuter-Mischung)",
     "4 g Gemüsebrühpulver",
     "160 g Hackfleisch auf pflanzlicher Basis",
     "150 ml Wasser",
@@ -35,6 +42,10 @@
     "2 Esslöffel Olivenöl"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Tomaten-Kräuter-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Erhitze reichlich Wasser im Wasserkocher. Knoblauch fein hacken. Zwiebel fein würfeln. Karotte längs halbieren und in 0,5 cm Stücke schneiden. Tomaten in 1 cm Würfel schneiden. Basilikumblätter in feine Streifen schneiden, Stiele dabei aufbewahren.",
@@ -47,7 +58,7 @@
     },
     {
       "title": "Schritt 3",
-      "text": "Veganes Hack dazugeben und 1 – 2 Min. anbraten. Zwiebel und Knoblauch dazugeben und 30 Sek. mit anbraten. Tipp: Falls Du frischen Knoblauch magst, halte etwas für die marinierten Tomaten zurück. Pfanneninhalt mit Sojasoße, stückigen Tomaten, „Hello Buon Appetito“, Gemüsebrühe und 150 ml [225 ml | 300 ml] Wasser* ablöschen und einmal aufkochen lassen. Hitze reduzieren, Basilikumstiele dazugeben und abgedeckt 10 – 12 Min. köcheln lassen.",
+      "text": "Veganes Hack dazugeben und 1 – 2 Min. anbraten. Zwiebel und Knoblauch dazugeben und 30 Sek. mit anbraten. Tipp: Falls Du frischen Knoblauch magst, halte etwas für die marinierten Tomaten zurück. Pfanneninhalt mit Sojasoße, stückigen Tomaten, Tomaten-Kräuter-Mischung, Gemüsebrühe und 150 ml [225 ml | 300 ml] Wasser* ablöschen und einmal aufkochen lassen. Hitze reduzieren, Basilikumstiele dazugeben und abgedeckt 10 – 12 Min. köcheln lassen.",
       "imageUrl": "/images/hellofresh/spaghetti-bolognese-mit-veganem-hack-step-3.jpg"
     },
     {

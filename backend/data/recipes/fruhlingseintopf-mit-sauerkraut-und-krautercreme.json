@@ -23,9 +23,24 @@
     "½ Packung Sauerkraut",
     "400 g mehligk. Kartoffeln",
     "2 Stück Karotte",
-    "3 g Gewürzmischung „Hello Smoky Paprika“",
-    "4 g Gewürzmischung „Hello Paprika“",
-    "5 g Gewürzmischung „Hello Muskat“",
+    "1,4 g Paprikapulver geräuchert (für die Rauchpaprikamischung)",
+    "0,6 g Paprikapulver edelsüß (für die Rauchpaprikamischung)",
+    "0,3 g Schwarzer Pfeffer, gemahlen (für die Rauchpaprikamischung)",
+    "0,3 g Senfpulver (für die Rauchpaprikamischung)",
+    "0,1 g Chiliflocken (für die Rauchpaprikamischung)",
+    "0,2 g Zucker (für die Rauchpaprikamischung)",
+    "0,1 g Salz (für die Rauchpaprikamischung)",
+    "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,6 g Zwiebelpulver (für die Paprikamischung)",
+    "0,4 g Tomatenpulver (für die Paprikamischung)",
+    "0,2 g Knoblauchpulver (für die Paprikamischung)",
+    "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,4 g Salz (für die Paprikamischung)",
+    "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+    "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+    "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+    "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+    "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
     "35 g Knoblauch & Zwiebel gehackt in Rapsöl",
     "12.5 ml Sojasoße",
     "10 g Petersilie glatt/Majoran",
@@ -39,13 +54,17 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Rauchpaprikamischung, Paprikamischung, Muskat-Gemüsewürze)."
+    },
+    {
       "title": "Schritt 1",
       "text": "Kartoffeln schälen und in 2 cm Würfel schneiden. Karotten schälen, längs halbieren und in 1 cm Halbmonde schneiden. Blätter der Kräuter fein hacken.",
       "imageUrl": "/images/hellofresh/fruhlingseintopf-mit-sauerkraut-und-krautercreme-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "In einem großen Topf Knoblauch und Zwiebel gehackt in Rapsöl erhitzen und ca. 1 Min. anschwitzen. „Hello Paprika“, „Hello Smoky Paprika“, „Hello Muskat“, die Hälfte [zwei Drittel | die ganze] Sojasoße und die Hälfte [zwei Drittel | das ganze] Tomatenmark hinzufügen und 1 – 2 Min. mit anschwitzen.",
+      "text": "In einem großen Topf Knoblauch und Zwiebel gehackt in Rapsöl erhitzen und ca. 1 Min. anschwitzen. Paprikamischung, Rauchpaprikamischung, Muskat-Gemüsewürze, die Hälfte [zwei Drittel | die ganze] Sojasoße und die Hälfte [zwei Drittel | das ganze] Tomatenmark hinzufügen und 1 – 2 Min. mit anschwitzen.",
       "imageUrl": "/images/hellofresh/fruhlingseintopf-mit-sauerkraut-und-krautercreme-step-2.jpg"
     },
     {

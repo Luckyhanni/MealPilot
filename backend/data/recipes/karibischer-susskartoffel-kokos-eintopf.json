@@ -24,7 +24,15 @@
     "1 Stück Knoblauchzehe",
     "10 g Petersilie glatt/Schnittlauch",
     "250 ml Kokosmilch",
-    "4 g Gewürzmischung „Hello Aloha“",
+    "1,2 g Getrocknete Mango, fein gehackt (für die Mango-Zitronen-Würze)",
+    "0,6 g Zucker (für die Mango-Zitronen-Würze)",
+    "0,6 g Kurkuma, gemahlen (für die Mango-Zitronen-Würze)",
+    "0,4 g Zitronenschale, getrocknet (für die Mango-Zitronen-Würze)",
+    "0,4 g Kreuzkümmel, gemahlen (für die Mango-Zitronen-Würze)",
+    "0,2 g Rosmarin, getrocknet (für die Mango-Zitronen-Würze)",
+    "0,2 g Basilikum, getrocknet (für die Mango-Zitronen-Würze)",
+    "0,2 g Chiliflocken (für die Mango-Zitronen-Würze)",
+    "0,2 g Salz (für die Mango-Zitronen-Würze)",
     "6 g Gemüsebrühpulver",
     "8 g Maisstärke",
     "300 g Wasser",
@@ -36,8 +44,12 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Mango-Zitronen-Würze die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Petersilie in grobe Stücke schneiden, in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und in eine kleine Schüssel umfüllen. Chili halbieren, entkernen und in ca. 2 cm lange Stücke schneiden (Achtung: scharf!). Chili in den Mixtopf geben und 3 Sek./Stufe 8 zerkleinern. g [120 g | 160 g] Kokosmilch, 100 g [120 g| 200 g] Wasser*, 100 g [150 g | 200 g] Mehl* , Maisstärke, ein Viertel „Hello Aloha“ und eine Prise Salz* zugeben und 30 Sek./Stufe 5 verquirlen. Teig in eine große Schüssel umfüllen.",
+      "text": "Petersilie in grobe Stücke schneiden, in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und in eine kleine Schüssel umfüllen. Chili halbieren, entkernen und in ca. 2 cm lange Stücke schneiden (Achtung: scharf!). Chili in den Mixtopf geben und 3 Sek./Stufe 8 zerkleinern. g [120 g | 160 g] Kokosmilch, 100 g [120 g| 200 g] Wasser*, 100 g [150 g | 200 g] Mehl* , Maisstärke, ein Viertel Mango-Zitronen-Würze und eine Prise Salz* zugeben und 30 Sek./Stufe 5 verquirlen. Teig in eine große Schüssel umfüllen.",
       "imageUrl": "/images/hellofresh/karibischer-susskartoffel-kokos-eintopf-step-1.jpg"
     },
     {
@@ -47,7 +59,7 @@
     },
     {
       "title": "Schritt 3",
-      "text": "Stückige Tomaten, Gemüsebrühe, restliches „Hello Aloha“, 150 g [200 g | 250 g] Wasser , Salz* und Pfeffer* in den Mixtopf zugeben, Varoma aufsetzen und 15 Min. [16 Min. | 17 Min.]/Varoma/Reverse/Stufe 1 kochen. Währenddessen Avocado halbieren, entkernen und Fruchtfleisch in feine Streifen schneiden. Schnittlauch in feine Röllchen schneiden und unter den Pfannkuchenteig mischen.",
+      "text": "Stückige Tomaten, Gemüsebrühe, restliches Mango-Zitronen-Würze, 150 g [200 g | 250 g] Wasser , Salz* und Pfeffer* in den Mixtopf zugeben, Varoma aufsetzen und 15 Min. [16 Min. | 17 Min.]/Varoma/Reverse/Stufe 1 kochen. Währenddessen Avocado halbieren, entkernen und Fruchtfleisch in feine Streifen schneiden. Schnittlauch in feine Röllchen schneiden und unter den Pfannkuchenteig mischen.",
       "imageUrl": "/images/hellofresh/karibischer-susskartoffel-kokos-eintopf-step-3.jpg"
     },
     {

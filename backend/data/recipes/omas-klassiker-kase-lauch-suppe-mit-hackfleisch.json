@@ -15,7 +15,11 @@
     "1 Stück Zwiebel",
     "50 g gereifter Gouda, geraspelt",
     "6 g Hühnerbrühe",
-    "5 g Gewürzmischung „Hello Muskat“",
+    "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+    "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+    "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+    "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+    "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
     "1 Stück Knoblauchzehe",
     "200 g mehligk. Kartoffeln",
     "10 g Petersilie glatt/Schnittlauch",
@@ -29,13 +33,17 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
       "text": "Porree längs halbieren, auswaschen und in 0,5 cm dicke Stücke schneiden. Zwiebel grob würfeln Knoblauch grob hacken. Kartoffeln schälen und in 2 cm Würfel schneiden.",
       "imageUrl": "/images/hellofresh/omas-klassiker-kase-lauch-suppe-mit-hackfleisch-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "In einem großen Topf mit Deckel 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Kartoffelwürfel, Porree, Zwiebel und Knoblauch darin 2 Min. farblos anschwitzen. Topfinhalt mit 450 ml [675ml | 900 ml] Wasser*, Hühnerbrühpulver und „Hello Muskat“ ablöschen und 15 Min. abgedeckt köcheln.",
+      "text": "In einem großen Topf mit Deckel 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Kartoffelwürfel, Porree, Zwiebel und Knoblauch darin 2 Min. farblos anschwitzen. Topfinhalt mit 450 ml [675ml | 900 ml] Wasser*, Hühnerbrühpulver und Muskat-Gemüsewürze ablöschen und 15 Min. abgedeckt köcheln.",
       "imageUrl": "/images/hellofresh/omas-klassiker-kase-lauch-suppe-mit-hackfleisch-step-2.jpg"
     },
     {

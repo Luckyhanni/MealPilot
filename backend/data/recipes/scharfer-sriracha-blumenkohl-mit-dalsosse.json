@@ -25,7 +25,12 @@
     "10 g Mandeln",
     "8 ml Sriracha Sauce",
     "4 g Kokosflocken",
-    "4 g Gewürzmischung „Hello Paprika“",
+    "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+    "0,6 g Zwiebelpulver (für die Paprikamischung)",
+    "0,4 g Tomatenpulver (für die Paprikamischung)",
+    "0,2 g Knoblauchpulver (für die Paprikamischung)",
+    "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+    "0,4 g Salz (für die Paprikamischung)",
     "3 Esslöffel Öl",
     "350 ml Wasser",
     "nach Geschmack Salz",
@@ -33,8 +38,12 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
-      "text": "Erhitze reichlich Wasser im Wasserkocher. Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Blumenkohl in mundgerechte Röschen aufteilen. In einer großen Schüssel Blumenkohl, 2 EL [3 EL | 4 EL] Öl*, Sriracha, „Hello Paprika“, Salz* und Pfeffer* vermengen, auf ein mit Backpapier belegtes Backblech geben und im oberen Drittel des Ofens 20 – 25 Min. garen, bis der Blumenkohl stark gebräunt ist.",
+      "text": "Erhitze reichlich Wasser im Wasserkocher. Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Blumenkohl in mundgerechte Röschen aufteilen. In einer großen Schüssel Blumenkohl, 2 EL [3 EL | 4 EL] Öl*, Sriracha, Paprikamischung, Salz* und Pfeffer* vermengen, auf ein mit Backpapier belegtes Backblech geben und im oberen Drittel des Ofens 20 – 25 Min. garen, bis der Blumenkohl stark gebräunt ist.",
       "imageUrl": "/images/hellofresh/scharfer-sriracha-blumenkohl-mit-dalsosse-step-1.jpg"
     },
     {

@@ -20,7 +20,11 @@
     "100 g Raclette-Käse",
     "400 g frische Eierspätzle",
     "150 g Kochsahne",
-    "5 g Gewürzmischung „Hello Muskat“",
+    "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+    "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+    "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+    "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+    "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
     "1 Stück Porree",
     "1 Stück Apfel",
     "1 Stück Zwiebel",
@@ -33,6 +37,10 @@
     "nach Geschmack Pfeffer"
   ],
   "instructions": [
+    {
+      "title": "Gewürze mischen",
+      "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+    },
     {
       "title": "Schritt 1",
       "text": "Porree längs halbieren, gründlich auswaschen und in 1 cm Halbmonde schneiden. Apfel vierteln, entkernen und in 1 cm Würfel schneiden. Zwiebel grob würfeln. Petersilienblätter grob hacken.",
@@ -55,7 +63,7 @@
     },
     {
       "title": "Schritt 5",
-      "text": "Pfanneninhalt mit Kochsahne, „Hello Muskat“ und 150 ml [225 ml | 300 ml] Wasser* ablöschen. Raclette-Käse unterrühren, bis er geschmolzen ist. Mit Salz* und kräftig Pfeffer* abschmecken.",
+      "text": "Pfanneninhalt mit Kochsahne, Muskat-Gemüsewürze und 150 ml [225 ml | 300 ml] Wasser* ablöschen. Raclette-Käse unterrühren, bis er geschmolzen ist. Mit Salz* und kräftig Pfeffer* abschmecken.",
       "imageUrl": "/images/hellofresh/spatzle-in-raclett-kase-sosse-step-5.jpg"
     },
     {

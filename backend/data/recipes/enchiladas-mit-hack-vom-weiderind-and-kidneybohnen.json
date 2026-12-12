@@ -11,7 +11,14 @@
     "high protein"
   ],
   "ingredients": [
-    "6 g Gewürzmischung „Hello Fiesta“",
+    "2,4 g Paprikapulver edelsüß (für die Paprika-Kreuzkümmel-Mischung)",
+    "1,2 g Kreuzkümmel, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,6 g Tomatenpulver (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,6 g Knoblauchpulver (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,3 g Piment, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,3 g Zimt, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,3 g Chiliflocken (für die Paprika-Kreuzkümmel-Mischung)",
+    "0,3 g Salz (für die Paprika-Kreuzkümmel-Mischung)",
     "75 g junger Gouda, gerieben",
     "75 g Naturjoghurt",
     "380 g Kidneybohnen",
@@ -24,13 +31,17 @@
   ],
   "instructions": [
     {
+      "title": "Gewürze mischen",
+      "text": "Für die Paprika-Kreuzkümmel-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+    },
+    {
       "title": "Schritt 1",
       "text": "Bohnen durch ein Sieb abgießen. In einer großen Pfanne ohne Fettzugabe Hackfleisch 2 – 3 Min. anbraten, bis es leicht bräunt. Bohnen dazugeben und 2 – 3 Min. mitbraten. Backofen währenddessen auf Grillfunktion schalten.",
       "imageUrl": "/images/hellofresh/enchiladas-mit-hack-vom-weiderind-and-kidneybohnen-step-1.jpg"
     },
     {
       "title": "Schritt 2",
-      "text": "Tomate würfeln. Tomatenwürfel in die Pfanne geben und mit „Hello Fiesta“, Salz* und Pfeffer* würzen und 1 Min. mitbraten lassen. Tortillas mit Bohnen-Hack-Mischung füllen, aufrollen und in eine Auflaufform geben und mit Käse toppen.",
+      "text": "Tomate würfeln. Tomatenwürfel in die Pfanne geben und mit Paprika-Kreuzkümmel-Mischung, Salz* und Pfeffer* würzen und 1 Min. mitbraten lassen. Tortillas mit Bohnen-Hack-Mischung füllen, aufrollen und in eine Auflaufform geben und mit Käse toppen.",
       "imageUrl": "/images/hellofresh/enchiladas-mit-hack-vom-weiderind-and-kidneybohnen-step-2.jpg"
     },
     {

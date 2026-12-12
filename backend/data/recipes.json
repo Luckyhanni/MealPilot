@@ -95,11 +95,22 @@
       "50 g Ketchup",
       "16 ml Sriracha Sauce",
       "16 ml Worcester Sauce",
-      "4 g Gewürzmischung „Hello Paprika“",
+      "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,6 g Zwiebelpulver (für die Paprikamischung)",
+      "0,4 g Tomatenpulver (für die Paprikamischung)",
+      "0,2 g Knoblauchpulver (für die Paprikamischung)",
+      "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,4 g Salz (für die Paprikamischung)",
       "50 g Mayonnaise",
       "10 ml mittelscharfer Senf",
       "1 Stück Salatherz (Romana)",
-      "3 g Gewürzmischung „Hello Smoky Paprika“",
+      "1,4 g Paprikapulver geräuchert (für die Rauchpaprikamischung)",
+      "0,6 g Paprikapulver edelsüß (für die Rauchpaprikamischung)",
+      "0,3 g Schwarzer Pfeffer, gemahlen (für die Rauchpaprikamischung)",
+      "0,3 g Senfpulver (für die Rauchpaprikamischung)",
+      "0,1 g Chiliflocken (für die Rauchpaprikamischung)",
+      "0,2 g Zucker (für die Rauchpaprikamischung)",
+      "0,1 g Salz (für die Rauchpaprikamischung)",
       "40 g Hartkäse ital. Art, gerieben",
       "2 Esslöffel Butter",
       "1 Esslöffel Weißweinessig",
@@ -110,8 +121,12 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Paprikamischung, Rauchpaprikamischung)."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Tipp: Alternativ kannst Du auch den Grill vorheizen. Kartoffeln längs halbieren und mehrfach mit einer Gabel einstechen. Tipp: Wenn Du grillen möchtest, wickle die Kartoffeln ganz in Alufolie ein und gare sie 30 – 40 Min. in der heißen Glut. In einer großen Schüssel Hähnchenschenkel in Kräutermarinade mit „Hello Paprika“, Salz* und Pfeffer* vermengen.",
+        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Tipp: Alternativ kannst Du auch den Grill vorheizen. Kartoffeln längs halbieren und mehrfach mit einer Gabel einstechen. Tipp: Wenn Du grillen möchtest, wickle die Kartoffeln ganz in Alufolie ein und gare sie 30 – 40 Min. in der heißen Glut. In einer großen Schüssel Hähnchenschenkel in Kräutermarinade mit Paprikamischung, Salz* und Pfeffer* vermengen.",
         "imageUrl": "/images/hellofresh/american-bbq-paprika-haehnchenkeule-step-1.jpg"
       },
       {
@@ -131,7 +146,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "In einen kleinen Topf Ketchup, Sriracha (Achtung: scharf!), „Hello Smoky Paprika“, restliche Worcestersauce, 1 TL [1,5 TL | 2 TL] Zucker*, Salz* und Pfeffer* geben und 1 – 2 Min. darin aufkochen. Hitze reduzieren und 2 EL [3 EL | 4 EL] kalte Butter* unterrühren. Ggf. warm halten.",
+        "text": "In einen kleinen Topf Ketchup, Sriracha (Achtung: scharf!), Rauchpaprikamischung, restliche Worcestersauce, 1 TL [1,5 TL | 2 TL] Zucker*, Salz* und Pfeffer* geben und 1 – 2 Min. darin aufkochen. Hitze reduzieren und 2 EL [3 EL | 4 EL] kalte Butter* unterrühren. Ggf. warm halten.",
         "imageUrl": "/images/hellofresh/american-bbq-paprika-haehnchenkeule-step-5.jpg"
       },
       {
@@ -186,15 +201,36 @@
       "1 Stück Blumenkohl",
       "1 Stück Ofenkartoffel",
       "1 Stück Karotte",
-      "6 g Gewürzmischung „Hello Piri Piri“",
+      "2,1 g Paprikapulver edelsüß (für die Piri-Piri-Mischung)",
+      "0,6 g Paprikapulver geräuchert (für die Piri-Piri-Mischung)",
+      "0,6 g Chiliflocken (für die Piri-Piri-Mischung)",
+      "0,3 g Ingwer, gemahlen (für die Piri-Piri-Mischung)",
+      "0,3 g Schwarzer Pfeffer, gemahlen (für die Piri-Piri-Mischung)",
+      "0,3 g Koriandersaat, gemahlen (für die Piri-Piri-Mischung)",
+      "0,3 g Knoblauchpulver (für die Piri-Piri-Mischung)",
+      "0,3 g Orangenschale, getrocknet (für die Piri-Piri-Mischung)",
+      "0,3 g Majoran, getrocknet (für die Piri-Piri-Mischung)",
+      "0,6 g Zucker (für die Piri-Piri-Mischung)",
+      "0,3 g Salz (für die Piri-Piri-Mischung)",
       "75 g Joghurt",
       "1 Stück Knoblauchzehe",
-      "2 g Gewürzmischung „Hello Kokos Curry“",
+      "0,8 g Kokosraspeln (für die Kokos-Curry-Mischung)",
+      "0,3 g Kreuzkümmel, gemahlen (für die Kokos-Curry-Mischung)",
+      "0,2 g Zucker (für die Kokos-Curry-Mischung)",
+      "0,2 g Bockshornklee, gemahlen (für die Kokos-Curry-Mischung)",
+      "0,2 g Kardamom, gemahlen (für die Kokos-Curry-Mischung)",
+      "0,1 g Chiliflocken (für die Kokos-Curry-Mischung)",
+      "0,1 g Nelken, gemahlen (für die Kokos-Curry-Mischung)",
+      "0,1 g Salz (für die Kokos-Curry-Mischung)",
       "nach Geschmack Pfeffer",
       "nach Geschmack Salz",
       "2 Esslöffel Öl"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Piri-Piri-Mischung, Kokos-Curry-Mischung)."
+      },
       {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Knoblauch fein hacken. Zwiebel halbieren und in 1 cm dicke Spalten schneiden. Karotte nach Belieben schälen und quer in 1 cm Scheiben schneiden. Gewaschene Kartoffel in 1 cm Würfel schneiden.",
@@ -207,7 +243,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "Zwiebel, Paprika, Karotte, Blumenkohl und Kartoffelwürfel auf ein mit Backpapier belegtes Backblech geben und mit „Hello Piri Piri\", 2 EL [3 EL | 4 EL] Öl*, Salz* und Pfeffer* vermengen. Gemüse im Ofen in 25 – 30 Min. goldbraun backen. Währenddessen mit dem Rezept fortfahren.",
+        "text": "Zwiebel, Paprika, Karotte, Blumenkohl und Kartoffelwürfel auf ein mit Backpapier belegtes Backblech geben und mit Piri-Piri-Mischung, 2 EL [3 EL | 4 EL] Öl*, Salz* und Pfeffer* vermengen. Gemüse im Ofen in 25 – 30 Min. goldbraun backen. Währenddessen mit dem Rezept fortfahren.",
         "imageUrl": "/images/hellofresh/aprikosen-hahnchen-mit-bunten-piri-piri-gemusewurfeln-step-3.jpg"
       },
       {
@@ -217,7 +253,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "In einer kleinen Schüssel Joghurt zusammen mit der „Hello Kokos Curry“ Gewürzmischung vermengen und mit Salz* und Pfeffer* abschmecken.",
+        "text": "In einer kleinen Schüssel Joghurt zusammen mit der Kokos-Curry-Mischung vermengen und mit Salz* und Pfeffer* abschmecken.",
         "imageUrl": "/images/hellofresh/aprikosen-hahnchen-mit-bunten-piri-piri-gemusewurfeln-step-5.jpg"
       },
       {
@@ -274,7 +310,11 @@
       "10 g Dill/Schnittlauch",
       "100 g saure Sahne, Bio",
       "17 g süßer Senf",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "4 g Maisstärke",
       "1 Esslöffel Öl",
       "1 Teelöffel Weißweinessig",
@@ -286,6 +326,10 @@
       "100 ml Milch"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Erhitze reichlich Wasser im Wasserkocher. Grillhaxe aus der Folie nehmen und mitsamt der Flüssigkeit in eine Auflaufform geben und im Ofen 30 – 35 Min. garen.",
@@ -303,7 +347,7 @@
       },
       {
         "title": "Schritt 4",
-        "text": "Schalotten fein würfeln. In einer kleinen Schüssel Maisstärke mit 50 ml [75 ml | 100 ml] kaltem Wasser* glatt rühren Kartoffeln nach der Garzeit zusammen mit 100 ml [150 ml | 200 ml] Milch*, 2 EL [3 EL | 4 EL] Butter*, „Hello Muskat“, Salz* und Pfeffer* zurück in den großen Topf geben und mithilfe eines Kartoffelstampfers zu einem Stampf verarbeiten. Ggfs. warm halten.",
+        "text": "Schalotten fein würfeln. In einer kleinen Schüssel Maisstärke mit 50 ml [75 ml | 100 ml] kaltem Wasser* glatt rühren Kartoffeln nach der Garzeit zusammen mit 100 ml [150 ml | 200 ml] Milch*, 2 EL [3 EL | 4 EL] Butter*, Muskat-Gemüsewürze, Salz* und Pfeffer* zurück in den großen Topf geben und mithilfe eines Kartoffelstampfers zu einem Stampf verarbeiten. Ggfs. warm halten.",
         "imageUrl": "/images/hellofresh/bayerische-schweinshaxe-mit-bratensosse-step-4.jpg"
       },
       {
@@ -359,7 +403,17 @@
       "4 Stück Weizentortillas",
       "380 g schwarze Bohnen",
       "20 ml BBQ-Soße",
-      "6 g Gewürzmischung „Hello Piri Piri“",
+      "2,1 g Paprikapulver edelsüß (für die Piri-Piri-Mischung)",
+      "0,6 g Paprikapulver geräuchert (für die Piri-Piri-Mischung)",
+      "0,6 g Chiliflocken (für die Piri-Piri-Mischung)",
+      "0,3 g Ingwer, gemahlen (für die Piri-Piri-Mischung)",
+      "0,3 g Schwarzer Pfeffer, gemahlen (für die Piri-Piri-Mischung)",
+      "0,3 g Koriandersaat, gemahlen (für die Piri-Piri-Mischung)",
+      "0,3 g Knoblauchpulver (für die Piri-Piri-Mischung)",
+      "0,3 g Orangenschale, getrocknet (für die Piri-Piri-Mischung)",
+      "0,3 g Majoran, getrocknet (für die Piri-Piri-Mischung)",
+      "0,6 g Zucker (für die Piri-Piri-Mischung)",
+      "0,3 g Salz (für die Piri-Piri-Mischung)",
       "50 ml Buttermilch-Zitronen-Dressing",
       "1 Stück Salatherz (Romana)",
       "1 Stück Zwiebel",
@@ -370,13 +424,17 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Piri-Piri-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Zwiebel halbieren und in feine Streifen schneiden. Schwarze Bohnen durch ein Sieb abgießen und mit Wasser abspülen. Eine große Pfanne ohne Fettzugabe erhitzen. Hackfleisch und Zwiebelstreifen darin 4 – 5 Min. anbraten. In der Zwischenzeit mit dem Rezept fortfahren.",
         "imageUrl": "/images/hellofresh/bbq-burritos-mit-hackfleisch-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "Salatherz in feine Streifen schneiden. In einer großen Schüssel Buttermilch-Zitronen-Dressing und Salatstreifen vermengen. Tomatenmark, schwarze Bohnen, BBQ Soße und „Hello Piri Piri“ hinzugeben und 1 weitere Min. braten. Mit Salz* und Pfeffer* abschmecken.",
+        "text": "Salatherz in feine Streifen schneiden. In einer großen Schüssel Buttermilch-Zitronen-Dressing und Salatstreifen vermengen. Tomatenmark, schwarze Bohnen, BBQ Soße und Piri-Piri-Mischung hinzugeben und 1 weitere Min. braten. Mit Salz* und Pfeffer* abschmecken.",
         "imageUrl": "/images/hellofresh/bbq-burritos-mit-hackfleisch-step-2.jpg"
       },
       {
@@ -428,7 +486,12 @@
       "8 ml Worcester Sauce",
       "50 g vegane Mayonnaise",
       "10 ml mittelscharfer Senf",
-      "6 g Gewürzmischung „Hello Patatas“",
+      "2,4 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+      "1,2 g Zwiebelpulver (für die Kartoffelwürze)",
+      "0,9 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+      "0,6 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+      "0,3 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+      "0,6 g Salz (für die Kartoffelwürze)",
       "nach Geschmack Pfeffer",
       "nach Geschmack Salz",
       "3.5 Esslöffel Öl",
@@ -437,8 +500,12 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Kartoffelwürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 4 oder 6 Spalten schneiden. Kartoffeln auf ein mit Backpapier belegtes Backblech geben, mit 1 EL [1,5 EL | 2 EL] Öl*, „Hello Patatas“, Salz* und Pfeffer* vermengen.",
+        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 4 oder 6 Spalten schneiden. Kartoffeln auf ein mit Backpapier belegtes Backblech geben, mit 1 EL [1,5 EL | 2 EL] Öl*, Kartoffelwürze, Salz* und Pfeffer* vermengen.",
         "imageUrl": "/images/hellofresh/beyond-meat-burger-mit-feigen-zwiebel-relish-step-1.jpg"
       },
       {
@@ -618,7 +685,12 @@
       "20 ml mittelscharfer Senf",
       "1 Stück Tomate (Roma)",
       "50 g Ketchup",
-      "6 g Gewürzmischung „Hello Paprika“",
+      "3,3 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,9 g Zwiebelpulver (für die Paprikamischung)",
+      "0,6 g Tomatenpulver (für die Paprikamischung)",
+      "0,3 g Knoblauchpulver (für die Paprikamischung)",
+      "0,3 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,6 g Salz (für die Paprikamischung)",
       "2 Esslöffel Mehl",
       "4 Esslöffel Wasser",
       "nach Geschmack Salz",
@@ -626,8 +698,12 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 4 oder 6 Spalten schneiden. Kartoffeln auf ein mit Backpapier belegtes Backblech geben, mit 1 EL [1,5 EL | 2 EL] Öl*, die Hälfte „Hello Paprika“, Salz* und Pfeffer* vermengen und im Ofen 25 – 30 Min. goldbraun backen.",
+        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 4 oder 6 Spalten schneiden. Kartoffeln auf ein mit Backpapier belegtes Backblech geben, mit 1 EL [1,5 EL | 2 EL] Öl*, die Hälfte Paprikamischung, Salz* und Pfeffer* vermengen und im Ofen 25 – 30 Min. goldbraun backen.",
         "imageUrl": "/images/hellofresh/beyond-meat-burger-mit-onion-rings-and-tomate-step-1.jpg"
       },
       {
@@ -637,7 +713,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "In einer großen Schüssel 2 EL [3 EL | 4 EL] Mehl*, restliche „Hello Paprika“, 50 ml [75 ml | 100 ml] Wasser*, Salz* und Pfeffer* vermischen. Zwiebelstreifen mit der Mehlmischung vermengen.",
+        "text": "In einer großen Schüssel 2 EL [3 EL | 4 EL] Mehl*, restliche Paprikamischung, 50 ml [75 ml | 100 ml] Wasser*, Salz* und Pfeffer* vermischen. Zwiebelstreifen mit der Mehlmischung vermengen.",
         "imageUrl": "/images/hellofresh/beyond-meat-burger-mit-onion-rings-and-tomate-step-3.jpg"
       },
       {
@@ -884,8 +960,17 @@
       "1 Stück Porree",
       "10 g Salbei/Thymian",
       "150 g Kochsahne leicht",
-      "2 g Gewürzmischung „Hello Paprika“",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,3 g Zwiebelpulver (für die Paprikamischung)",
+      "0,2 g Tomatenpulver (für die Paprikamischung)",
+      "0,1 g Knoblauchpulver (für die Paprikamischung)",
+      "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,2 g Salz (für die Paprikamischung)",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "4 g Hühnerbrühe",
       "½ Stück rote Chilischote",
       "50 ml Wasser",
@@ -896,13 +981,17 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Paprikamischung, Muskat-Gemüsewürze)."
+      },
+      {
         "title": "Schritt 1",
         "text": "Karotten und Kartoffel schälen und in 1 cm Würfel schneiden. Porree der Länge nach halbieren, gründlich waschen und nur den weißen und hellgrünen Teil in 0,5 cm Streifen schneiden. Chilischote entkernen und fein hacken (Achtung: scharf!).",
         "imageUrl": "/images/hellofresh/bio-haehnchenbrust-in-salbei-thymian-marinade-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "In einem hohen Rührgefäß 50 ml [75 ml | 100 ml] Wasser*, Hühnerbrühe, „Hello Muskat“ und Kochsahne verrühren. Die Hälfte [drei Viertel | alles] der Salbei- und Thymianblätter grob hacken. Hähnchenfilets mit den Handrücken flach drücken, dann in einer kleinen Schüssel zusammen mit der Hälfte der gehackten Kräuter, „Hello Paprika“ und 1 EL [1,5 EL | 2 EL] Öl* marinieren.",
+        "text": "In einem hohen Rührgefäß 50 ml [75 ml | 100 ml] Wasser*, Hühnerbrühe, Muskat-Gemüsewürze und Kochsahne verrühren. Die Hälfte [drei Viertel | alles] der Salbei- und Thymianblätter grob hacken. Hähnchenfilets mit den Handrücken flach drücken, dann in einer kleinen Schüssel zusammen mit der Hälfte der gehackten Kräuter, Paprikamischung und 1 EL [1,5 EL | 2 EL] Öl* marinieren.",
         "imageUrl": "/images/hellofresh/bio-haehnchenbrust-in-salbei-thymian-marinade-step-2.jpg"
       },
       {
@@ -970,8 +1059,16 @@
       "1 Stück Knoblauchzehe",
       "25 g Pankomehl",
       "100 g Naturjoghurt",
-      "4 g Gewürzmischung „Hello Patatas“",
-      "4 g Gewürzmischung „Hello Mezze“",
+      "1,6 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+      "0,8 g Zwiebelpulver (für die Kartoffelwürze)",
+      "0,6 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+      "0,4 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+      "0,4 g Salz (für die Kartoffelwürze)",
+      "1,8 g Tomatenpulver (für die Tomaten-Kreuzkümmel-Mischung)",
+      "1 g Knoblauchpulver (für die Tomaten-Kreuzkümmel-Mischung)",
+      "1 g Kreuzkümmel, gemahlen (für die Tomaten-Kreuzkümmel-Mischung)",
+      "0,2 g Chiliflocken (für die Tomaten-Kreuzkümmel-Mischung)",
       "¾ Teelöffel Salz",
       "nach Geschmack Pfeffer",
       "nach Geschmack Zucker",
@@ -982,8 +1079,12 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Kartoffelwürze, Tomaten-Kreuzkümmel-Mischung)."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Zwiebel und Knoblauch fein hacken. In einem großen Topf 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Zwiebel und die Hälfte vom Knoblauch darin 1 Min. farblos anschwitzen. Reis, „Hello Patatas“ und Sultaninen hineinrühren. Mit 350 ml [525 ml | 700 ml] Wasser* ablöschen, 0,5 TL [0,75 TL | 1 TL] Salz* hineinrühren und bei niedriger Hitze ca. 10 Min. abgedeckt köcheln lassen. Dann Topf vom Herd nehmen und Reis mindestens 10 Min. abgedeckt ziehen lassen.",
+        "text": "Zwiebel und Knoblauch fein hacken. In einem großen Topf 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Zwiebel und die Hälfte vom Knoblauch darin 1 Min. farblos anschwitzen. Reis, Kartoffelwürze und Sultaninen hineinrühren. Mit 350 ml [525 ml | 700 ml] Wasser* ablöschen, 0,5 TL [0,75 TL | 1 TL] Salz* hineinrühren und bei niedriger Hitze ca. 10 Min. abgedeckt köcheln lassen. Dann Topf vom Herd nehmen und Reis mindestens 10 Min. abgedeckt ziehen lassen.",
         "imageUrl": "/images/hellofresh/bio-rindfleisch-koefte-auf-goldenem-sultaninen-reis-step-1.jpg"
       },
       {
@@ -993,7 +1094,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "Restlichen Knoblauch und die Hälfte vom Schnittlauch in eine große Schüssel geben. Rinderhackfleisch, „Hello Mezze“, 1 EL [1,5 EL | 2 EL] Joghurt und Panko-Mehl hinzufügen. Mit 0,25 TL [0,3 TL | 0,5 TL] Salz* und Pfeffer* würzen und gut vermischen. Aus dieser Mischung 6 [9 | 12] längliche, ca. 1,5 cm dicke Köfte formen.",
+        "text": "Restlichen Knoblauch und die Hälfte vom Schnittlauch in eine große Schüssel geben. Rinderhackfleisch, Tomaten-Kreuzkümmel-Mischung, 1 EL [1,5 EL | 2 EL] Joghurt und Panko-Mehl hinzufügen. Mit 0,25 TL [0,3 TL | 0,5 TL] Salz* und Pfeffer* würzen und gut vermischen. Aus dieser Mischung 6 [9 | 12] längliche, ca. 1,5 cm dicke Köfte formen.",
         "imageUrl": "/images/hellofresh/bio-rindfleisch-koefte-auf-goldenem-sultaninen-reis-step-3.jpg"
       },
       {
@@ -1118,13 +1219,21 @@
       "10 g Schnittlauch",
       "1 Stück rote Zwiebel",
       "6 g Maisstärke",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "1 Stück Zwiebel",
       "2.5 Esslöffel Mehl",
       "½ Teelöffel Salz",
       "3 Esslöffel Öl"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Kartoffeln schälen und mit einer Gemüsereibe grob reiben. Weiße Zwiebel abziehen und ebenfalls grob reiben. Eine große Schüssel mit kaltem Wasser füllen, die Kartoffel- und Zwiebelraspeln hineingeben und etwa 10 Min. einweichen lassen.",
@@ -1137,7 +1246,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "Wasser aus der Schüssel mit den Kartoffel- und Zwiebelraspeln abgießen und die Raspeln in ein sauberes Küchenhandtuch geben, gut auswringen und wieder zurück in die große Schüssel geben. Maisstärke, „Hello Muskat“ und 2,5 EL [3,75 EL | 5 EL] Mehl* hinzugeben und mit Pfeffer* sowie 0,5 TL [0,5 TL | 0,75 TL] Salz* abschmecken.",
+        "text": "Wasser aus der Schüssel mit den Kartoffel- und Zwiebelraspeln abgießen und die Raspeln in ein sauberes Küchenhandtuch geben, gut auswringen und wieder zurück in die große Schüssel geben. Maisstärke, Muskat-Gemüsewürze und 2,5 EL [3,75 EL | 5 EL] Mehl* hinzugeben und mit Pfeffer* sowie 0,5 TL [0,5 TL | 0,75 TL] Salz* abschmecken.",
         "imageUrl": "/images/hellofresh/kartoffelpuffer-nach-lachs-und-bagels-art-step-3.jpg"
       },
       {
@@ -1209,7 +1318,12 @@
       "10 g Petersilie, glatt",
       "1 Stück Apfel",
       "50 ml Veganes Knoblauch Dressing",
-      "2 g Gewürzmischung „Hello Paprika“",
+      "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,3 g Zwiebelpulver (für die Paprikamischung)",
+      "0,2 g Tomatenpulver (für die Paprikamischung)",
+      "0,1 g Knoblauchpulver (für die Paprikamischung)",
+      "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,2 g Salz (für die Paprikamischung)",
       "75 g Feldsalat",
       "1 Esslöffel Öl",
       "nach Geschmack Weißweinessig",
@@ -1219,13 +1333,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Gurke längs halbieren und in 0.5 cm Halbmonde schneiden. Zwiebel halbieren und in feine Streifen schneiden. Petersilie fein hacken. Apfel vierteln, entkernen und in 0.5 cm Scheiben schneiden. Linsen in ein Sieb giessen und mit Wasser abspülen. In einer kleinen Schüssel Gurke, ein Drittel Petersilie und ein Viertel Zwiebel mit Essig*, Zucker*, Salz*, Pfeffer* und Olivenöl* vermengen.",
         "imageUrl": "/images/hellofresh/high-protein-linsensalat-mit-veganem-chick-eria-filet-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "In einer grossen Bratpfanne 1 EL [2 EL] Öl* erhitzen. Linsen, ein Drittel Petersilie, Hälfte „Hello Paprika“, Salz* und Pfeffer* 2 – 3 Min. scharf anbraten. Linsen aus der Bratpfanne nehmen und bis Schritt 4 abkühlen lassen.",
+        "text": "In einer grossen Bratpfanne 1 EL [2 EL] Öl* erhitzen. Linsen, ein Drittel Petersilie, Hälfte Paprikamischung, Salz* und Pfeffer* 2 – 3 Min. scharf anbraten. Linsen aus der Bratpfanne nehmen und bis Schritt 4 abkühlen lassen.",
         "imageUrl": "/images/hellofresh/high-protein-linsensalat-mit-veganem-chick-eria-filet-step-2.jpg"
       },
       {
@@ -1240,7 +1358,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "Chick-Eria Filets mit restlichem „Hello Paprika“, etwas Öl*, Salz* und Pfeffer* würzen. In der grossen Bratpfanne erneut etwas Öl* erhitzen. Chick-Eria Filets 3 – 4 Min. rundum goldbraun anbraten. Dann mit 2 EL [4 EL] Wasser* ablöschen.",
+        "text": "Chick-Eria Filets mit restlichem Paprikamischung, etwas Öl*, Salz* und Pfeffer* würzen. In der grossen Bratpfanne erneut etwas Öl* erhitzen. Chick-Eria Filets 3 – 4 Min. rundum goldbraun anbraten. Dann mit 2 EL [4 EL] Wasser* ablöschen.",
         "imageUrl": "/images/hellofresh/high-protein-linsensalat-mit-veganem-chick-eria-filet-step-5.jpg"
       },
       {
@@ -1485,7 +1603,16 @@
       "10 g Petersilie, glatt",
       "50 ml Buttermilch-Zitronen-Dressing",
       "20 ml mittelscharfer Senf",
-      "2 g Gewürzmischung „Hello Cajun“",
+      "0,8 g Paprikapulver edelsüß (für die Cajun-Mischung)",
+      "0,3 g Zwiebelpulver (für die Cajun-Mischung)",
+      "0,2 g Knoblauchpulver (für die Cajun-Mischung)",
+      "0,1 g Koriandersaat, gemahlen (für die Cajun-Mischung)",
+      "0,1 g Fenchelsaat, gemahlen (für die Cajun-Mischung)",
+      "0,1 g Thymian, getrocknet (für die Cajun-Mischung)",
+      "0,1 g Oregano, getrocknet (für die Cajun-Mischung)",
+      "0,1 g Schwarzer Pfeffer, gemahlen (für die Cajun-Mischung)",
+      "0,1 g Cayennepfeffer (für die Cajun-Mischung)",
+      "0,1 g Salz (für die Cajun-Mischung)",
       "3 Esslöffel Olivenöl",
       "1 Esslöffel Butter",
       "1 Esslöffel Weißweinessig",
@@ -1494,6 +1621,10 @@
       "½ Teelöffel Honig"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Cajun-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Zwiebel in sehr feine Streifen schneiden. Gurke längs halbieren und in 0,5 cm Halbmonde schneiden. Kräuter fein hacken. Romanasalat in feine Streifen schneiden.",
@@ -1516,7 +1647,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Butter* erhitzen. Mais und Zwiebelstreifen darin 3 – 4 Min. scharf anbraten. Mit Salz* und Pfeffer* würzen. Herausnehmen. In der großen Pfanne erneut 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Garnelen mit „Hello Cajun“ würzen und darin 2 – 3 Min. scharf anbraten, bis sie innen nicht mehr glasig sind.",
+        "text": "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Butter* erhitzen. Mais und Zwiebelstreifen darin 3 – 4 Min. scharf anbraten. Mit Salz* und Pfeffer* würzen. Herausnehmen. In der großen Pfanne erneut 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Garnelen mit Cajun-Mischung würzen und darin 2 – 3 Min. scharf anbraten, bis sie innen nicht mehr glasig sind.",
         "imageUrl": "/images/hellofresh/golf-von-mexico-cannellini-bohnen-und-mais-salad-step-5.jpg"
       },
       {
@@ -1566,8 +1697,20 @@
     "ingredients": [
       "250 g Pulled Pork",
       "200 g Weizentortillas",
-      "4 g Gewürzmischung „Hello Fiesta“",
-      "2 g Gewürzmischung „Hello Patatas“",
+      "1,6 g Paprikapulver edelsüß (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,8 g Kreuzkümmel, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,4 g Tomatenpulver (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,4 g Knoblauchpulver (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Piment, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Zimt, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Chiliflocken (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Salz (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,8 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+      "0,4 g Zwiebelpulver (für die Kartoffelwürze)",
+      "0,3 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+      "0,2 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+      "0,1 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+      "0,2 g Salz (für die Kartoffelwürze)",
       "1 Stück Karotte",
       "2 Stück Tomate",
       "150 g Kochsahne",
@@ -1581,6 +1724,10 @@
       "2 Esslöffel Weißweinessig"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Paprika-Kreuzkümmel-Mischung, Kartoffelwürze)."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze 100 ml [150 ml | 200 ml] Wasser im Wasserkocher. Zwiebel halbieren und in feine Streifen schneiden. In einen kleinen Topf mit Deckel 100 ml [150 ml | 200 ml] Wasser* füllen, 2 EL [3 EL | 4 EL] Essig*, 1 TL [1,5 TL | 2 TL] Zucker* und Salz* aufkochen. Hälfte der Zwiebelstreifen dazugeben und 5 Min. köcheln lassen, bis die Zwiebeln weich sind. Topfinhalt in eine kleine Schüssel geben.",
@@ -1598,12 +1745,12 @@
       },
       {
         "title": "Schritt 4",
-        "text": "In dem kleinen Topf Kochsahne, 2 EL [3 EL | 4 EL] Wasser*, Gouda, „Hello Patatas“ und Pfeffer* vermengen und bis zum Ende des Rezepts erhitzen, bis der Käse geschmolzen ist. Tipp: Falls die Soße zu dick ist, gib esslöffelweiße Wasser* dazu.",
+        "text": "In dem kleinen Topf Kochsahne, 2 EL [3 EL | 4 EL] Wasser*, Gouda, Kartoffelwürze und Pfeffer* vermengen und bis zum Ende des Rezepts erhitzen, bis der Käse geschmolzen ist. Tipp: Falls die Soße zu dick ist, gib esslöffelweiße Wasser* dazu.",
         "imageUrl": "/images/hellofresh/carnitas-mit-wurziger-kasesalsa-zum-dippen-step-4.jpg"
       },
       {
         "title": "Schritt 5",
-        "text": "In der großen Pfanne aus Schritt 3 erneut 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Pulled Pork, Karotte und restliche Zwiebeln darin 3 – 5 Min. scharf anbraten. Pfanneninhalt mit Ketchup, „Hello Fiesta“ und 50 ml [75 ml | 100 ml] Wasser* ablöschen und 1 – 2 Min. einköcheln lassen. Mit Salz*, Pfeffer* und Zucker* abschmecken.",
+        "text": "In der großen Pfanne aus Schritt 3 erneut 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Pulled Pork, Karotte und restliche Zwiebeln darin 3 – 5 Min. scharf anbraten. Pfanneninhalt mit Ketchup, Paprika-Kreuzkümmel-Mischung und 50 ml [75 ml | 100 ml] Wasser* ablöschen und 1 – 2 Min. einköcheln lassen. Mit Salz*, Pfeffer* und Zucker* abschmecken.",
         "imageUrl": "/images/hellofresh/carnitas-mit-wurziger-kasesalsa-zum-dippen-step-5.jpg"
       },
       {
@@ -1759,7 +1906,13 @@
       "2 Stück Frühlingszwiebel",
       "20 g Koriander/Petersilie glatt",
       "100 g Crème fraîche",
-      "3 g Gewürzmischung „Hello Smoky Paprika“",
+      "1,4 g Paprikapulver geräuchert (für die Rauchpaprikamischung)",
+      "0,6 g Paprikapulver edelsüß (für die Rauchpaprikamischung)",
+      "0,3 g Schwarzer Pfeffer, gemahlen (für die Rauchpaprikamischung)",
+      "0,3 g Senfpulver (für die Rauchpaprikamischung)",
+      "0,1 g Chiliflocken (für die Rauchpaprikamischung)",
+      "0,2 g Zucker (für die Rauchpaprikamischung)",
+      "0,1 g Salz (für die Rauchpaprikamischung)",
       "1 Esslöffel Öl",
       "1 Esslöffel Olivenöl",
       "½ Teelöffel Salz",
@@ -1767,8 +1920,12 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Rauchpaprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 1 cm Würfel schneiden. Chorizo in 1 cm Würfel schneiden. Kartoffeln und Chorizo auf einem mit Backpapier belegten Backblech verteilen, mit 1 EL [1,5 EL | 2 EL] Öl*, „Hello Smokey Paprika“, Salz* und Pfeffer* vermengen und 25 – 30 Min. im Ofen garen, bis sie goldbraun sind.",
+        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 1 cm Würfel schneiden. Chorizo in 1 cm Würfel schneiden. Kartoffeln und Chorizo auf einem mit Backpapier belegten Backblech verteilen, mit 1 EL [1,5 EL | 2 EL] Öl*, Rauchpaprikamischung, Salz* und Pfeffer* vermengen und 25 – 30 Min. im Ofen garen, bis sie goldbraun sind.",
         "imageUrl": "/images/hellofresh/chorizo-tacos-mit-cremiger-salsa-verde-step-1.jpg"
       },
       {
@@ -1931,7 +2088,14 @@
       "high protein"
     ],
     "ingredients": [
-      "6 g Gewürzmischung „Hello Fiesta“",
+      "2,4 g Paprikapulver edelsüß (für die Paprika-Kreuzkümmel-Mischung)",
+      "1,2 g Kreuzkümmel, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,6 g Tomatenpulver (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,6 g Knoblauchpulver (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,3 g Piment, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,3 g Zimt, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,3 g Chiliflocken (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,3 g Salz (für die Paprika-Kreuzkümmel-Mischung)",
       "75 g junger Gouda, gerieben",
       "75 g Naturjoghurt",
       "380 g Kidneybohnen",
@@ -1944,13 +2108,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprika-Kreuzkümmel-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Bohnen durch ein Sieb abgießen. In einer großen Pfanne ohne Fettzugabe Hackfleisch 2 – 3 Min. anbraten, bis es leicht bräunt. Bohnen dazugeben und 2 – 3 Min. mitbraten. Backofen währenddessen auf Grillfunktion schalten.",
         "imageUrl": "/images/hellofresh/enchiladas-mit-hack-vom-weiderind-and-kidneybohnen-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "Tomate würfeln. Tomatenwürfel in die Pfanne geben und mit „Hello Fiesta“, Salz* und Pfeffer* würzen und 1 Min. mitbraten lassen. Tortillas mit Bohnen-Hack-Mischung füllen, aufrollen und in eine Auflaufform geben und mit Käse toppen.",
+        "text": "Tomate würfeln. Tomatenwürfel in die Pfanne geben und mit Paprika-Kreuzkümmel-Mischung, Salz* und Pfeffer* würzen und 1 Min. mitbraten lassen. Tortillas mit Bohnen-Hack-Mischung füllen, aufrollen und in eine Auflaufform geben und mit Käse toppen.",
         "imageUrl": "/images/hellofresh/enchiladas-mit-hack-vom-weiderind-and-kidneybohnen-step-2.jpg"
       },
       {
@@ -2093,8 +2261,20 @@
     "ingredients": [
       "1 Stück Orange",
       "1 Stück Zitrone, gewachst",
-      "2 g Gewürzmischung „Hello Kokos Curry“",
-      "2 g Gewürzmischung „Hello Curry“",
+      "0,8 g Kokosraspeln (für die Kokos-Curry-Mischung)",
+      "0,3 g Kreuzkümmel, gemahlen (für die Kokos-Curry-Mischung)",
+      "0,2 g Zucker (für die Kokos-Curry-Mischung)",
+      "0,2 g Bockshornklee, gemahlen (für die Kokos-Curry-Mischung)",
+      "0,2 g Kardamom, gemahlen (für die Kokos-Curry-Mischung)",
+      "0,1 g Chiliflocken (für die Kokos-Curry-Mischung)",
+      "0,1 g Nelken, gemahlen (für die Kokos-Curry-Mischung)",
+      "0,1 g Salz (für die Kokos-Curry-Mischung)",
+      "0,6 g Koriandersaat, gemahlen (für die Milde Curry-Mischung)",
+      "0,5 g Kurkuma, gemahlen (für die Milde Curry-Mischung)",
+      "0,4 g Kreuzkümmel, gemahlen (für die Milde Curry-Mischung)",
+      "0,2 g Bockshornklee, gemahlen (für die Milde Curry-Mischung)",
+      "0,2 g Paprikapulver edelsüß (für die Milde Curry-Mischung)",
+      "0,1 g Muskatnuss, gemahlen (für die Milde Curry-Mischung)",
       "150 g Basmatireis",
       "1 Stück Tomate",
       "1 Stück Paprika multicolor",
@@ -2111,8 +2291,12 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Kokos-Curry-Mischung, Milde Curry-Mischung)."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Orange heiß waschen und 1 TL [1,5 TL | 2 TL] der Schale fein abreiben. Orange halbieren, eine dünne Scheibe für die Deko abschneiden und halbieren. Dann die Hälften auspressen. Zitrone halbieren und eine Hälfte auspressen. In einer großen Schüssel „Hello Kokos Curry“, „Hello Curry“, Orangen- und Zitronensaft verrühren und salzen*. Fischfilets in 4 cm Stücke schneiden, in die Schüssel geben und vorsichtig mit der Marinade vermengen.",
+        "text": "Orange heiß waschen und 1 TL [1,5 TL | 2 TL] der Schale fein abreiben. Orange halbieren, eine dünne Scheibe für die Deko abschneiden und halbieren. Dann die Hälften auspressen. Zitrone halbieren und eine Hälfte auspressen. In einer großen Schüssel Kokos-Curry-Mischung, Milde Curry-Mischung, Orangen- und Zitronensaft verrühren und salzen*. Fischfilets in 4 cm Stücke schneiden, in die Schüssel geben und vorsichtig mit der Marinade vermengen.",
         "imageUrl": "/images/hellofresh/ecuador-encocado-de-pescado-fisch-in-kokosmilch-step-1.jpg"
       },
       {
@@ -2179,7 +2363,12 @@
     ],
     "ingredients": [
       "250 g Seelachs ohne Haut",
-      "4 g Gewürzmischung „Hello Paprika“",
+      "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,6 g Zwiebelpulver (für die Paprikamischung)",
+      "0,4 g Tomatenpulver (für die Paprikamischung)",
+      "0,2 g Knoblauchpulver (für die Paprikamischung)",
+      "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,4 g Salz (für die Paprikamischung)",
       "50 g Mayonnaise",
       "160 g Brioche Bun, natur",
       "400 g vorw. festk. Kartoffeln",
@@ -2195,13 +2384,17 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Gewaschene Kartoffeln in je vier Spalten schneiden. Kartoffelspalten auf ein mit Backpapier belegtes Backblech verteilen. Für später auf dem Blech etwas Platz für den Fisch und die Brötchen lassen. Kartoffeln mit 1 EL [1,5 EL | 2 EL] Öl*, etwas Salz* und Pfeffer* vermengen und im Ofen für ca. 30 Min. goldbraun backen.",
         "imageUrl": "/images/hellofresh/fish-and-chips-seelachs-burger-mit-gruenem-salat-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "In einer großen Schüssel Mayonnaise mit der „Hello Paprika“ Gewürzmischung vermengen. Fischfilets von beiden Seiten mit Salz* und Pfeffer* würzen, in die große Schüssel geben und gründlich mit der Mayonnaise marinieren. Danach Pankomehl in die Schüssel zu dem Fisch geben und diesen damit rundherum panieren. Pankomehl gut andrücken.",
+        "text": "In einer großen Schüssel Mayonnaise mit der Paprikamischung vermengen. Fischfilets von beiden Seiten mit Salz* und Pfeffer* würzen, in die große Schüssel geben und gründlich mit der Mayonnaise marinieren. Danach Pankomehl in die Schüssel zu dem Fisch geben und diesen damit rundherum panieren. Pankomehl gut andrücken.",
         "imageUrl": "/images/hellofresh/fish-and-chips-seelachs-burger-mit-gruenem-salat-step-2.jpg"
       },
       {
@@ -2269,7 +2462,14 @@
       "1 Stück Knoblauchzehe",
       "50 g junger Gouda, gerieben",
       "100 g saure Sahne, Bio",
-      "4 g Gewürzmischung „Hello Fiesta“",
+      "1,6 g Paprikapulver edelsüß (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,8 g Kreuzkümmel, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,4 g Tomatenpulver (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,4 g Knoblauchpulver (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Piment, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Zimt, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Chiliflocken (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Salz (für die Paprika-Kreuzkümmel-Mischung)",
       "4 g Gemüsebrühpulver",
       "1 Esslöffel Öl",
       "1 Teelöffel Zucker",
@@ -2278,13 +2478,17 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprika-Kreuzkümmel-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Chili halbieren (Achtung: scharf!), entkernen und Chilihälften in ca. 2 cm große Stücke schneiden, in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und in eine kleine Schüssel umfüllen. Knoblauch abziehen, in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und mit dem Spatel nach unten schieben. Weißen und grünen Teil der Frühlingszwiebel getrennt voneinander in feine Ringe schneiden. Paprika halbieren, entkernen und in 1 cm Streifen schneiden.",
         "imageUrl": "/images/hellofresh/flautas-knusprige-tortillarollen-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "g [15 g | 20 g] Öl*, weiße Frühlingszwiebelringe, Paprikastreifen, Gemüsebrühpulver und „Hello Fiesta“ in den Mixtopf geben und 11 Min. [12 Min. | 13 Min.]/100 °C/Reverse/Stufe 1 dünsten. Währenddessen Bohnen durch den Gareinsatz abgießen und mit kaltem Wasser spülen. Limette heiß abwaschen und Limettenschale abreiben. Limette halbieren und eine Hälfte in eine kleine Schüssel auspressen. Die andere Hälfte in Spalten schneiden.",
+        "text": "g [15 g | 20 g] Öl*, weiße Frühlingszwiebelringe, Paprikastreifen, Gemüsebrühpulver und Paprika-Kreuzkümmel-Mischung in den Mixtopf geben und 11 Min. [12 Min. | 13 Min.]/100 °C/Reverse/Stufe 1 dünsten. Währenddessen Bohnen durch den Gareinsatz abgießen und mit kaltem Wasser spülen. Limette heiß abwaschen und Limettenschale abreiben. Limette halbieren und eine Hälfte in eine kleine Schüssel auspressen. Die andere Hälfte in Spalten schneiden.",
         "imageUrl": "/images/hellofresh/flautas-knusprige-tortillarollen-step-2.jpg"
       },
       {
@@ -2428,7 +2632,14 @@
       "390 g stückige Tomaten",
       "35 g Kapern",
       "20 g Hartkäse ital. Art, gerieben",
-      "4 g Gewürzmischung „Hello Buon Appetito“",
+      "1,6 g Tomatenpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,6 g Rosmarin, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,6 g Oregano, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,4 g Basilikum, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,2 g Thymian, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,2 g Zwiebelpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,2 g Knoblauchpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,2 g Chiliflocken (für die Tomaten-Kräuter-Mischung)",
       "4 g Hühnerbrühe",
       "1 Teelöffel Butter",
       "1 Teelöffel Honig",
@@ -2437,8 +2648,12 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Tomaten-Kräuter-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Erhitze reichlich Wasser im Wasserkocher. In einen großen Topf reichlich heißes Wasser* füllen, salzen* und aufkochen lassen. Porreeenden abschneiden und längs halbieren. Dann unter fließendem, kalten Wasser waschen und anschließend in feine Halbmonde schneiden. Eine Pfanne auf mittelhoher Stufe erhitzen. Hähnchenstreifen, Porree und stückige Tomaten hineingeben und mit Hühnerbrühe und „Hello Buon Appetito“ würzen. Zugedeckt 10 – 12 Min. köcheln lassen.",
+        "text": "Erhitze reichlich Wasser im Wasserkocher. In einen großen Topf reichlich heißes Wasser* füllen, salzen* und aufkochen lassen. Porreeenden abschneiden und längs halbieren. Dann unter fließendem, kalten Wasser waschen und anschließend in feine Halbmonde schneiden. Eine Pfanne auf mittelhoher Stufe erhitzen. Hähnchenstreifen, Porree und stückige Tomaten hineingeben und mit Hühnerbrühe und Tomaten-Kräuter-Mischung würzen. Zugedeckt 10 – 12 Min. köcheln lassen.",
         "imageUrl": "/images/hellofresh/frische-hahnchenpasta-mit-kapern-step-1.jpg"
       },
       {
@@ -2503,7 +2718,14 @@
       "25 g Tomatenpesto",
       "1 Stück Aubergine",
       "1 Stück rote Spitzpaprika",
-      "6 g Gewürzmischung „Hello Buon Appetito“",
+      "2,4 g Tomatenpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,9 g Rosmarin, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,9 g Oregano, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,6 g Basilikum, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Thymian, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Zwiebelpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Knoblauchpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Chiliflocken (für die Tomaten-Kräuter-Mischung)",
       "1 Stück rote Zwiebel",
       "35 g Tomatenmark",
       "1 Stück Knoblauchzehe",
@@ -2516,13 +2738,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Tomaten-Kräuter-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Zwiebel halbieren und in 0,5 cm Streifen schneiden. Spitzpaprika halbieren, entkernen und in 2 cm Stücke schneiden. Aubergine längs halbieren und in 0,5 cm Halbmonde schneiden. Knoblauch abziehen.",
         "imageUrl": "/images/hellofresh/frische-sauerteig-pinsa-mit-aubergine-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "In einer großen Pfanne 2 EL [3 EL | 4 EL] Olivenöl* erhitzen. Zwiebel, Paprika und Aubergine darin 4 – 6 Min. scharf anbraten. „Hello Buon Appetito“ hinzugeben und 30 Sek. weiter anbraten. Mit Salz* und Pfeffer* würzen. In der Zwischenzeit in einer kleinen Schüssel Tomatenmark, Tomatenpesto, 1 EL [1,5 EL | 2 EL] Olivenöl*, 1 EL [1,5 EL | 2 EL] Wasser*, Salz* und Pfeffer* zu einem Dip verrühren.",
+        "text": "In einer großen Pfanne 2 EL [3 EL | 4 EL] Olivenöl* erhitzen. Zwiebel, Paprika und Aubergine darin 4 – 6 Min. scharf anbraten. Tomaten-Kräuter-Mischung hinzugeben und 30 Sek. weiter anbraten. Mit Salz* und Pfeffer* würzen. In der Zwischenzeit in einer kleinen Schüssel Tomatenmark, Tomatenpesto, 1 EL [1,5 EL | 2 EL] Olivenöl*, 1 EL [1,5 EL | 2 EL] Wasser*, Salz* und Pfeffer* zu einem Dip verrühren.",
         "imageUrl": "/images/hellofresh/frische-sauerteig-pinsa-mit-aubergine-step-2.jpg"
       },
       {
@@ -2600,7 +2826,14 @@
       "25 g Tomatenpesto",
       "1 Stück Aubergine",
       "1 Stück rote Spitzpaprika",
-      "6 g Gewürzmischung „Hello Buon Appetito“",
+      "2,4 g Tomatenpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,9 g Rosmarin, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,9 g Oregano, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,6 g Basilikum, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Thymian, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Zwiebelpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Knoblauchpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Chiliflocken (für die Tomaten-Kräuter-Mischung)",
       "1 Stück rote Zwiebel",
       "35 g Tomatenmark",
       "1 Stück Knoblauchzehe",
@@ -2614,13 +2847,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Tomaten-Kräuter-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Zwiebel halbieren und in 0,5 cm Streifen schneiden. Spitzpaprika halbieren, entkernen und in 2 cm Stücke schneiden. Aubergine längs halbieren und in 0,5 cm Halbmonde schneiden. Knoblauch abziehen.",
         "imageUrl": "/images/hellofresh/frische-sauerteig-pinsa-mit-extra-veganem-schawarma-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "In einer großen Pfanne 2 EL [3 EL | 4 EL] Olivenöl* erhitzen. Zwiebel, Paprika und Aubergine darin 4 – 6 Min. scharf anbraten. „Hello Buon Appetito“ hinzugeben und 30 Sek. weiter anbraten. Mit Salz* und Pfeffer* würzen. In der Zwischenzeit in einer kleinen Schüssel Tomatenmark, Tomatenpesto, 1 EL [1,5 EL | 2 EL] Olivenöl*, 1 EL [1,5 EL | 2 EL] Wasser*, Salz* und Pfeffer* zu einem Dip verrühren.",
+        "text": "In einer großen Pfanne 2 EL [3 EL | 4 EL] Olivenöl* erhitzen. Zwiebel, Paprika und Aubergine darin 4 – 6 Min. scharf anbraten. Tomaten-Kräuter-Mischung hinzugeben und 30 Sek. weiter anbraten. Mit Salz* und Pfeffer* würzen. In der Zwischenzeit in einer kleinen Schüssel Tomatenmark, Tomatenpesto, 1 EL [1,5 EL | 2 EL] Olivenöl*, 1 EL [1,5 EL | 2 EL] Wasser*, Salz* und Pfeffer* zu einem Dip verrühren.",
         "imageUrl": "/images/hellofresh/frische-sauerteig-pinsa-mit-extra-veganem-schawarma-step-2.jpg"
       },
       {
@@ -2693,7 +2930,12 @@
       "35 g Tomatenmark",
       "12.5 ml Sojasoße",
       "4 g Rinderbrühe",
-      "4 g Gewürzmischung „Hello Paprika“",
+      "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,6 g Zwiebelpulver (für die Paprikamischung)",
+      "0,4 g Tomatenpulver (für die Paprikamischung)",
+      "0,2 g Knoblauchpulver (für die Paprikamischung)",
+      "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,4 g Salz (für die Paprikamischung)",
       "1 Stück Karotte",
       "75 g Sahnejoghurt",
       "1 Stück kleine Salatgurke",
@@ -2705,6 +2947,10 @@
     ],
     "lastUsed": null,
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Gurke längs halbieren und quer in dünne Halbmonde schneiden. In einer großen Schüssel ein Drittel des Joghurts, süßer Senf, Salz* und Pfeffer* zu einem Dressing verrühren. Gurken hinzugeben und marinieren lassen.",
@@ -2722,7 +2968,7 @@
       },
       {
         "title": "Schritt 4",
-        "text": "In einer zweiten großen Pfanne ohne Fettzugabe gemischtes Hackfleisch, Karotte und Zwiebel 5 – 6 Min. scharf anbraten. Tomatenmark und „Hello Paprika“ hinzugeben und 1 weitere Min. anbraten.",
+        "text": "In einer zweiten großen Pfanne ohne Fettzugabe gemischtes Hackfleisch, Karotte und Zwiebel 5 – 6 Min. scharf anbraten. Tomatenmark und Paprikamischung hinzugeben und 1 weitere Min. anbraten.",
         "imageUrl": "/images/hellofresh/frische-spaetzle-in-hackfleisch-bratensosse-step-4.jpg"
       },
       {
@@ -2779,9 +3025,24 @@
       "½ Packung Sauerkraut",
       "400 g mehligk. Kartoffeln",
       "2 Stück Karotte",
-      "3 g Gewürzmischung „Hello Smoky Paprika“",
-      "4 g Gewürzmischung „Hello Paprika“",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "1,4 g Paprikapulver geräuchert (für die Rauchpaprikamischung)",
+      "0,6 g Paprikapulver edelsüß (für die Rauchpaprikamischung)",
+      "0,3 g Schwarzer Pfeffer, gemahlen (für die Rauchpaprikamischung)",
+      "0,3 g Senfpulver (für die Rauchpaprikamischung)",
+      "0,1 g Chiliflocken (für die Rauchpaprikamischung)",
+      "0,2 g Zucker (für die Rauchpaprikamischung)",
+      "0,1 g Salz (für die Rauchpaprikamischung)",
+      "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,6 g Zwiebelpulver (für die Paprikamischung)",
+      "0,4 g Tomatenpulver (für die Paprikamischung)",
+      "0,2 g Knoblauchpulver (für die Paprikamischung)",
+      "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,4 g Salz (für die Paprikamischung)",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "35 g Knoblauch & Zwiebel gehackt in Rapsöl",
       "12.5 ml Sojasoße",
       "10 g Petersilie glatt/Majoran",
@@ -2795,13 +3056,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Rauchpaprikamischung, Paprikamischung, Muskat-Gemüsewürze)."
+      },
+      {
         "title": "Schritt 1",
         "text": "Kartoffeln schälen und in 2 cm Würfel schneiden. Karotten schälen, längs halbieren und in 1 cm Halbmonde schneiden. Blätter der Kräuter fein hacken.",
         "imageUrl": "/images/hellofresh/fruhlingseintopf-mit-sauerkraut-und-krautercreme-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "In einem großen Topf Knoblauch und Zwiebel gehackt in Rapsöl erhitzen und ca. 1 Min. anschwitzen. „Hello Paprika“, „Hello Smoky Paprika“, „Hello Muskat“, die Hälfte [zwei Drittel | die ganze] Sojasoße und die Hälfte [zwei Drittel | das ganze] Tomatenmark hinzufügen und 1 – 2 Min. mit anschwitzen.",
+        "text": "In einem großen Topf Knoblauch und Zwiebel gehackt in Rapsöl erhitzen und ca. 1 Min. anschwitzen. Paprikamischung, Rauchpaprikamischung, Muskat-Gemüsewürze, die Hälfte [zwei Drittel | die ganze] Sojasoße und die Hälfte [zwei Drittel | das ganze] Tomatenmark hinzufügen und 1 – 2 Min. mit anschwitzen.",
         "imageUrl": "/images/hellofresh/fruhlingseintopf-mit-sauerkraut-und-krautercreme-step-2.jpg"
       },
       {
@@ -3327,7 +3592,12 @@
       "10 g Minze/Petersilie",
       "150 g Naturjoghurt",
       "1 g Oregano, gerebelt",
-      "2 g Gewürzmischung „Hello Paprika“",
+      "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,3 g Zwiebelpulver (für die Paprikamischung)",
+      "0,2 g Tomatenpulver (für die Paprikamischung)",
+      "0,1 g Knoblauchpulver (für die Paprikamischung)",
+      "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,2 g Salz (für die Paprikamischung)",
       "2 Esslöffel Olivenöl",
       "1 Teelöffel Weißweinessig",
       "½ Teelöffel Honig",
@@ -3337,8 +3607,12 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Tipp: Alternativ kannst Du auch den Grill vorheizen. Spitzpaprika in feine Ringe schneiden Die Hälfte des Knoblauchs fein hacken. Restlichen Knoblauch abziehen. Aus Aluminiumfolie 2 [3 | 4] etwa 10 cm lange und 7 cm breite Schiffchen formen. Jedes Schiffchen mit etwas Olivenöl* beträufeln, Paprika hineingeben und mit etwas Oregano, Salz* und Pfeffer* würzen. Hirtenkäse darauf legen und mit „Hello Paprika“ und etwas Oregano toppen.",
+        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Tipp: Alternativ kannst Du auch den Grill vorheizen. Spitzpaprika in feine Ringe schneiden Die Hälfte des Knoblauchs fein hacken. Restlichen Knoblauch abziehen. Aus Aluminiumfolie 2 [3 | 4] etwa 10 cm lange und 7 cm breite Schiffchen formen. Jedes Schiffchen mit etwas Olivenöl* beträufeln, Paprika hineingeben und mit etwas Oregano, Salz* und Pfeffer* würzen. Hirtenkäse darauf legen und mit Paprikamischung und etwas Oregano toppen.",
         "imageUrl": "/images/hellofresh/grillen-auf-griechisch-hirtenkaese-schiffchen-step-1.jpg"
       },
       {
@@ -3405,7 +3679,12 @@
       "150 g Salatherz (Romana)",
       "50 g Mayonnaise",
       "25 g Sweet Chili Soße",
-      "6 g Gewürzmischung „Hello Paprika“",
+      "3,3 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,9 g Zwiebelpulver (für die Paprikamischung)",
+      "0,6 g Tomatenpulver (für die Paprikamischung)",
+      "0,3 g Knoblauchpulver (für die Paprikamischung)",
+      "0,3 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,6 g Salz (für die Paprikamischung)",
       "160 g Brioche Bun, natur",
       "nach Geschmack Pfeffer",
       "nach Geschmack Salz",
@@ -3416,8 +3695,12 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 4 oder 6 Spalten schneiden. Kartoffeln auf ein mit Backpapier belegtes Backblech geben, mit 1 EL [1,5 EL | 2 EL] Öl*, Hälfte „Hello Paprika“, Salz* und Pfeffer* vermengen und im Ofen 25 – 30 Min. goldbraun backen.",
+        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 4 oder 6 Spalten schneiden. Kartoffeln auf ein mit Backpapier belegtes Backblech geben, mit 1 EL [1,5 EL | 2 EL] Öl*, Hälfte Paprikamischung, Salz* und Pfeffer* vermengen und im Ofen 25 – 30 Min. goldbraun backen.",
         "imageUrl": "/images/hellofresh/grillhaehnchen-burger-mit-kartoffelspalten-step-1.jpg"
       },
       {
@@ -3437,7 +3720,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "Hähnchenbrust waagerecht aufschneiden, aber nicht durchschneiden und wie ein Buch aufklappen. Filets auf beiden Seiten mit restlichem „Hello Paprika“, Salz* und Pfeffer* würzen. In derselben Pfanne erneut 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Hähnchenbrustfilets darin 2 – 3 Min. pro Seite anbraten, bis das Fleisch innen nicht mehr rosa ist.",
+        "text": "Hähnchenbrust waagerecht aufschneiden, aber nicht durchschneiden und wie ein Buch aufklappen. Filets auf beiden Seiten mit restlichem Paprikamischung, Salz* und Pfeffer* würzen. In derselben Pfanne erneut 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Hähnchenbrustfilets darin 2 – 3 Min. pro Seite anbraten, bis das Fleisch innen nicht mehr rosa ist.",
         "imageUrl": "/images/hellofresh/grillhaehnchen-burger-mit-kartoffelspalten-step-5.jpg"
       },
       {
@@ -3491,7 +3774,12 @@
       "160 g würzige Dalsoße",
       "180 ml Kokosmilch",
       "20 g Erdnüsse, geröstet, gesalzen",
-      "2 g Gewürzmischung „Hello Curry“",
+      "0,6 g Koriandersaat, gemahlen (für die Milde Curry-Mischung)",
+      "0,5 g Kurkuma, gemahlen (für die Milde Curry-Mischung)",
+      "0,4 g Kreuzkümmel, gemahlen (für die Milde Curry-Mischung)",
+      "0,2 g Bockshornklee, gemahlen (für die Milde Curry-Mischung)",
+      "0,2 g Paprikapulver edelsüß (für die Milde Curry-Mischung)",
+      "0,1 g Muskatnuss, gemahlen (für die Milde Curry-Mischung)",
       "4 g Gemüsebrühpulver",
       "nach Geschmack Salz",
       "nach Geschmack Pfeffer",
@@ -3501,6 +3789,10 @@
       "100 g Wasser"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Milde Curry-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Limette heiß abwaschen und 1 TL [1,5 TL | 2 TL] der Schale fein abreiben. Limette vierteln. Koriander in grobe Stücke schneiden. Minzblätter abzupfen. Kräuter in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und mit dem Spatel nach unten schieben. Erdnüsse, Limettenschale, Saft von 1 [2 | 2] Limettenviertel, 30 g [45 g | 60 g] Olivenöl*, Salz* und Pfeffer* zugeben und 10 Sek./Stufe 6 vermischen. Gremolata umfüllen.",
@@ -3513,7 +3805,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "g [15 g | 20 g] Öl*, Zwiebel, Karotte und „Hello Curry“ in den Mixtopf geben und 4 Min./120 °C/Reverse/Stufe 1 dünsten. .",
+        "text": "g [15 g | 20 g] Öl*, Zwiebel, Karotte und Milde Curry-Mischung in den Mixtopf geben und 4 Min./120 °C/Reverse/Stufe 1 dünsten. .",
         "imageUrl": "/images/hellofresh/grunkohl-curry-eintopf-mit-kartoffeln-step-3.jpg"
       },
       {
@@ -3670,8 +3962,18 @@
       "10 g Petersilie, glatt",
       "20 g getrocknete Aprikosen",
       "50 g Aprikosenchutney",
-      "4 g Gewürzmischung „Hello Curry“",
-      "2 g Gewürzmischung „Hello Paprika“",
+      "1,2 g Koriandersaat, gemahlen (für die Milde Curry-Mischung)",
+      "1 g Kurkuma, gemahlen (für die Milde Curry-Mischung)",
+      "0,8 g Kreuzkümmel, gemahlen (für die Milde Curry-Mischung)",
+      "0,4 g Bockshornklee, gemahlen (für die Milde Curry-Mischung)",
+      "0,4 g Paprikapulver edelsüß (für die Milde Curry-Mischung)",
+      "0,2 g Muskatnuss, gemahlen (für die Milde Curry-Mischung)",
+      "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,3 g Zwiebelpulver (für die Paprikamischung)",
+      "0,2 g Tomatenpulver (für die Paprikamischung)",
+      "0,1 g Knoblauchpulver (für die Paprikamischung)",
+      "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,2 g Salz (für die Paprikamischung)",
       "4 g Gemüsebrühpulver",
       "2 Esslöffel Butter",
       "3 Esslöffel Öl",
@@ -3682,13 +3984,17 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Milde Curry-Mischung, Paprikamischung)."
+      },
+      {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Erhitze 300 ml [450 ml | 600 ml] Wasser* im Wasserkocher. In einen kleinen Topf mit Deckel 300 ml [450 ml | 600 ml] heißes Wasser* füllen. 0,25 TL [0,5 TL | 0,5 TL] Salz* dazugeben und aufkochen lassen. Reis zugeben und bei niedriger Hitze 10 Min. abgedeckt köcheln lassen. Anschließend vom Herd nehmen und abgedeckt 10 Min. ziehen lassen.",
         "imageUrl": "/images/hellofresh/haehnchen-mit-aprikosen-curry-sosse-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "Karotten schälen, quer halbieren, dann längs in Stifte schneiden. Karottenstifte auf einem mit Backpapier belegten Backblech verteilen (etwas Platz für das Hähnchen lassen), mit „Hello Paprika“, 1 EL [1,5 EL | 2 EL] Öl*, Salz* und Pfeffer* vermengen. Karotten 20 – 25 Min. im Ofen backen, bis sie weich sind.",
+        "text": "Karotten schälen, quer halbieren, dann längs in Stifte schneiden. Karottenstifte auf einem mit Backpapier belegten Backblech verteilen (etwas Platz für das Hähnchen lassen), mit Paprikamischung, 1 EL [1,5 EL | 2 EL] Öl*, Salz* und Pfeffer* vermengen. Karotten 20 – 25 Min. im Ofen backen, bis sie weich sind.",
         "imageUrl": "/images/hellofresh/haehnchen-mit-aprikosen-curry-sosse-step-2.jpg"
       },
       {
@@ -3703,7 +4009,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "In der großen Pfanne erneut 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Zwiebel und Knoblauch darin 2 Min. anbraten. Mit 150 ml [225 ml | 300 ml] Wasser* ablöschen. Brühe, Aprikosenchutney, getrocknete Aprikosen und „Hello Curry“ dazugeben und ca. 3 Min. einköcheln lassen. Zum Schluss 1 EL [1,5 EL | 2 EL] Butter* unterrühren und köcheln lassen, bis die Soße etwas eingedickt ist. Mit Salz* und Pfeffer* abschmecken.",
+        "text": "In der großen Pfanne erneut 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Zwiebel und Knoblauch darin 2 Min. anbraten. Mit 150 ml [225 ml | 300 ml] Wasser* ablöschen. Brühe, Aprikosenchutney, getrocknete Aprikosen und Milde Curry-Mischung dazugeben und ca. 3 Min. einköcheln lassen. Zum Schluss 1 EL [1,5 EL | 2 EL] Butter* unterrühren und köcheln lassen, bis die Soße etwas eingedickt ist. Mit Salz* und Pfeffer* abschmecken.",
         "imageUrl": "/images/hellofresh/haehnchen-mit-aprikosen-curry-sosse-step-5.jpg"
       },
       {
@@ -3829,7 +4135,11 @@
       "250 g Hähnchengeschnetzeltes",
       "25 g Pankomehl",
       "20 g Aioli",
-      "4 g Gewürzmischung „Hello Souflaki“",
+      "1,2 g Knoblauchpulver (für die Griechische Oregano-Mischung)",
+      "1 g Oregano, getrocknet (für die Griechische Oregano-Mischung)",
+      "0,8 g Tomatenpulver (für die Griechische Oregano-Mischung)",
+      "0,8 g Paprikapulver edelsüß (für die Griechische Oregano-Mischung)",
+      "0,2 g Cayennepfeffer (für die Griechische Oregano-Mischung)",
       "150 g Salatherz (Romana)",
       "1 Stück rote Spitzpaprika",
       "1 Stück kleine Salatgurke",
@@ -3842,13 +4152,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Griechische Oregano-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Spitzpaprika in 0,5 cm Ringe schneiden. Kichererbsen durch ein Sieb abgießen. In einer großen Schüssel Hähnchengeschnetzeltes mit Aioli und Hälfte „Hello Souflaki“ vermengen. Pankomehl in die Schüssel geben und durchmischen, sodass das Hähnchen damit gut ummantelt ist.",
+        "text": "Spitzpaprika in 0,5 cm Ringe schneiden. Kichererbsen durch ein Sieb abgießen. In einer großen Schüssel Hähnchengeschnetzeltes mit Aioli und Hälfte Griechische Oregano-Mischung vermengen. Pankomehl in die Schüssel geben und durchmischen, sodass das Hähnchen damit gut ummantelt ist.",
         "imageUrl": "/images/hellofresh/hahnchen-souflaki-bites-auf-griechischem-salat-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Paniertes Hähnchen, Kichererbsen, Spitzpaprika und restliches „Hello Souflaki“ darin 3 – 4 Min. braten, bis das Fleisch innen nicht mehr rosa ist. Gurke längs halbieren und in 0,5 cm Halbmonde schneiden. Salat in 2 cm Streifen schneiden. In einer zweiten großen Schüssel Buttermilch-Zitronen-Dressing mit Gurke und Salat vermengen. Mit Salz*, Pfeffer* und etwas Essig* abschmecken.",
+        "text": "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Paniertes Hähnchen, Kichererbsen, Spitzpaprika und restliches Griechische Oregano-Mischung darin 3 – 4 Min. braten, bis das Fleisch innen nicht mehr rosa ist. Gurke längs halbieren und in 0,5 cm Halbmonde schneiden. Salat in 2 cm Streifen schneiden. In einer zweiten großen Schüssel Buttermilch-Zitronen-Dressing mit Gurke und Salat vermengen. Mit Salz*, Pfeffer* und etwas Essig* abschmecken.",
         "imageUrl": "/images/hellofresh/hahnchen-souflaki-bites-auf-griechischem-salat-step-2.jpg"
       },
       {
@@ -3996,7 +4310,12 @@
       "10 g Petersilie glatt/Rosmarin",
       "8 g Honig",
       "600 g Kartoffeln (Drillinge)",
-      "2 g Gewürzmischung „Hello Paprika“",
+      "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,3 g Zwiebelpulver (für die Paprikamischung)",
+      "0,2 g Tomatenpulver (für die Paprikamischung)",
+      "0,1 g Knoblauchpulver (für die Paprikamischung)",
+      "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,2 g Salz (für die Paprikamischung)",
       "½ Stück Zitrone, gewachst",
       "100 g Sahnejoghurt",
       "3 Esslöffel Öl",
@@ -4006,13 +4325,17 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Erhitze reichlich Wasser im Wasserkocher. Die Hälfte [drei Viertel | gesamten] Knoblauch abziehen und fein hacken. Zitrone heiß abwaschen. Schale der Zitrone abreiben und Zitrone in 6 Spalten schneiden. Nadeln vom Rosmarin abzupfen und fein hacken. 1 TL [1,5 TL | 2 TL] Zitronenabrieb, Saft von 2 [3 | 4] Zitronenspalten, gehackten Rosmarin und Knoblauch zusammen mit Honig, 0,5 EL [0,75 EL | 1 EL] Öl*, Salz* und Pfeffer* in einem tiefen Teller verrühren. Hähnchenbrust in der Marinade wenden und für ca. 5 Min. ziehen lassen.",
         "imageUrl": "/images/hellofresh/haehnchenfilet-in-honig-zitronen-marinade-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "Gewaschene Kartoffeln ungeschält in 0,5 cm breite Scheiben schneiden. Kartoffelscheiben in einer großen Schüssel mit Gewürzmischung „Hello Paprika“, 1 EL [1,5 EL | 2 EL] Öl*, Pfeffer* und Salz* vermengen. Die Kartoffeln auf einem mit Backpapier belegten Backblech verteilen, dabei etwas Platz für eine kleine Auflaufform lassen und für 20 – 25 Min. backen, bis die Kartoffeln innen weich und außen goldbraun sind.",
+        "text": "Gewaschene Kartoffeln ungeschält in 0,5 cm breite Scheiben schneiden. Kartoffelscheiben in einer großen Schüssel mit Paprikamischung, 1 EL [1,5 EL | 2 EL] Öl*, Pfeffer* und Salz* vermengen. Die Kartoffeln auf einem mit Backpapier belegten Backblech verteilen, dabei etwas Platz für eine kleine Auflaufform lassen und für 20 – 25 Min. backen, bis die Kartoffeln innen weich und außen goldbraun sind.",
         "imageUrl": "/images/hellofresh/haehnchenfilet-in-honig-zitronen-marinade-step-2.jpg"
       },
       {
@@ -4241,7 +4564,12 @@
       "1 Stück Karotte",
       "10 g Petersilie",
       "70 g Tomatenmark",
-      "4 g Gewürzmischung „Hello Paprika“",
+      "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,6 g Zwiebelpulver (für die Paprikamischung)",
+      "0,4 g Tomatenpulver (für die Paprikamischung)",
+      "0,2 g Knoblauchpulver (für die Paprikamischung)",
+      "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,4 g Salz (für die Paprikamischung)",
       "4 g Hühnerbrühe",
       "400 ml Wasser",
       "nach Geschmack Salz",
@@ -4250,6 +4578,10 @@
     ],
     "lastUsed": null,
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze 300 ml [450 ml | 600 ml] Wasser im Wasserkocher. In einen kleinen Topf mit Deckel 300 ml [450 ml | 600 ml] heißes Wasser* füllen. Wasser salzen* und aufkochen lassen. Reis zugeben und bei niedriger Hitze 10 Min. abgedeckt köcheln lassen. Anschließend vom Herd nehmen und abgedeckt 10 Min. ziehen lassen.",
@@ -4267,7 +4599,7 @@
       },
       {
         "title": "Schritt 4",
-        "text": "Tomatenmark, Hühnerbrühe und „Hello Paprika\" in die große Pfanne geben und 1 Min. anbraten. Hitze reduzieren, 100 ml [150 ml | 200 ml] Wasser* und Kochsahne hinzufügen und abgedeckt 6 – 8 Min. köcheln lassen, dabei gelegentlich umrühren. Evtl. mit Salz* und Pfeffer* abschmecken.",
+        "text": "Tomatenmark, Hühnerbrühe und Paprikamischung in die große Pfanne geben und 1 Min. anbraten. Hitze reduzieren, 100 ml [150 ml | 200 ml] Wasser* und Kochsahne hinzufügen und abgedeckt 6 – 8 Min. köcheln lassen, dabei gelegentlich umrühren. Evtl. mit Salz* und Pfeffer* abschmecken.",
         "imageUrl": "/images/hellofresh/haehnchengeschnetzeltes-in-tomaten-sahne-sosse-step-4.jpg"
       },
       {
@@ -4318,11 +4650,21 @@
       "250 g Hähnchenbrustfilet",
       "600 g vorw. festk. Kartoffeln",
       "2 Stück Karotte",
-      "2 g Gewürzmischung „Hello Paprika“",
+      "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,3 g Zwiebelpulver (für die Paprikamischung)",
+      "0,2 g Tomatenpulver (für die Paprikamischung)",
+      "0,1 g Knoblauchpulver (für die Paprikamischung)",
+      "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,2 g Salz (für die Paprikamischung)",
       "3 Esslöffel Öl",
       "nach Geschmack Salz",
       "nach Geschmack Pfeffer",
-      "4 g Gewürzmischung „Hello Curry“",
+      "1,2 g Koriandersaat, gemahlen (für die Milde Curry-Mischung)",
+      "1 g Kurkuma, gemahlen (für die Milde Curry-Mischung)",
+      "0,8 g Kreuzkümmel, gemahlen (für die Milde Curry-Mischung)",
+      "0,4 g Bockshornklee, gemahlen (für die Milde Curry-Mischung)",
+      "0,4 g Paprikapulver edelsüß (für die Milde Curry-Mischung)",
+      "0,2 g Muskatnuss, gemahlen (für die Milde Curry-Mischung)",
       "150 g Joghurt",
       "10 g Dill",
       "25 g Mehl",
@@ -4333,13 +4675,17 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Paprikamischung, Milde Curry-Mischung)."
+      },
+      {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln nach Belieben schälen und vierteln. Kartoffeln auf einem mit Backpapier belegten Backblech verteilen und mit 1 EL [1,5 EL | 2 EL] Öl* und etwas Salz* vermengen und für 25 – 30 Min. goldbraun backen.",
         "imageUrl": "/images/hellofresh/haehnchenschnitzel-mit-currydip-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "Hähnchenbrustfilets flach auf das Schneidebrett legen und waagerecht halbieren, sodass kleine, flache Schnitzelchen entstehen. 3 tiefe Teller vorbereiten: Auf dem 1. Teller 25 g Mehl* verteilen. Auf dem 2. Teller „Hello Paprika“ und die Hälfte der Mayonnaise miteinander vermengen. Auf den 3. Teller Pankomehl geben.",
+        "text": "Hähnchenbrustfilets flach auf das Schneidebrett legen und waagerecht halbieren, sodass kleine, flache Schnitzelchen entstehen. 3 tiefe Teller vorbereiten: Auf dem 1. Teller 25 g Mehl* verteilen. Auf dem 2. Teller Paprikamischung und die Hälfte der Mayonnaise miteinander vermengen. Auf den 3. Teller Pankomehl geben.",
         "imageUrl": "/images/hellofresh/haehnchenschnitzel-mit-currydip-step-2.jpg"
       },
       {
@@ -4354,7 +4700,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "Dill fein hacken. In einer großen Schüssel Honig, gehackten Dill und die Hälfte vom Joghurt miteinander vermengen. Karotten schälen und in die große Schüssel raspeln. Alles gut vermengen und mit Salz* und Pfeffer* abschmecken. In einer kleinen Schüssel restlichen Joghurt, restliche Mayonnaise und „Hello Curry“ miteinander verrühren und mit Salz* und Pfeffer* abschmecken.",
+        "text": "Dill fein hacken. In einer großen Schüssel Honig, gehackten Dill und die Hälfte vom Joghurt miteinander vermengen. Karotten schälen und in die große Schüssel raspeln. Alles gut vermengen und mit Salz* und Pfeffer* abschmecken. In einer kleinen Schüssel restlichen Joghurt, restliche Mayonnaise und Milde Curry-Mischung miteinander verrühren und mit Salz* und Pfeffer* abschmecken.",
         "imageUrl": "/images/hellofresh/haehnchenschnitzel-mit-currydip-step-5.jpg"
       },
       {
@@ -4403,7 +4749,11 @@
       "50 g würziger Gouda, gerieben",
       "15 ml Basilikumpaste",
       "20 g Sonnenblumenkerne",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "nach Geschmack Pfeffer",
       "1 Teelöffel Weißweinessig",
       "nach Geschmack Salz",
@@ -4412,6 +4762,10 @@
     ],
     "lastUsed": null,
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "In einer großen Pfanne Sonnenblumenkerne ohne Fettzugabe bei mittlerer Hitze rösten, bis sie fein duften. Dann herausnehmen und beiseitestellen. Knoblauch abziehen und fein hacken.",
@@ -4429,7 +4783,7 @@
       },
       {
         "title": "Schritt 4",
-        "text": "Große Pfanne auswischen, bei mittlerer Hitze 1 EL [1,5 EL | 2 EL] Öl* erwärmen und Knoblauch darin 1 Min. anbraten. Hitze reduzieren, 100 ml [150 ml | 200 ml] Wasser*, Gewürzmischung „Hello Muskat“ und Crème fraîche zugeben und alles gut vermischen.",
+        "text": "Große Pfanne auswischen, bei mittlerer Hitze 1 EL [1,5 EL | 2 EL] Öl* erwärmen und Knoblauch darin 1 Min. anbraten. Hitze reduzieren, 100 ml [150 ml | 200 ml] Wasser*, Muskat-Gemüsewürze und Crème fraîche zugeben und alles gut vermischen.",
         "imageUrl": "/images/hellofresh/herzhafte-gnocchi-pfanne-step-4.jpg"
       },
       {
@@ -4645,7 +4999,12 @@
       "10 g Ingwerpaste (im Kühlbeutel)",
       "20 ml Sojasoße",
       "10 g Koriander",
-      "2 g Gewürzmischung „Hello Curry“",
+      "0,6 g Koriandersaat, gemahlen (für die Milde Curry-Mischung)",
+      "0,5 g Kurkuma, gemahlen (für die Milde Curry-Mischung)",
+      "0,4 g Kreuzkümmel, gemahlen (für die Milde Curry-Mischung)",
+      "0,2 g Bockshornklee, gemahlen (für die Milde Curry-Mischung)",
+      "0,2 g Paprikapulver edelsüß (für die Milde Curry-Mischung)",
+      "0,1 g Muskatnuss, gemahlen (für die Milde Curry-Mischung)",
       "1 Stück Knoblauchzehe",
       "nach Geschmack Salz",
       "nach Geschmack Pfeffer",
@@ -4655,13 +5014,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Milde Curry-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Enden der Buschbohnen abschneiden und Bohnen dritteln. Koriander in grobe Stücke schneiden, in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und in eine kleine Schüssel umfüllen. Knoblauch abziehen, in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und mit dem Spatel nach unten schieben.",
         "imageUrl": "/images/hellofresh/kambodscha-kurbis-kichererbsen-curry-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "g [15 g | 20 g] Öl*, Ingwerpaste und „Hello Curry“ in den Mixtopf zugeben und 3 Min./100 °C/Stufe 1 dünsten. Währenddessen Limette heiß waschen und 1 TL [1,5 TL | 2 TL] der Schale fein abreiben. Limette vierteln.",
+        "text": "g [15 g | 20 g] Öl*, Ingwerpaste und Milde Curry-Mischung in den Mixtopf zugeben und 3 Min./100 °C/Stufe 1 dünsten. Währenddessen Limette heiß waschen und 1 TL [1,5 TL | 2 TL] der Schale fein abreiben. Limette vierteln.",
         "imageUrl": "/images/hellofresh/kambodscha-kurbis-kichererbsen-curry-step-2.jpg"
       },
       {
@@ -4744,7 +5107,15 @@
       "1 Stück Knoblauchzehe",
       "10 ml mittelscharfer Senf",
       "20 g Erdnüsse, geröstet, gesalzen",
-      "4 g Gewürzmischung „Hello Aloha“",
+      "1,2 g Getrocknete Mango, fein gehackt (für die Mango-Zitronen-Würze)",
+      "0,6 g Zucker (für die Mango-Zitronen-Würze)",
+      "0,6 g Kurkuma, gemahlen (für die Mango-Zitronen-Würze)",
+      "0,4 g Zitronenschale, getrocknet (für die Mango-Zitronen-Würze)",
+      "0,4 g Kreuzkümmel, gemahlen (für die Mango-Zitronen-Würze)",
+      "0,2 g Rosmarin, getrocknet (für die Mango-Zitronen-Würze)",
+      "0,2 g Basilikum, getrocknet (für die Mango-Zitronen-Würze)",
+      "0,2 g Chiliflocken (für die Mango-Zitronen-Würze)",
+      "0,2 g Salz (für die Mango-Zitronen-Würze)",
       "4 Esslöffel Olivenöl",
       "1 Esslöffel Honig",
       "nach Geschmack Salz",
@@ -4752,6 +5123,10 @@
       "1 Teelöffel Weißweinessig"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Mango-Zitronen-Würze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Kiwis schälen und vierteln. Chilischote (Achtung: scharf!) halbieren, entkernen und grob würfeln. In einem hohen Rührgefäß Kiwi, Chilischote nach Belieben, Senf, 2 EL [3 EL | 4 EL] Olivenöl*, 1 EL [1,5 EL | 2 EL] Honig*, 1 TL [1,5 TL | 2 TL] Essig*, 1 EL [1,5 EL | 2 EL] Wasser*, Salz* und Pfeffer* mithilfe eines Pürierstabs zu einem Dressing verarbeiten.",
@@ -4764,12 +5139,12 @@
       },
       {
         "title": "Schritt 3",
-        "text": "Hähnchenbrust waagerecht aufschneiden, aber nicht durchschneiden und wie ein Buch aufklappen. Hähnchenbrust rundum mit der Hälfte „Hello Aloha“ und Salz* würzen.",
+        "text": "Hähnchenbrust waagerecht aufschneiden, aber nicht durchschneiden und wie ein Buch aufklappen. Hähnchenbrust rundum mit der Hälfte Mango-Zitronen-Würze und Salz* würzen.",
         "imageUrl": "/images/hellofresh/karibischer-hahnchensalat-mit-kiwi-chili-dressing-step-3.jpg"
       },
       {
         "title": "Schritt 4",
-        "text": "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Bohnen, Zwiebel, Knoblauch und restliches „Hello Aloha“ darin 5 – 6 Min. anbraten. Mit Salz* und Pfeffer* abschmecken. In der Zwischenzeit mit dem Rezept fortfahren.",
+        "text": "In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Bohnen, Zwiebel, Knoblauch und restliches Mango-Zitronen-Würze darin 5 – 6 Min. anbraten. Mit Salz* und Pfeffer* abschmecken. In der Zwischenzeit mit dem Rezept fortfahren.",
         "imageUrl": "/images/hellofresh/karibischer-hahnchensalat-mit-kiwi-chili-dressing-step-4.jpg"
       },
       {
@@ -4835,7 +5210,15 @@
       "1 Stück Knoblauchzehe",
       "10 g Petersilie glatt/Schnittlauch",
       "250 ml Kokosmilch",
-      "4 g Gewürzmischung „Hello Aloha“",
+      "1,2 g Getrocknete Mango, fein gehackt (für die Mango-Zitronen-Würze)",
+      "0,6 g Zucker (für die Mango-Zitronen-Würze)",
+      "0,6 g Kurkuma, gemahlen (für die Mango-Zitronen-Würze)",
+      "0,4 g Zitronenschale, getrocknet (für die Mango-Zitronen-Würze)",
+      "0,4 g Kreuzkümmel, gemahlen (für die Mango-Zitronen-Würze)",
+      "0,2 g Rosmarin, getrocknet (für die Mango-Zitronen-Würze)",
+      "0,2 g Basilikum, getrocknet (für die Mango-Zitronen-Würze)",
+      "0,2 g Chiliflocken (für die Mango-Zitronen-Würze)",
+      "0,2 g Salz (für die Mango-Zitronen-Würze)",
       "6 g Gemüsebrühpulver",
       "8 g Maisstärke",
       "300 g Wasser",
@@ -4847,8 +5230,12 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Mango-Zitronen-Würze die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Petersilie in grobe Stücke schneiden, in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und in eine kleine Schüssel umfüllen. Chili halbieren, entkernen und in ca. 2 cm lange Stücke schneiden (Achtung: scharf!). Chili in den Mixtopf geben und 3 Sek./Stufe 8 zerkleinern. g [120 g | 160 g] Kokosmilch, 100 g [120 g| 200 g] Wasser*, 100 g [150 g | 200 g] Mehl* , Maisstärke, ein Viertel „Hello Aloha“ und eine Prise Salz* zugeben und 30 Sek./Stufe 5 verquirlen. Teig in eine große Schüssel umfüllen.",
+        "text": "Petersilie in grobe Stücke schneiden, in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und in eine kleine Schüssel umfüllen. Chili halbieren, entkernen und in ca. 2 cm lange Stücke schneiden (Achtung: scharf!). Chili in den Mixtopf geben und 3 Sek./Stufe 8 zerkleinern. g [120 g | 160 g] Kokosmilch, 100 g [120 g| 200 g] Wasser*, 100 g [150 g | 200 g] Mehl* , Maisstärke, ein Viertel Mango-Zitronen-Würze und eine Prise Salz* zugeben und 30 Sek./Stufe 5 verquirlen. Teig in eine große Schüssel umfüllen.",
         "imageUrl": "/images/hellofresh/karibischer-susskartoffel-kokos-eintopf-step-1.jpg"
       },
       {
@@ -4858,7 +5245,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "Stückige Tomaten, Gemüsebrühe, restliches „Hello Aloha“, 150 g [200 g | 250 g] Wasser , Salz* und Pfeffer* in den Mixtopf zugeben, Varoma aufsetzen und 15 Min. [16 Min. | 17 Min.]/Varoma/Reverse/Stufe 1 kochen. Währenddessen Avocado halbieren, entkernen und Fruchtfleisch in feine Streifen schneiden. Schnittlauch in feine Röllchen schneiden und unter den Pfannkuchenteig mischen.",
+        "text": "Stückige Tomaten, Gemüsebrühe, restliches Mango-Zitronen-Würze, 150 g [200 g | 250 g] Wasser , Salz* und Pfeffer* in den Mixtopf zugeben, Varoma aufsetzen und 15 Min. [16 Min. | 17 Min.]/Varoma/Reverse/Stufe 1 kochen. Währenddessen Avocado halbieren, entkernen und Fruchtfleisch in feine Streifen schneiden. Schnittlauch in feine Röllchen schneiden und unter den Pfannkuchenteig mischen.",
         "imageUrl": "/images/hellofresh/karibischer-susskartoffel-kokos-eintopf-step-3.jpg"
       },
       {
@@ -4922,7 +5309,11 @@
       "1 Stück Zwiebel",
       "50 g gereifter Gouda, geraspelt",
       "6 g Hühnerbrühe",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "1 Stück Knoblauchzehe",
       "200 g mehligk. Kartoffeln",
       "10 g Petersilie glatt/Schnittlauch",
@@ -4936,13 +5327,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Porree längs halbieren, auswaschen und in 0,5 cm dicke Stücke schneiden. Zwiebel grob würfeln Knoblauch grob hacken. Kartoffeln schälen und in 2 cm Würfel schneiden.",
         "imageUrl": "/images/hellofresh/omas-klassiker-kase-lauch-suppe-mit-hackfleisch-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "In einem großen Topf mit Deckel 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Kartoffelwürfel, Porree, Zwiebel und Knoblauch darin 2 Min. farblos anschwitzen. Topfinhalt mit 450 ml [675ml | 900 ml] Wasser*, Hühnerbrühpulver und „Hello Muskat“ ablöschen und 15 Min. abgedeckt köcheln.",
+        "text": "In einem großen Topf mit Deckel 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Kartoffelwürfel, Porree, Zwiebel und Knoblauch darin 2 Min. farblos anschwitzen. Topfinhalt mit 450 ml [675ml | 900 ml] Wasser*, Hühnerbrühpulver und Muskat-Gemüsewürze ablöschen und 15 Min. abgedeckt köcheln.",
         "imageUrl": "/images/hellofresh/omas-klassiker-kase-lauch-suppe-mit-hackfleisch-step-2.jpg"
       },
       {
@@ -5009,7 +5404,11 @@
       "75 g würziger Gouda, gerieben",
       "150 g Kochsahne",
       "4 g Rinderbrühe",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "1 Stück Knoblauchzehe",
       "nach Geschmack Salz",
       "nach Geschmack Pfeffer",
@@ -5019,6 +5418,10 @@
     ],
     "lastUsed": null,
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Knoblauch abziehen. Petersilie in grobe Stücke schneiden, in den Mixtopf geben, 3 Sek./Stufe 8 zerkleinern und in eine kleine Schüssel umfüllen.",
@@ -5031,7 +5434,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "Kochsahne, geschnittenen Wirsing, „Hello Muskat“, Rinderbrühe und 50 g [75 g | 75 g] ml] Wasser* in den Mixtopf zugeben, einmal mit dem Spatel unterheben und 10 Min./100 °C/Reverse/Stufe 1 garen. Währenddessen fortfahren.",
+        "text": "Kochsahne, geschnittenen Wirsing, Muskat-Gemüsewürze, Rinderbrühe und 50 g [75 g | 75 g] ml] Wasser* in den Mixtopf zugeben, einmal mit dem Spatel unterheben und 10 Min./100 °C/Reverse/Stufe 1 garen. Währenddessen fortfahren.",
         "imageUrl": "/images/hellofresh/kaesespaetzle-mit-bacon-und-wirsing-step-3.jpg"
       },
       {
@@ -5093,8 +5496,19 @@
       "100 g Feldsalat",
       "1 Stück Paprika multicolor",
       "10 g Petersilie, glatt",
-      "4 g Gewürzmischung „Hello Patatas“",
-      "4 g Gewürzmischung „Hello Dukkah“",
+      "1,6 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+      "0,8 g Zwiebelpulver (für die Kartoffelwürze)",
+      "0,6 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+      "0,4 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+      "0,4 g Salz (für die Kartoffelwürze)",
+      "2 g Sesamsamen, geröstet (für die Sesam-Dukkah)",
+      "0,6 g Koriandersaat, gemahlen (für die Sesam-Dukkah)",
+      "0,4 g Kreuzkümmel, gemahlen (für die Sesam-Dukkah)",
+      "0,4 g Senfpulver (für die Sesam-Dukkah)",
+      "0,2 g Kardamom, gemahlen (für die Sesam-Dukkah)",
+      "0,2 g Schwarzer Pfeffer, gemahlen (für die Sesam-Dukkah)",
+      "0,2 g Salz (für die Sesam-Dukkah)",
       "8 g Gemüsebrühpulver",
       "10 ml mittelscharfer Senf",
       "35 g Tomatenmark",
@@ -5107,6 +5521,10 @@
       "nach Geschmack Zucker"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Kartoffelwürze, Sesam-Dukkah)."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze 300 ml [450 ml | 600 ml] Wasser im Wasserkocher. In einen kleinen Topf 300 ml [450 ml | 600 ml] heißes Wasser* füllen, Hälfte der Gemüsebrühe und Salz* zugeben und einmal aufkochen lassen. Perlencouscous hineinrühren und bei niedriger Hitze ca. 12 Min. abgedeckt köcheln lassen, bis der Couscous weich ist. Dabei gelegentlich umrühren. Dann Topf vom Herd nehmen und ohne Deckel ausdampfen lassen.",
@@ -5129,7 +5547,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "„Hello Dukkah“, „Hello Patatas“, Aprikosenchutney und Tomatenmark hinzufügen und 1 – 2 Min. anschwitzen. Pfanneninhalt mit restlicher Gemüsebrühe und 200 ml [300 ml | 400 ml] Wasser* ablöschen und 3 – 4 Min. einköcheln lassen, bis die Soße eingedickt ist. M it Salz* und Pfeffer* abschmecken.",
+        "text": "Sesam-Dukkah, Kartoffelwürze, Aprikosenchutney und Tomatenmark hinzufügen und 1 – 2 Min. anschwitzen. Pfanneninhalt mit restlicher Gemüsebrühe und 200 ml [300 ml | 400 ml] Wasser* ablöschen und 3 – 4 Min. einköcheln lassen, bis die Soße eingedickt ist. M it Salz* und Pfeffer* abschmecken.",
         "imageUrl": "/images/hellofresh/kichererbsen-dukkah-bowl-mit-aprikosenchutney-step-5.jpg"
       },
       {
@@ -5185,7 +5603,12 @@
       "100 g Naturjoghurt",
       "50 g Mayonnaise",
       "25 g Pankomehl",
-      "4 g Gewürzmischung „Hello Patatas“",
+      "1,6 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+      "0,8 g Zwiebelpulver (für die Kartoffelwürze)",
+      "0,6 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+      "0,4 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+      "0,4 g Salz (für die Kartoffelwürze)",
       "nach Geschmack Pfeffer",
       "nach Geschmack Salz",
       "2.5 Esslöffel Öl",
@@ -5195,13 +5618,17 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Kartoffelwürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 230 °C Ober-/Unterhitze (210 °C Umluft) vor. Zitronenthymianblätter hacken. Gewaschene Kartoffeln je nach Größe halbieren und auf einer Hälfte eines mit Backpapier belegten Backblechs verteilen. Kartoffeln mit Zitronenthymianblättern, 1 EL [1,5 EL | 2 EL] Öl* und Salz* vermengen. Tipp: Für 3 und 4 Pers. verwende 2 separate Bleche für die Kartoffeln und den Blumenkohl.",
         "imageUrl": "/images/hellofresh/knusprige-blumenkohl-nuggets-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "Blumenkohl in mundgerechte Röschen teilen. In einer großen Schüssel Mayonnaise, „Hello Patatas“ und 1 TL [1,5 TL | 2 TL] Öl* verrühren. Blumenkohlröschen hinzufügen und gründlich mit der Mayo-Mischung vermengen.",
+        "text": "Blumenkohl in mundgerechte Röschen teilen. In einer großen Schüssel Mayonnaise, Kartoffelwürze und 1 TL [1,5 TL | 2 TL] Öl* verrühren. Blumenkohlröschen hinzufügen und gründlich mit der Mayo-Mischung vermengen.",
         "imageUrl": "/images/hellofresh/knusprige-blumenkohl-nuggets-step-2.jpg"
       },
       {
@@ -5532,7 +5959,16 @@
       "2 Stück Knoblauchzehe",
       "50 ml Veganes Western Dressing",
       "4 g Hühnerbrühe",
-      "4 g Gewürzmischung „Hello Cajun“",
+      "1,6 g Paprikapulver edelsüß (für die Cajun-Mischung)",
+      "0,6 g Zwiebelpulver (für die Cajun-Mischung)",
+      "0,4 g Knoblauchpulver (für die Cajun-Mischung)",
+      "0,2 g Koriandersaat, gemahlen (für die Cajun-Mischung)",
+      "0,2 g Fenchelsaat, gemahlen (für die Cajun-Mischung)",
+      "0,2 g Thymian, getrocknet (für die Cajun-Mischung)",
+      "0,2 g Oregano, getrocknet (für die Cajun-Mischung)",
+      "0,2 g Schwarzer Pfeffer, gemahlen (für die Cajun-Mischung)",
+      "0,2 g Cayennepfeffer (für die Cajun-Mischung)",
+      "0,2 g Salz (für die Cajun-Mischung)",
       "2 Esslöffel Öl",
       "1 Esslöffel Butter",
       "nach Geschmack Salz",
@@ -5541,6 +5977,10 @@
       "100 ml Wasser"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Cajun-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze reichlich Wasser im Wasserkocher. Drillinge vierteln oder halbieren. In einen großen Topf reichlich heißes Wasser* füllen, salzen* und aufkochen lassen. Drillinge zugeben und 10 – 12 Min. garen, bis sie weich sind.",
@@ -5553,7 +5993,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "In einer großen Pfanne mit Deckel 2 EL [3 EL | 4 EL] Öl* und 1 EL [1,5 EL | 2 EL] Butter* erhitzen. Zwiebel darin 3 – 4 Min. glasig anschwitzen. Kirschtomaten dazugeben und Knoblauch dazu pressen. Mit Hühnerbrühe, „Hello Cajun\", 1 TL [1,5 TL | 2 TL] Balsamicoessig* und 100 ml [150 ml | 200 ml] Wasser* ablöschen. Deckel aufsetzen und 10 Min. köcheln lassen.",
+        "text": "In einer großen Pfanne mit Deckel 2 EL [3 EL | 4 EL] Öl* und 1 EL [1,5 EL | 2 EL] Butter* erhitzen. Zwiebel darin 3 – 4 Min. glasig anschwitzen. Kirschtomaten dazugeben und Knoblauch dazu pressen. Mit Hühnerbrühe, Cajun-Mischung, 1 TL [1,5 TL | 2 TL] Balsamicoessig* und 100 ml [150 ml | 200 ml] Wasser* ablöschen. Deckel aufsetzen und 10 Min. köcheln lassen.",
         "imageUrl": "/images/hellofresh/tomatige-creole-garnelen-drillinge-pfanne-step-3.jpg"
       },
       {
@@ -5624,7 +6064,12 @@
       "10 g Dill/Schnittlauch",
       "25 g vegane Mayonnaise",
       "10 ml mittelscharfer Senf",
-      "2 g Gewürzmischung „Hello Paprika“",
+      "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,3 g Zwiebelpulver (für die Paprikamischung)",
+      "0,2 g Tomatenpulver (für die Paprikamischung)",
+      "0,1 g Knoblauchpulver (für die Paprikamischung)",
+      "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,2 g Salz (für die Paprikamischung)",
       "nach Geschmack Salz",
       "nach Geschmack Pfeffer",
       "2 Esslöffel Öl",
@@ -5632,8 +6077,12 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Gewaschene Kartoffeln in ca. 1 – 2 cm Spalten schneiden. Kartoffelspalten auf eine Hälfte eines mit Backpapier belegten Backblechs geben. Kartoffeln mit „Hello Paprika“, 1 EL [1,5 EL | 2 EL] Öl*, Salz* und Pfeffer* vermengen und im Ofen 25 – 30 Min. backen.",
+        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Gewaschene Kartoffeln in ca. 1 – 2 cm Spalten schneiden. Kartoffelspalten auf eine Hälfte eines mit Backpapier belegten Backblechs geben. Kartoffeln mit Paprikamischung, 1 EL [1,5 EL | 2 EL] Öl*, Salz* und Pfeffer* vermengen und im Ofen 25 – 30 Min. backen.",
         "imageUrl": "/images/hellofresh/lachsfilet-and-chips-mit-remoulade-step-1.jpg"
       },
       {
@@ -5714,7 +6163,11 @@
       "10 ml mittelscharfer Senf",
       "35 g Tomatenmark",
       "1 Stück Knoblauchzehe",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "200 g Champignons",
       "390 g braune Linsen",
       "10 g Petersilie glatt/Thymian",
@@ -5728,6 +6181,10 @@
       "1 Teelöffel Zucker"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze reichlich Wasser im Wasserkocher. Kartoffeln schälen und in 2 cm Würfel schneiden. Pastinake schälen und in 2 cm Würfel schneiden. Kartoffeln und Pastinake in einen großen Topf mit Wasser* geben, salzen*, aufkochen und 12 – 15 Min. garen, bis sie weich sind.",
@@ -5745,12 +6202,12 @@
       },
       {
         "title": "Schritt 4",
-        "text": "Pfanneninhalt mit Sojasoße, Senf, Tomatenmark, der Hälfte „Hello Muskat\", 1 TL [1,5 TL | 2 TL] Balsamicoessig*, 1 TL [1,5 TL | 2 TL] Zucker* und 150 ml [225 ml | 300 ml] Wasser* ablöschen. 4 – 5 Min. köcheln, bis die Soße leicht eindickt.",
+        "text": "Pfanneninhalt mit Sojasoße, Senf, Tomatenmark, der Hälfte Muskat-Gemüsewürze, 1 TL [1,5 TL | 2 TL] Balsamicoessig*, 1 TL [1,5 TL | 2 TL] Zucker* und 150 ml [225 ml | 300 ml] Wasser* ablöschen. 4 – 5 Min. köcheln, bis die Soße leicht eindickt.",
         "imageUrl": "/images/hellofresh/linsen-pilz-ragout-mit-kartoffel-pastinakenstampf-step-4.jpg"
       },
       {
         "title": "Schritt 5",
-        "text": "In einer großen Schüssel Balsamicocreme, 1 EL [1,5 EL | 2 EL] Olivenöl* und 1 EL [1,5 EL | 2 EL] Wasser* zu einem Dressing verrühren. Mit Salz* und Pfeffer* abschmecken. Salat mit Dressing marinieren. Kartoffeln abgießen und dabei ungefähr 50 ml [75 ml | 100 ml] Kochwasser* zurückhalten. Kartoffeln, Kochwasser*, restliche „Hello Muskat\" und 1 EL [1,5 EL | 2 EL] Margarine* mithilfe eines Kartoffelstampfers zu einem Püree verarbeiten, drei Viertel von der Petersilie unterheben. Mit Salz* und Pfeffer* abschmecken.",
+        "text": "In einer großen Schüssel Balsamicocreme, 1 EL [1,5 EL | 2 EL] Olivenöl* und 1 EL [1,5 EL | 2 EL] Wasser* zu einem Dressing verrühren. Mit Salz* und Pfeffer* abschmecken. Salat mit Dressing marinieren. Kartoffeln abgießen und dabei ungefähr 50 ml [75 ml | 100 ml] Kochwasser* zurückhalten. Kartoffeln, Kochwasser*, restliche Muskat-Gemüsewürze und 1 EL [1,5 EL | 2 EL] Margarine* mithilfe eines Kartoffelstampfers zu einem Püree verarbeiten, drei Viertel von der Petersilie unterheben. Mit Salz* und Pfeffer* abschmecken.",
         "imageUrl": "/images/hellofresh/linsen-pilz-ragout-mit-kartoffel-pastinakenstampf-step-5.jpg"
       },
       {
@@ -5815,7 +6272,11 @@
       "1 Stück rote Zwiebel",
       "10 g Petersilie glatt/Thymian",
       "2 Stück Knoblauchzehe",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "20 ml Sojasoße",
       "5 ml mittelscharfer Senf",
       "35 g Tomatenmark",
@@ -5827,6 +6288,10 @@
       "2.5 Esslöffel pflanzliche Margarine"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze reichlich Wasser im Wasserkocher. Champignons je nach Größe halbieren oder vierteln. Maronen grob hacken. Zwiebel halbieren und fein würfeln. Knoblauch fein hacken. Petersilien- und Thymianblätter getrennt voneinander fein hacken.",
@@ -5844,12 +6309,12 @@
       },
       {
         "title": "Schritt 4",
-        "text": "Pfanneninhalt mit Sojasoße, der Hälfte [drei Viertel | gesamten] Senf, der Hälfte „Hello Muskat“, 1 EL [1,5 EL | 2 EL] Balsamicoessig* und 200 ml [300 ml | 400 ml] Wasser* ablöschen. Thymian und Hälfte der Petersilie dazugeben und alles 2 – 4 Min. einkochen lassen, bis die Soße leicht eindickt. Zum Schluss 1 EL [1,5 EL | 2 EL] Margarine* unterrühren und mit Salz* und Pfeffer* abschmecken.",
+        "text": "Pfanneninhalt mit Sojasoße, der Hälfte [drei Viertel | gesamten] Senf, der Hälfte Muskat-Gemüsewürze, 1 EL [1,5 EL | 2 EL] Balsamicoessig* und 200 ml [300 ml | 400 ml] Wasser* ablöschen. Thymian und Hälfte der Petersilie dazugeben und alles 2 – 4 Min. einkochen lassen, bis die Soße leicht eindickt. Zum Schluss 1 EL [1,5 EL | 2 EL] Margarine* unterrühren und mit Salz* und Pfeffer* abschmecken.",
         "imageUrl": "/images/hellofresh/maronen-pilz-ragout-mit-knoblauch-bohnen-step-4.jpg"
       },
       {
         "title": "Schritt 5",
-        "text": "Bohnen durch ein Sieb abgießen und zurück in den Topf geben. Mit restlichem Knoblauch und 0,5 EL [0,75 EL | 1 EL] Margarine* 1 – 2 Min. durchschwenken. Mit Salz* und Pfeffer* abschmecken. Kartoffeln durch das Sieb abgießen, dabei 125 ml [200 ml | 230 ml] Kochwasser auffangen. Kartoffeln zurück in den Topf geben und mit dem aufgefangenen Kochwasser*, restlichem „Hello Muskat“, 1 EL [1,5 EL | 2 EL] Margarine*, Salz* und Pfeffer* mithilfe eines Kartoffelstampfers zu Püree verarbeiten.",
+        "text": "Bohnen durch ein Sieb abgießen und zurück in den Topf geben. Mit restlichem Knoblauch und 0,5 EL [0,75 EL | 1 EL] Margarine* 1 – 2 Min. durchschwenken. Mit Salz* und Pfeffer* abschmecken. Kartoffeln durch das Sieb abgießen, dabei 125 ml [200 ml | 230 ml] Kochwasser auffangen. Kartoffeln zurück in den Topf geben und mit dem aufgefangenen Kochwasser*, restlichem Muskat-Gemüsewürze, 1 EL [1,5 EL | 2 EL] Margarine*, Salz* und Pfeffer* mithilfe eines Kartoffelstampfers zu Püree verarbeiten.",
         "imageUrl": "/images/hellofresh/maronen-pilz-ragout-mit-knoblauch-bohnen-step-5.jpg"
       },
       {
@@ -5903,8 +6368,16 @@
     "ingredients": [
       "200 g Hackfleischzubereitung vom Weiderind",
       "100 g Hirtenkäse",
-      "4 g Gewürzmischung „Hello Paprika“",
-      "4 g Gewürzmischung „Hello Mezze“",
+      "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,6 g Zwiebelpulver (für die Paprikamischung)",
+      "0,4 g Tomatenpulver (für die Paprikamischung)",
+      "0,2 g Knoblauchpulver (für die Paprikamischung)",
+      "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,4 g Salz (für die Paprikamischung)",
+      "1,8 g Tomatenpulver (für die Tomaten-Kreuzkümmel-Mischung)",
+      "1 g Knoblauchpulver (für die Tomaten-Kreuzkümmel-Mischung)",
+      "1 g Kreuzkümmel, gemahlen (für die Tomaten-Kreuzkümmel-Mischung)",
+      "0,2 g Chiliflocken (für die Tomaten-Kreuzkümmel-Mischung)",
       "150 g Naturjoghurt",
       "1 Stück kleine Salatgurke",
       "150 g Basmatireis",
@@ -5919,8 +6392,12 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Paprikamischung, Tomaten-Kreuzkümmel-Mischung)."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Erhitze 300 ml [450 ml | 600 ml] Wasser im Wasserkocher. Karotte grob raspeln. In einen kleinen Topf mit Deckel 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Karotte, Tomatenmark und „Hello Paprika\" darin 1 – 2 Min. anschwitzen. Topf mit 300 ml [450 ml | 600 ml] heißes Wasser* füllen. Wasser salzen* und aufkochen lassen. Reis zugeben und bei niedriger Hitze 10 Min. abgedeckt köcheln lassen. Anschließend vom Herd nehmen und abgedeckt 10 Min. ziehen lassen.",
+        "text": "Erhitze 300 ml [450 ml | 600 ml] Wasser im Wasserkocher. Karotte grob raspeln. In einen kleinen Topf mit Deckel 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Karotte, Tomatenmark und Paprikamischung darin 1 – 2 Min. anschwitzen. Topf mit 300 ml [450 ml | 600 ml] heißes Wasser* füllen. Wasser salzen* und aufkochen lassen. Reis zugeben und bei niedriger Hitze 10 Min. abgedeckt köcheln lassen. Anschließend vom Herd nehmen und abgedeckt 10 Min. ziehen lassen.",
         "imageUrl": "/images/hellofresh/mezze-rinderhackpfanne-auf-tomatenreis-step-1.jpg"
       },
       {
@@ -5940,7 +6417,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "Die große Pfanne ohne weitere Fettzugabe erneut erhitzen. Hackfleisch darin 4 – 5 Min. krümelig anbraten. „Hello Mezze\" hinzufügen, restlichen Knoblauch dazu pressen und 1 Min. mitbraten lassen.",
+        "text": "Die große Pfanne ohne weitere Fettzugabe erneut erhitzen. Hackfleisch darin 4 – 5 Min. krümelig anbraten. Tomaten-Kreuzkümmel-Mischung hinzufügen, restlichen Knoblauch dazu pressen und 1 Min. mitbraten lassen.",
         "imageUrl": "/images/hellofresh/mezze-rinderhackpfanne-auf-tomatenreis-step-5.jpg"
       },
       {
@@ -6093,7 +6570,11 @@
       "300 g Kochsahne",
       "20 g Mandeln blanchiert, gehobelt",
       "20 ml mittelscharfer Senf",
-      "10 g Gewürzmischung „Hello Muskat“",
+      "6 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "1,5 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "1 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "1 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "nach Geschmack Salz",
       "nach Geschmack Pfeffer",
       "2 Esslöffel Olivenöl",
@@ -6102,6 +6583,10 @@
       "1 Esslöffel Butter"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln halbieren oder vierteln. Kartoffeln auf einem mit Backpapier belegten Backblech verteilen, mit 1 EL [1,5 EL | 2 EL] Olivenöl*, Salz* und Pfeffer* vermengen und im Backofen 30 – 35 Min. goldbraun backen.",
@@ -6119,7 +6604,7 @@
       },
       {
         "title": "Schritt 4",
-        "text": "In einer großen Pfanne Mandelblättchen ohne Fettzugabe 2 – 3 Min. rösten, bis sie bräunen. Herausnehmen. In derselben Pfanne 1 EL [1,5 EL | 2 EL] Öl* und 1 EL [1,5 EL | 2 EL] Butter* erhitzen. Spitzkohl darin 6 – 8 Min. braten, bis er weich sind. Pfanneninhalt mit Kochsahne, Cranberries, Senf, „Hello Muskat\" und 100 ml [150 ml | 200 ml] Wasser* ablöschen und unter gelegentlichem Rühren bei niedriger Hitze 3 – 4 Min. köcheln lassen. Mit Salz* und Pfeffer* abschmecken.",
+        "text": "In einer großen Pfanne Mandelblättchen ohne Fettzugabe 2 – 3 Min. rösten, bis sie bräunen. Herausnehmen. In derselben Pfanne 1 EL [1,5 EL | 2 EL] Öl* und 1 EL [1,5 EL | 2 EL] Butter* erhitzen. Spitzkohl darin 6 – 8 Min. braten, bis er weich sind. Pfanneninhalt mit Kochsahne, Cranberries, Senf, Muskat-Gemüsewürze und 100 ml [150 ml | 200 ml] Wasser* ablöschen und unter gelegentlichem Rühren bei niedriger Hitze 3 – 4 Min. köcheln lassen. Mit Salz* und Pfeffer* abschmecken.",
         "imageUrl": "/images/hellofresh/norwegischer-lachsfilet-mit-kresse-mandel-salat-step-4.jpg"
       },
       {
@@ -6273,8 +6758,17 @@
       "1 Stück Zwiebel",
       "12 g Balsamico Creme",
       "12.5 ml Sojasoße",
-      "5 g Gewürzmischung „Hello Muskat“",
-      "4 g Gewürzmischung „Hello Paprika“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
+      "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,6 g Zwiebelpulver (für die Paprikamischung)",
+      "0,4 g Tomatenpulver (für die Paprikamischung)",
+      "0,2 g Knoblauchpulver (für die Paprikamischung)",
+      "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,4 g Salz (für die Paprikamischung)",
       "4 g Hühnerbrühe",
       "8 g Maisstärke",
       "150 ml Milch",
@@ -6287,8 +6781,12 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Muskat-Gemüsewürze, Paprikamischung)."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Erhitze reichlich Wasser im Wasserkocher. In einen großen Topf mit Deckel 150 ml [225 ml | 300 ml] Milch*, 100 ml [150 ml | 200 ml] Wasser* und „Hello Muskat“ füllen, salzen* und aufkochen lassen. Kartoffeln schälen und in 2 cm Würfel schneiden. Kohlrabi schälen und in 1 cm Würfel schneiden. Beides in den Topf geben und abgedeckt 12 – 15 Min. köcheln lassen, bis das Gemüse weich ist.",
+        "text": "Erhitze reichlich Wasser im Wasserkocher. In einen großen Topf mit Deckel 150 ml [225 ml | 300 ml] Milch*, 100 ml [150 ml | 200 ml] Wasser* und Muskat-Gemüsewürze füllen, salzen* und aufkochen lassen. Kartoffeln schälen und in 2 cm Würfel schneiden. Kohlrabi schälen und in 1 cm Würfel schneiden. Beides in den Topf geben und abgedeckt 12 – 15 Min. köcheln lassen, bis das Gemüse weich ist.",
         "imageUrl": "/images/hellofresh/paprika-haehnchenbrust-mit-kohlrabi-kartoffel-stampf-step-1.jpg"
       },
       {
@@ -6298,7 +6796,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "Hähnchen rundum salzen* In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Hähnchenbrust darin 2 – 3 Min. je Seite anbraten. „Hello Paprika“ dazugeben und 1 weitere Min. anbraten. Herausnehmen.",
+        "text": "Hähnchen rundum salzen* In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Hähnchenbrust darin 2 – 3 Min. je Seite anbraten. Paprikamischung dazugeben und 1 weitere Min. anbraten. Herausnehmen.",
         "imageUrl": "/images/hellofresh/paprika-haehnchenbrust-mit-kohlrabi-kartoffel-stampf-step-3.jpg"
       },
       {
@@ -6458,8 +6956,17 @@
       "1 Stück Zwiebel",
       "12 g Balsamico Creme",
       "12.5 ml Sojasoße",
-      "5 g Gewürzmischung „Hello Muskat“",
-      "4 g Gewürzmischung „Hello Paprika“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
+      "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,6 g Zwiebelpulver (für die Paprikamischung)",
+      "0,4 g Tomatenpulver (für die Paprikamischung)",
+      "0,2 g Knoblauchpulver (für die Paprikamischung)",
+      "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,4 g Salz (für die Paprikamischung)",
       "4 g Hühnerbrühe",
       "8 g Maisstärke",
       "150 ml Milch",
@@ -6471,8 +6978,12 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Muskat-Gemüsewürze, Paprikamischung)."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Erhitze reichlich Wasser im Wasserkocher. In einen großen Topf mit Deckel 150 ml [225 ml | 300 ml] Milch*, 100 ml [150 ml | 200 ml] Wasser* und „Hello Muskat“ füllen, salzen* und aufkochen lassen. Kartoffeln schälen und in 2 cm Würfel schneiden. Kohlrabi schälen und in 1 cm Würfel schneiden. Beides in den Topf geben und abgedeckt 12 – 15 Min. köcheln lassen, bis das Gemüse weich ist.",
+        "text": "Erhitze reichlich Wasser im Wasserkocher. In einen großen Topf mit Deckel 150 ml [225 ml | 300 ml] Milch*, 100 ml [150 ml | 200 ml] Wasser* und Muskat-Gemüsewürze füllen, salzen* und aufkochen lassen. Kartoffeln schälen und in 2 cm Würfel schneiden. Kohlrabi schälen und in 1 cm Würfel schneiden. Beides in den Topf geben und abgedeckt 12 – 15 Min. köcheln lassen, bis das Gemüse weich ist.",
         "imageUrl": "/images/hellofresh/paprika-hahnchenbrust-mit-kohlrabi-kartoffel-stampf-step-1.jpg"
       },
       {
@@ -6482,7 +6993,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "Hähnchen rundum salzen* In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Hähnchenbrust darin 2 – 3 Min. je Seite anbraten. „Hello Paprika“ dazugeben und 1 weitere Min. anbraten. Herausnehmen.",
+        "text": "Hähnchen rundum salzen* In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Hähnchenbrust darin 2 – 3 Min. je Seite anbraten. Paprikamischung dazugeben und 1 weitere Min. anbraten. Herausnehmen.",
         "imageUrl": "/images/hellofresh/paprika-hahnchenbrust-mit-kohlrabi-kartoffel-stampf-step-3.jpg"
       },
       {
@@ -6545,7 +7056,13 @@
     ],
     "ingredients": [
       "250 g Seelachs",
-      "4 g Gewürzmischung „Hello Grünzeug“",
+      "1 g Zwiebelpulver (für die Zitronen-Kräuter-Würze)",
+      "0,8 g Thymian, getrocknet (für die Zitronen-Kräuter-Würze)",
+      "0,8 g Basilikum, getrocknet (für die Zitronen-Kräuter-Würze)",
+      "0,6 g Schnittlauch, getrocknet (für die Zitronen-Kräuter-Würze)",
+      "0,4 g Zitronenschale, getrocknet (für die Zitronen-Kräuter-Würze)",
+      "0,2 g Chiliflocken (für die Zitronen-Kräuter-Würze)",
+      "0,2 g Salz (für die Zitronen-Kräuter-Würze)",
       "1 Stück Zucchini",
       "10 g Sonnenblumenkerne",
       "400 g Kartoffeln (Drillinge)",
@@ -6559,6 +7076,10 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Zitronen-Kräuter-Würze die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Enden der Zucchini abschneiden und Zucchini in 0,5 cm dicke Scheiben schneiden. Chilischote halbieren, entkernen und quer in feine Streifen schneiden (Achtung: scharf!). Weißen und grünen Teil der Frühlingszwiebel getrennt voneinander in feine Ringe schneiden.",
         "imageUrl": "/images/hellofresh/pikantes-seelachsfilet-an-krautermarinade-step-1.jpg"
@@ -6570,7 +7091,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "Seelachsfilets salzen* und mit der Gewürzmischung „Hello Grünzeug“ von allen Seiten würzen.",
+        "text": "Seelachsfilets salzen* und mit der Zitronen-Kräuter-Würze von allen Seiten würzen.",
         "imageUrl": "/images/hellofresh/pikantes-seelachsfilet-an-krautermarinade-step-3.jpg"
       },
       {
@@ -6720,14 +7241,24 @@
       "1 Stück Limette, gewachst",
       "75 g Naturjoghurt",
       "50 g Sweet Chili Soße",
-      "3 g Gewürzmischung „Hello Smoky Paprika“",
+      "1,4 g Paprikapulver geräuchert (für die Rauchpaprikamischung)",
+      "0,6 g Paprikapulver edelsüß (für die Rauchpaprikamischung)",
+      "0,3 g Schwarzer Pfeffer, gemahlen (für die Rauchpaprikamischung)",
+      "0,3 g Senfpulver (für die Rauchpaprikamischung)",
+      "0,1 g Chiliflocken (für die Rauchpaprikamischung)",
+      "0,2 g Zucker (für die Rauchpaprikamischung)",
+      "0,1 g Salz (für die Rauchpaprikamischung)",
       "2 Esslöffel Olivenöl"
     ],
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Rauchpaprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Limette vierteln. Hähnchenbrust waagerecht aufschneiden, aber nicht durchschneiden und wie ein Buch aufklappen. In einer großen Schüssel Hähnchenbrust mit „Hello Smokey Paprika“, Saft von 1 [2 | 2] Limettenviertel etwas Öl, Salz* und Pfeffer* mischen und marinieren lassen.",
+        "text": "Limette vierteln. Hähnchenbrust waagerecht aufschneiden, aber nicht durchschneiden und wie ein Buch aufklappen. In einer großen Schüssel Hähnchenbrust mit Rauchpaprikamischung, Saft von 1 [2 | 2] Limettenviertel etwas Öl, Salz* und Pfeffer* mischen und marinieren lassen.",
         "imageUrl": "/images/hellofresh/pollo-asado-mit-kidneybohnen-mais-salat-step-1.jpg"
       },
       {
@@ -6806,7 +7337,11 @@
       "250 ml Oatly Bio Cuisine",
       "8 g Worcester Sauce",
       "5 g Hefeflocken",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "400 g Schupfnudeln",
       "1 Esslöffel Öl",
       "1 Esslöffel Weißweinessig",
@@ -6817,6 +7352,10 @@
       "¼ nach Geschmack Salz"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Zwiebel in feine Streifen schneiden. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Zwiebelstreifen darin 5 Min. anschwitzen. TL [1,5 TL | 2 TL] Zucker* hinzufügen und weitere 5 Min. karamellisieren lassen. Aus der Pfanne nehmen und beiseitestellen.",
@@ -6829,7 +7368,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "In einem hohen Rührgefäß restliche Oatly Bio-Cuisine , 50 ml [75 ml | 100 ml] Wasser*, Hefeflocken, „Hello Muskat“ und 0,25 TL [0,3 TL | 0,5 TL] Salz* verrühren.",
+        "text": "In einem hohen Rührgefäß restliche Oatly Bio-Cuisine , 50 ml [75 ml | 100 ml] Wasser*, Hefeflocken, Muskat-Gemüsewürze und 0,25 TL [0,3 TL | 0,5 TL] Salz* verrühren.",
         "imageUrl": "/images/hellofresh/porree-schupfnudel-pfanne-step-3.jpg"
       },
       {
@@ -6987,8 +7526,18 @@
       "150 g Naturjoghurt",
       "68 ml Mayonnaise",
       "50 g Pankomehl",
-      "2 g Gewürzmischung „Hello Paprika“",
-      "4 g Gewürzmischung „Hello Curry“",
+      "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,3 g Zwiebelpulver (für die Paprikamischung)",
+      "0,2 g Tomatenpulver (für die Paprikamischung)",
+      "0,1 g Knoblauchpulver (für die Paprikamischung)",
+      "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,2 g Salz (für die Paprikamischung)",
+      "1,2 g Koriandersaat, gemahlen (für die Milde Curry-Mischung)",
+      "1 g Kurkuma, gemahlen (für die Milde Curry-Mischung)",
+      "0,8 g Kreuzkümmel, gemahlen (für die Milde Curry-Mischung)",
+      "0,4 g Bockshornklee, gemahlen (für die Milde Curry-Mischung)",
+      "0,4 g Paprikapulver edelsüß (für die Milde Curry-Mischung)",
+      "0,2 g Muskatnuss, gemahlen (für die Milde Curry-Mischung)",
       "nach Geschmack Salz",
       "nach Geschmack Pfeffer",
       "25 g Mehl",
@@ -6997,13 +7546,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Paprikamischung, Milde Curry-Mischung)."
+      },
+      {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln nach Belieben schälen und vierteln. Kartoffeln auf einem mit Backpapier belegten Backblech verteilen, mit 1 EL [1,5 EL | 2 EL] Öl* und etwas Salz* vermengen und 25 – 30 Min. goldbraun backen.",
         "imageUrl": "/images/hellofresh/putenschnitzel-mit-currydip-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "Putenbrust etwas flacher klopfen. tiefe Teller vorbereiten: Auf dem 1. Teller 25 g Mehl* verteilen. Auf dem 2. Teller „Hello Paprika“ und die Hälfte der Mayonnaise miteinander vermengen. Auf den 3. Teller das Pankomehl geben.",
+        "text": "Putenbrust etwas flacher klopfen. tiefe Teller vorbereiten: Auf dem 1. Teller 25 g Mehl* verteilen. Auf dem 2. Teller Paprikamischung und die Hälfte der Mayonnaise miteinander vermengen. Auf den 3. Teller das Pankomehl geben.",
         "imageUrl": "/images/hellofresh/putenschnitzel-mit-currydip-step-2.jpg"
       },
       {
@@ -7018,7 +7571,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "Dill fein hacken. In einer großen Schüssel 1 EL [1,5 EL | 2 EL] Honig*, gehackten Dill und die Hälfte vom Joghurt miteinander vermengen. Karotten schälen und in die große Schüssel raspeln. Alles gut vermengen und mit Salz* und Pfeffer* abschmecken. In einer kleinen Schüssel restlichen Joghurt, restliche Mayonnaise und „Hello Curry“ miteinander verrühren und mit Salz* und Pfeffer* abschmecken.",
+        "text": "Dill fein hacken. In einer großen Schüssel 1 EL [1,5 EL | 2 EL] Honig*, gehackten Dill und die Hälfte vom Joghurt miteinander vermengen. Karotten schälen und in die große Schüssel raspeln. Alles gut vermengen und mit Salz* und Pfeffer* abschmecken. In einer kleinen Schüssel restlichen Joghurt, restliche Mayonnaise und Milde Curry-Mischung miteinander verrühren und mit Salz* und Pfeffer* abschmecken.",
         "imageUrl": "/images/hellofresh/putenschnitzel-mit-currydip-step-5.jpg"
       },
       {
@@ -7079,7 +7632,13 @@
       "1 Stück Karotte",
       "125 g rote Kirschtomaten",
       "50 g schwarze Oliven ohne Stein",
-      "4 g Gewürzmischung „Hello Harissa“",
+      "1,6 g Paprikapulver edelsüß (für die Harissa-Trockenmischung)",
+      "0,6 g Chiliflocken (für die Harissa-Trockenmischung)",
+      "0,6 g Kreuzkümmel, gemahlen (für die Harissa-Trockenmischung)",
+      "0,4 g Koriandersaat, gemahlen (für die Harissa-Trockenmischung)",
+      "0,4 g Knoblauchpulver (für die Harissa-Trockenmischung)",
+      "0,2 g Piment, gemahlen (für die Harissa-Trockenmischung)",
+      "0,2 g Salz (für die Harissa-Trockenmischung)",
       "1 Stück kleine Salatgurke",
       "10 g Petersilie glatt/Schnittlauch",
       "4 g Gemüsebrühpulver",
@@ -7093,13 +7652,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Harissa-Trockenmischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. In einen kleinen Topf mit Deckel Quinoa, Gemüsebrühe und 200 ml [300 ml I 400 ml] Wasser* füllen und aufkochen lassen. Hitze etwas reduzieren und abgedeckt 15 Min. köcheln lassen. Anschließend vom Herd nehmen und 10 Min. quellen lassen.",
         "imageUrl": "/images/hellofresh/quinoa-bowl-mit-karotten-hummus-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "Karotten nach Belieben schälen, in 2 cm Stücke schneiden und auf einem mit Backpapier belegten Backblech verteilen. Mit der Hälfte „Hello Harissa“, 1 EL [1,5 EL | 2 EL] Öl*, Salz* und Pfeffer* vermengen und im Ofen ca. 20 Min. backen, bis die Karotten weich sind. Knoblauch abziehen. Kirschtomaten halbieren und mit dem Knoblauch die letzten 10 Min. mit auf das Backblech legen.",
+        "text": "Karotten nach Belieben schälen, in 2 cm Stücke schneiden und auf einem mit Backpapier belegten Backblech verteilen. Mit der Hälfte Harissa-Trockenmischung, 1 EL [1,5 EL | 2 EL] Öl*, Salz* und Pfeffer* vermengen und im Ofen ca. 20 Min. backen, bis die Karotten weich sind. Knoblauch abziehen. Kirschtomaten halbieren und mit dem Knoblauch die letzten 10 Min. mit auf das Backblech legen.",
         "imageUrl": "/images/hellofresh/quinoa-bowl-mit-karotten-hummus-step-2.jpg"
       },
       {
@@ -7109,7 +7672,7 @@
       },
       {
         "title": "Schritt 4",
-        "text": "Kichererbsen durch ein Sieb abgießen, Flüssigkeit dabei auffangen. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Hälfte der Kichererbsen und restliches „Hello Harissa“ darin 3 – 4 Min. braten. Danach warmhalten.",
+        "text": "Kichererbsen durch ein Sieb abgießen, Flüssigkeit dabei auffangen. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Hälfte der Kichererbsen und restliches Harissa-Trockenmischung darin 3 – 4 Min. braten. Danach warmhalten.",
         "imageUrl": "/images/hellofresh/quinoa-bowl-mit-karotten-hummus-step-4.jpg"
       },
       {
@@ -7334,7 +7897,14 @@
       "150 g Kochsahne",
       "75 g junger Gouda, gerieben",
       "25 g Pankomehl",
-      "6 g Gewürzmischung „Hello Buon Appetito“",
+      "2,4 g Tomatenpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,9 g Rosmarin, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,9 g Oregano, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,6 g Basilikum, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Thymian, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Zwiebelpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Knoblauchpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Chiliflocken (für die Tomaten-Kräuter-Mischung)",
       "6 g Rinderbrühe",
       "nach Geschmack Salz",
       "200 ml Wasser",
@@ -7342,6 +7912,10 @@
     ],
     "lastUsed": null,
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Tomaten-Kräuter-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze reichlich Wasser im Wasserkocher. Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Karotten nach Belieben schälen und grob raspeln. Basilikum in Streifen schneiden.",
@@ -7359,7 +7933,7 @@
       },
       {
         "title": "Schritt 4",
-        "text": "Rinderbrühe, „Hello Buon Appetito\", 1 EL [1,5 EL | 2 EL] Balsamicoessig* hinzufügen, umrühren und 1 Min. mitbraten. Hitze reduzieren, Tomatensugo, Kochwasser* und Kochsahne hinzufügen, alles gut vermengen und 3 – 4 Min. köcheln lassen.",
+        "text": "Rinderbrühe, Tomaten-Kräuter-Mischung, 1 EL [1,5 EL | 2 EL] Balsamicoessig* hinzufügen, umrühren und 1 Min. mitbraten. Hitze reduzieren, Tomatensugo, Kochwasser* und Kochsahne hinzufügen, alles gut vermengen und 3 – 4 Min. köcheln lassen.",
         "imageUrl": "/images/hellofresh/rigatoni-auflauf-mit-bio-rinderhack-step-4.jpg"
       },
       {
@@ -7664,7 +8238,12 @@
       "10 g Mandeln",
       "8 ml Sriracha Sauce",
       "4 g Kokosflocken",
-      "4 g Gewürzmischung „Hello Paprika“",
+      "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,6 g Zwiebelpulver (für die Paprikamischung)",
+      "0,4 g Tomatenpulver (für die Paprikamischung)",
+      "0,2 g Knoblauchpulver (für die Paprikamischung)",
+      "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,4 g Salz (für die Paprikamischung)",
       "3 Esslöffel Öl",
       "350 ml Wasser",
       "nach Geschmack Salz",
@@ -7672,8 +8251,12 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Erhitze reichlich Wasser im Wasserkocher. Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Blumenkohl in mundgerechte Röschen aufteilen. In einer großen Schüssel Blumenkohl, 2 EL [3 EL | 4 EL] Öl*, Sriracha, „Hello Paprika“, Salz* und Pfeffer* vermengen, auf ein mit Backpapier belegtes Backblech geben und im oberen Drittel des Ofens 20 – 25 Min. garen, bis der Blumenkohl stark gebräunt ist.",
+        "text": "Erhitze reichlich Wasser im Wasserkocher. Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Blumenkohl in mundgerechte Röschen aufteilen. In einer großen Schüssel Blumenkohl, 2 EL [3 EL | 4 EL] Öl*, Sriracha, Paprikamischung, Salz* und Pfeffer* vermengen, auf ein mit Backpapier belegtes Backblech geben und im oberen Drittel des Ofens 20 – 25 Min. garen, bis der Blumenkohl stark gebräunt ist.",
         "imageUrl": "/images/hellofresh/scharfer-sriracha-blumenkohl-mit-dalsosse-step-1.jpg"
       },
       {
@@ -7827,7 +8410,11 @@
       "375 g Mini-Klöße",
       "1 Stück Porree",
       "1 Stück Karotte",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "25 g Wildpreiselbeerenmarmelade",
       "½ g Thymian, gerebelt",
       "8 ml Worcester Sauce",
@@ -7839,6 +8426,10 @@
       "nach Geschmack Pfeffer"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze reichlich Wasser im Wasserkocher. In einen großen Topf reichlich heißes Wasser* füllen, kräftig salzen* und aufkochen lassen. Karotte längs halbieren und in feine Halbmonde schneiden. Porree halbieren, auswaschen und in feine Halbmonde schneiden. Schweineschnitzel in feine Streifen schneiden.",
@@ -7856,7 +8447,7 @@
       },
       {
         "title": "Schritt 4",
-        "text": "In derselben Pfanne erneut 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Karotte, Porree und restlichen Thymian darin 2 – 3 Min. anschwitzen. Pfanneninhalt mit Kochsahne, „Hello Muskat“, Worcestersauce, 1 TL [1,5 TL | 2 TL] Balsamicoessig* und 150 ml [225 ml | 300 ml] Wasser* ablöschen. Hitze reduzieren und 5 – 7 Min. garen, bis das Gemüse weich ist.",
+        "text": "In derselben Pfanne erneut 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Karotte, Porree und restlichen Thymian darin 2 – 3 Min. anschwitzen. Pfanneninhalt mit Kochsahne, Muskat-Gemüsewürze, Worcestersauce, 1 TL [1,5 TL | 2 TL] Balsamicoessig* und 150 ml [225 ml | 300 ml] Wasser* ablöschen. Hitze reduzieren und 5 – 7 Min. garen, bis das Gemüse weich ist.",
         "imageUrl": "/images/hellofresh/weihnachtliches-geschnetzeltes-mit-mini-knodel-step-4.jpg"
       },
       {
@@ -7909,7 +8500,12 @@
       "250 g Schweinelachssteaks",
       "25 g Weizenmehl",
       "100 g Semmelbrösel",
-      "4 g Gewürzmischung „Hello Paprika“",
+      "2,2 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,6 g Zwiebelpulver (für die Paprikamischung)",
+      "0,4 g Tomatenpulver (für die Paprikamischung)",
+      "0,2 g Knoblauchpulver (für die Paprikamischung)",
+      "0,2 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,4 g Salz (für die Paprikamischung)",
       "34 ml Mayonnaise",
       "50 g Sahnejoghurt",
       "1 Stück Tomate",
@@ -7926,8 +8522,12 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 1,5 cm breite Spalten (Wedges) schneiden. In einer großen Schüssel mit 1 EL [1,5 EL | 2 EL] Öl*, Gewürzmischung „Paprikagewürz“ und etwas Salz* und Pfeffer* mischen.",
+        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kartoffeln in 1,5 cm breite Spalten (Wedges) schneiden. In einer großen Schüssel mit 1 EL [1,5 EL | 2 EL] Öl*, Paprikamischung und etwas Salz* und Pfeffer* mischen.",
         "imageUrl": "/images/hellofresh/schnitzel-mit-ofenkartoffeln-step-1.jpg"
       },
       {
@@ -8000,7 +8600,14 @@
       "10 g Pinienkerne",
       "1 Stück Zucchini",
       "100 g Blattsalatmischung",
-      "2 g Gewürzmischung „Hello Buon Appetito“",
+      "0,8 g Tomatenpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Rosmarin, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Oregano, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,2 g Basilikum, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,1 g Thymian, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,1 g Zwiebelpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,1 g Knoblauchpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,1 g Chiliflocken (für die Tomaten-Kräuter-Mischung)",
       "25 g Aprikosenkonfitüre",
       "15 ml Basilikumpaste",
       "24 g Balsamico Creme",
@@ -8011,6 +8618,10 @@
       "nach Geschmack Salz"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Tomaten-Kräuter-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "In einer großen Pfanne ohne Fettzugabe Pininenkerne 2 – 3 Min. rösten, bis sie anfangen zu bräunen. Herausnehmen und beiseite stellen. In einer zweiten großen Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Schupfnudeln darin 6 – 7 Min. anbraten, bis sie leicht gebräunt sind. Vom Herd nehmen und abkühlen lassen. Währenddessen mit dem Rezept fortfahren.",
@@ -8023,7 +8634,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "In der großen Pfanne aus Schritt 1 erneut 1 EL [1,5 EL | 2 EL] Olivenöl erhitzen. Zucchini darin 2 – 3 Min. scharf anbraten, restlichen Knoblauch und „Hello Buon Appetito“ hinzugeben und mit 50 ml [75 ml | 100 ml] Wasser* ablöschen, 2 – 3 Min. kochen lassen bis das Wasser verdunstet ist.",
+        "text": "In der großen Pfanne aus Schritt 1 erneut 1 EL [1,5 EL | 2 EL] Olivenöl erhitzen. Zucchini darin 2 – 3 Min. scharf anbraten, restlichen Knoblauch und Tomaten-Kräuter-Mischung hinzugeben und mit 50 ml [75 ml | 100 ml] Wasser* ablöschen, 2 – 3 Min. kochen lassen bis das Wasser verdunstet ist.",
         "imageUrl": "/images/hellofresh/schupfnudel-salat-mit-knoblauch-zucchini-step-3.jpg"
       },
       {
@@ -8092,7 +8703,12 @@
       "1 Stück rote Zwiebel",
       "120 g Salatherz (Romana)",
       "5 ml mittelscharfer Senf",
-      "6 g Gewürzmischung „Hello Patatas“",
+      "2,4 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+      "1,2 g Zwiebelpulver (für die Kartoffelwürze)",
+      "0,9 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+      "0,6 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+      "0,3 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+      "0,6 g Salz (für die Kartoffelwürze)",
       "1 Stück Ofenkartoffel",
       "1 Stück Knoblauchzehe",
       "4 g Gemüsebrühpulver",
@@ -8107,8 +8723,12 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Kartoffelwürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Karotten schälen und in 1 cm Scheiben schneiden. Kartoffel schälen, längs halbieren und in 0,5 cm Scheiben schneiden. Hälfte der Zwiebel in 1 cm Spalten schneiden. Karotten, Kartoffel und Zwiebelspalten auf ein mit Backpapier belegtes Backblech geben, dabei Platz für das Fleisch lassen. Gemüse mit 1 EL [1,5 EL | 2 EL] Olivenöl*, „Hello Patatas“, Salz* und Pfeffer* vermengen und 20 – 25 Min. goldbraun backen.",
+        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Karotten schälen und in 1 cm Scheiben schneiden. Kartoffel schälen, längs halbieren und in 0,5 cm Scheiben schneiden. Hälfte der Zwiebel in 1 cm Spalten schneiden. Karotten, Kartoffel und Zwiebelspalten auf ein mit Backpapier belegtes Backblech geben, dabei Platz für das Fleisch lassen. Gemüse mit 1 EL [1,5 EL | 2 EL] Olivenöl*, Kartoffelwürze, Salz* und Pfeffer* vermengen und 20 – 25 Min. goldbraun backen.",
         "imageUrl": "/images/hellofresh/schweinefilet-in-aprikosen-sosse-step-1.jpg"
       },
       {
@@ -8184,8 +8804,17 @@
       "100 g Naturjoghurt",
       "40 g Pflaumenkonfitüre",
       "40 g körniger Senf",
-      "6 g Gewürzmischung „Hello Harissa“",
-      "4 g Gewürzmischung „Hello Mezze“",
+      "2,4 g Paprikapulver edelsüß (für die Harissa-Trockenmischung)",
+      "0,9 g Chiliflocken (für die Harissa-Trockenmischung)",
+      "0,9 g Kreuzkümmel, gemahlen (für die Harissa-Trockenmischung)",
+      "0,6 g Koriandersaat, gemahlen (für die Harissa-Trockenmischung)",
+      "0,6 g Knoblauchpulver (für die Harissa-Trockenmischung)",
+      "0,3 g Piment, gemahlen (für die Harissa-Trockenmischung)",
+      "0,3 g Salz (für die Harissa-Trockenmischung)",
+      "1,8 g Tomatenpulver (für die Tomaten-Kreuzkümmel-Mischung)",
+      "1 g Knoblauchpulver (für die Tomaten-Kreuzkümmel-Mischung)",
+      "1 g Kreuzkümmel, gemahlen (für die Tomaten-Kreuzkümmel-Mischung)",
+      "0,2 g Chiliflocken (für die Tomaten-Kreuzkümmel-Mischung)",
       "3 Esslöffel Olivenöl",
       "nach Geschmack Salz",
       "nach Geschmack Pfeffer",
@@ -8194,13 +8823,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Harissa-Trockenmischung, Tomaten-Kreuzkümmel-Mischung)."
+      },
+      {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Kürbis vierteln und mit einem Löffel entkernen. Kürbisviertel in 1 cm Spalten schneiden. Zwiebel halbieren und in Streifen schneiden.",
         "imageUrl": "/images/hellofresh/schweinelachssteak-auf-gerostetem-kurbis-salat-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "Kürbisspalten und Zwiebel auf ein mit Backpapier belegtes Backblech geben und mit 1 EL [1,5 EL | 2 EL] Olivenöl*, „Hello Harissa“, Salz* und Pfeffer* vermengen. Kürbis im Ofen 20 – 25 Min. garen.",
+        "text": "Kürbisspalten und Zwiebel auf ein mit Backpapier belegtes Backblech geben und mit 1 EL [1,5 EL | 2 EL] Olivenöl*, Harissa-Trockenmischung, Salz* und Pfeffer* vermengen. Kürbis im Ofen 20 – 25 Min. garen.",
         "imageUrl": "/images/hellofresh/schweinelachssteak-auf-gerostetem-kurbis-salat-step-2.jpg"
       },
       {
@@ -8210,7 +8843,7 @@
       },
       {
         "title": "Schritt 4",
-        "text": "Min. vor Ende der Ofengarzeit Schweinelachssteaks von beiden Seiten salzen* und mit „Hello Mezze“ einreiben. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Schweinelachssteaks darin 3 – 5 Min. je Seite braten, bis das Fleisch in der Mitte nur noch leicht rosa ist.",
+        "text": "Min. vor Ende der Ofengarzeit Schweinelachssteaks von beiden Seiten salzen* und mit Tomaten-Kreuzkümmel-Mischung einreiben. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Schweinelachssteaks darin 3 – 5 Min. je Seite braten, bis das Fleisch in der Mitte nur noch leicht rosa ist.",
         "imageUrl": "/images/hellofresh/schweinelachssteak-auf-gerostetem-kurbis-salat-step-4.jpg"
       },
       {
@@ -8367,7 +9000,12 @@
       "1 Stück Tomate",
       "10 g Petersilie glatt/Thymian",
       "1 Stück Knoblauchzehe",
-      "4 g Gewürzmischung „Hello Patatas“",
+      "1,6 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+      "0,8 g Zwiebelpulver (für die Kartoffelwürze)",
+      "0,6 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+      "0,4 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+      "0,4 g Salz (für die Kartoffelwürze)",
       "3 Esslöffel Öl",
       "3 Esslöffel Butter",
       "nach Geschmack Pfeffer",
@@ -8376,8 +9014,12 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Kartoffelwürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Erhitze reichlich Wasser im Wasserkocher. Gewaschene Kartoffeln vierteln. Kartoffeln in einer großen Schüssel zusammen mit „Hello Patatas“ und 1 EL [1,5 EL | 2 EL] Öl* vermengen, auf einem mit Backpapier belegten Backblech verteilen und 25 – 30 Min. goldbraun backen.",
+        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Erhitze reichlich Wasser im Wasserkocher. Gewaschene Kartoffeln vierteln. Kartoffeln in einer großen Schüssel zusammen mit Kartoffelwürze und 1 EL [1,5 EL | 2 EL] Öl* vermengen, auf einem mit Backpapier belegten Backblech verteilen und 25 – 30 Min. goldbraun backen.",
         "imageUrl": "/images/hellofresh/schweinelachssteak-mit-bohnengemuese-step-1.jpg"
       },
       {
@@ -8453,15 +9095,28 @@
       "nach Geschmack Pfeffer",
       "nach Geschmack Salz",
       "450 g Geräucherte Kartoffeln",
-      "2 g Gewürzmischung „Hello Paprika“",
+      "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,3 g Zwiebelpulver (für die Paprikamischung)",
+      "0,2 g Tomatenpulver (für die Paprikamischung)",
+      "0,1 g Knoblauchpulver (für die Paprikamischung)",
+      "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,2 g Salz (für die Paprikamischung)",
       "200 ml Milch",
       "6 g Maisstärke",
-      "5 g Gewürzmischung „Hello Muskat“"
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)"
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Die in der Zutatenliste markierten Zutaten je Mischung separat vermengen. Die Mischungen bereithalten (Paprikamischung, Muskat-Gemüsewürze)."
+      },
+      {
         "title": "Schritt 1",
-        "text": "EL [1,5 EL | 2 EL] Öl* in einer großen Pfanne erhitzen. Die rauchigen Kartoffeln in der Pfanne verteilen und ca. 8 - 10 Min. unter gelegentlichem Wenden goldbraun braten. Währenddessen in einem hohen Rührgefäß Milch, Gewürzmischungen „Hello Muskat“ und „Hello Paprika“ und Maisstärke miteinander verrühren.",
+        "text": "EL [1,5 EL | 2 EL] Öl* in einer großen Pfanne erhitzen. Die rauchigen Kartoffeln in der Pfanne verteilen und ca. 8 - 10 Min. unter gelegentlichem Wenden goldbraun braten. Währenddessen in einem hohen Rührgefäß Milch, Muskat-Gemüsewürze und Paprikamischung und Maisstärke miteinander verrühren.",
         "imageUrl": "/images/hellofresh/schweinelachssteak-mit-rauchigen-kartoffeln-step-1.jpg"
       },
       {
@@ -8613,7 +9268,12 @@
       "10 g Petersilie glatt/Schnittlauch",
       "1 Stück Knoblauchzehe",
       "200 g Crème fraîche",
-      "2 g Gewürzmischung „Hello Paprika“",
+      "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,3 g Zwiebelpulver (für die Paprikamischung)",
+      "0,2 g Tomatenpulver (für die Paprikamischung)",
+      "0,1 g Knoblauchpulver (für die Paprikamischung)",
+      "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,2 g Salz (für die Paprikamischung)",
       "1 Teelöffel Butter",
       "1 Esslöffel Öl",
       "nach Geschmack Pfeffer",
@@ -8621,6 +9281,10 @@
       "1 Teelöffel Zucker"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze reichlich Wasser im Wasserkocher. Kartoffeln schälen und je nach Größe halbieren oder vierteln. Petersilienblätter fein hacken. Schnittlauch in feine Röllchen schneiden. Zitrone vierteln. Apfel vierteln und entkernen. Apfelviertel längs halbieren und quer in sehr feine Scheibchen schneiden.",
@@ -8643,7 +9307,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "Knoblauchzehe abziehen. Kartoffeln durch das Sieb abgießen. Topf erneut erhitzen, „Hello Paprika“ und 1 TL [1,5 TL | 2 TL] Butter* hinzufügen. Knoblauch hineinpressen und erhitzen, bis die Butter geschmolzen ist. Kartoffeln hinzufügen und ca. 1 Min. durchschwenken.",
+        "text": "Knoblauchzehe abziehen. Kartoffeln durch das Sieb abgießen. Topf erneut erhitzen, Paprikamischung und 1 TL [1,5 TL | 2 TL] Butter* hinzufügen. Knoblauch hineinpressen und erhitzen, bis die Butter geschmolzen ist. Kartoffeln hinzufügen und ca. 1 Min. durchschwenken.",
         "imageUrl": "/images/hellofresh/seelachs-nach-hausmacher-art-mit-apfel-step-5.jpg"
       },
       {
@@ -8778,7 +9442,13 @@
       "10 g Minze/Petersilie",
       "200 g Tomatensugo",
       "100 g Naturjoghurt",
-      "4 g Gewürzmischung „Hello Harissa“",
+      "1,6 g Paprikapulver edelsüß (für die Harissa-Trockenmischung)",
+      "0,6 g Chiliflocken (für die Harissa-Trockenmischung)",
+      "0,6 g Kreuzkümmel, gemahlen (für die Harissa-Trockenmischung)",
+      "0,4 g Koriandersaat, gemahlen (für die Harissa-Trockenmischung)",
+      "0,4 g Knoblauchpulver (für die Harissa-Trockenmischung)",
+      "0,2 g Piment, gemahlen (für die Harissa-Trockenmischung)",
+      "0,2 g Salz (für die Harissa-Trockenmischung)",
       "nach Geschmack Salz",
       "nach Geschmack Pfeffer",
       "nach Geschmack Zucker",
@@ -8788,8 +9458,12 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Harissa-Trockenmischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Weißen und grünen Teil der Frühlingszwiebel getrennt voneinander in feine Ringe schneiden. Eine große Pfanne ohne Fettzugabe erhitzen. Hackfleisch, weiße Frühlingszwiebelringe, „Hello Harissa“, Salz* und Pfeffer* zusammen 3 – 4 Min. braten, bis das Fleisch nicht mehr rosa ist. Währenddessen Kräuter fein hacken. Brötchen waagerecht halbieren.",
+        "text": "Weißen und grünen Teil der Frühlingszwiebel getrennt voneinander in feine Ringe schneiden. Eine große Pfanne ohne Fettzugabe erhitzen. Hackfleisch, weiße Frühlingszwiebelringe, Harissa-Trockenmischung, Salz* und Pfeffer* zusammen 3 – 4 Min. braten, bis das Fleisch nicht mehr rosa ist. Währenddessen Kräuter fein hacken. Brötchen waagerecht halbieren.",
         "imageUrl": "/images/hellofresh/sloppy-joes-vom-nahen-osten-step-1.jpg"
       },
       {
@@ -8845,7 +9519,14 @@
       "390 g stückige Tomaten",
       "20 g Sonnenblumenkerne",
       "25 ml Sojasoße",
-      "2 g Gewürzmischung „Hello Buon Appetito“",
+      "0,8 g Tomatenpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Rosmarin, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,3 g Oregano, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,2 g Basilikum, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,1 g Thymian, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,1 g Zwiebelpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,1 g Knoblauchpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,1 g Chiliflocken (für die Tomaten-Kräuter-Mischung)",
       "4 g Gemüsebrühpulver",
       "160 g Hackfleisch auf pflanzlicher Basis",
       "150 ml Wasser",
@@ -8855,6 +9536,10 @@
       "2 Esslöffel Olivenöl"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Tomaten-Kräuter-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze reichlich Wasser im Wasserkocher. Knoblauch fein hacken. Zwiebel fein würfeln. Karotte längs halbieren und in 0,5 cm Stücke schneiden. Tomaten in 1 cm Würfel schneiden. Basilikumblätter in feine Streifen schneiden, Stiele dabei aufbewahren.",
@@ -8867,7 +9552,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "Veganes Hack dazugeben und 1 – 2 Min. anbraten. Zwiebel und Knoblauch dazugeben und 30 Sek. mit anbraten. Tipp: Falls Du frischen Knoblauch magst, halte etwas für die marinierten Tomaten zurück. Pfanneninhalt mit Sojasoße, stückigen Tomaten, „Hello Buon Appetito“, Gemüsebrühe und 150 ml [225 ml | 300 ml] Wasser* ablöschen und einmal aufkochen lassen. Hitze reduzieren, Basilikumstiele dazugeben und abgedeckt 10 – 12 Min. köcheln lassen.",
+        "text": "Veganes Hack dazugeben und 1 – 2 Min. anbraten. Zwiebel und Knoblauch dazugeben und 30 Sek. mit anbraten. Tipp: Falls Du frischen Knoblauch magst, halte etwas für die marinierten Tomaten zurück. Pfanneninhalt mit Sojasoße, stückigen Tomaten, Tomaten-Kräuter-Mischung, Gemüsebrühe und 150 ml [225 ml | 300 ml] Wasser* ablöschen und einmal aufkochen lassen. Hitze reduzieren, Basilikumstiele dazugeben und abgedeckt 10 – 12 Min. köcheln lassen.",
         "imageUrl": "/images/hellofresh/spaghetti-bolognese-mit-veganem-hack-step-3.jpg"
       },
       {
@@ -8938,7 +9623,11 @@
       "100 g Raclette-Käse",
       "400 g frische Eierspätzle",
       "150 g Kochsahne",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "1 Stück Porree",
       "1 Stück Apfel",
       "1 Stück Zwiebel",
@@ -8951,6 +9640,10 @@
       "nach Geschmack Pfeffer"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Porree längs halbieren, gründlich auswaschen und in 1 cm Halbmonde schneiden. Apfel vierteln, entkernen und in 1 cm Würfel schneiden. Zwiebel grob würfeln. Petersilienblätter grob hacken.",
@@ -8973,7 +9666,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "Pfanneninhalt mit Kochsahne, „Hello Muskat“ und 150 ml [225 ml | 300 ml] Wasser* ablöschen. Raclette-Käse unterrühren, bis er geschmolzen ist. Mit Salz* und kräftig Pfeffer* abschmecken.",
+        "text": "Pfanneninhalt mit Kochsahne, Muskat-Gemüsewürze und 150 ml [225 ml | 300 ml] Wasser* ablöschen. Raclette-Käse unterrühren, bis er geschmolzen ist. Mit Salz* und kräftig Pfeffer* abschmecken.",
         "imageUrl": "/images/hellofresh/spatzle-in-raclett-kase-sosse-step-5.jpg"
       },
       {
@@ -9367,7 +10060,14 @@
       "100 g saure Sahne, Bio",
       "50 g junger Gouda, gerieben",
       "25 g Ketchup",
-      "4 g Gewürzmischung „Hello Fiesta“",
+      "1,6 g Paprikapulver edelsüß (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,8 g Kreuzkümmel, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,4 g Tomatenpulver (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,4 g Knoblauchpulver (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Piment, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Zimt, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Chiliflocken (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Salz (für die Paprika-Kreuzkümmel-Mischung)",
       "4 g Hühnerbrühe",
       "1 Esslöffel Öl",
       "1 Esslöffel Butter",
@@ -9377,13 +10077,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprika-Kreuzkümmel-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Erhitze 1.000 ml [1.500 ml | 2.000 ml] Wasser im Wasserkocher. In einen großen Topf 1.000 ml [1.500 ml | 2.000 ml] heißes Wasser* füllen. Reis einrühren und leicht salzen*. Beides zusammen zum Kochen bringen und ca. 12 Min. abgedeckt kochen, bis der Reis gar ist. Nach der Garzeit durch ein Sieb abgießen.",
         "imageUrl": "/images/hellofresh/tex-mex-style-hackpfanne-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "Zwiebel in Streifen schneiden. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Hackfleisch und Zwiebelstreifen 4 – 6 Min. darin anbraten. Coleslaw-Mix, „Hello Fiesta“, Hühnerbrühe, Salz* und Pfeffer* dazugeben und weitere 2 – 3 Min. anbraten. Pfanne mit Ketchup und 50 ml [75 ml | 100 ml] Wasser* ablöschen. Mit Käse bedecken und 1 – 2 Min. abgedeckt kochen, bis er geschmolzen ist.",
+        "text": "Zwiebel in Streifen schneiden. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Hackfleisch und Zwiebelstreifen 4 – 6 Min. darin anbraten. Coleslaw-Mix, Paprika-Kreuzkümmel-Mischung, Hühnerbrühe, Salz* und Pfeffer* dazugeben und weitere 2 – 3 Min. anbraten. Pfanne mit Ketchup und 50 ml [75 ml | 100 ml] Wasser* ablöschen. Mit Käse bedecken und 1 – 2 Min. abgedeckt kochen, bis er geschmolzen ist.",
         "imageUrl": "/images/hellofresh/tex-mex-style-hackpfanne-step-2.jpg"
       },
       {
@@ -9434,7 +10138,12 @@
       "200 g Thüringer Rostbratwurst",
       "250 g Ciabatta-Brot",
       "2 Stück Ofenkartoffel",
-      "4 g Gewürzmischung „Hello Patatas“",
+      "1,6 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+      "0,8 g Zwiebelpulver (für die Kartoffelwürze)",
+      "0,6 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+      "0,4 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+      "0,4 g Salz (für die Kartoffelwürze)",
       "1 Stück Tomate",
       "100 g Mayonnaise",
       "30 ml süßer Senf",
@@ -9448,13 +10157,17 @@
     "lastUsed": null,
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Kartoffelwürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Gewaschene Kartoffeln in 0,5 cm Scheiben schneiden. Kartoffelscheiben auf einem mit Backpapier belegten Backblech verteilen, mit drei Viertel „Hello Patatas“, 1 EL [1,5 EL | 2 EL] Öl* und Pfeffer* vermengen und im Ofen 25 – 30 Min. backen, bis sie außen knusprig sind.",
+        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Gewaschene Kartoffeln in 0,5 cm Scheiben schneiden. Kartoffelscheiben auf einem mit Backpapier belegten Backblech verteilen, mit drei Viertel Kartoffelwürze, 1 EL [1,5 EL | 2 EL] Öl* und Pfeffer* vermengen und im Ofen 25 – 30 Min. backen, bis sie außen knusprig sind.",
         "imageUrl": "/images/hellofresh/thueringer-bratwurst-sandwich-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "Zwiebel in 6 [9 | 12] Ringe schneiden. Zwiebelringe auf ein zweites , mit Backpapier belegtes Backblech geben, mit 0,5 EL [0,75 EL | 1 EL] Öl*, restlichem „Hello Patatas“, Salz* und Pfeffer* vermengen. Mit geriebenem Hartkäse toppen. Bratwürste neben die Zwiebelringe legen und mit 0,5 EL [0,75 EL | 1 EL] Öl* einreiben. Backblech in den letzten 15 Min. unter den Kartoffeln in den Ofen schieben. Bratwürste nach der Hälfte der Garzeit einmal wenden.",
+        "text": "Zwiebel in 6 [9 | 12] Ringe schneiden. Zwiebelringe auf ein zweites , mit Backpapier belegtes Backblech geben, mit 0,5 EL [0,75 EL | 1 EL] Öl*, restlichem Kartoffelwürze, Salz* und Pfeffer* vermengen. Mit geriebenem Hartkäse toppen. Bratwürste neben die Zwiebelringe legen und mit 0,5 EL [0,75 EL | 1 EL] Öl* einreiben. Backblech in den letzten 15 Min. unter den Kartoffeln in den Ofen schieben. Bratwürste nach der Hälfte der Garzeit einmal wenden.",
         "imageUrl": "/images/hellofresh/thueringer-bratwurst-sandwich-step-2.jpg"
       },
       {
@@ -9689,7 +10402,13 @@
       "150 g Kochsahne",
       "25 g Tomatenpesto",
       "40 g Hartkäse ital. Art, geraspelt",
-      "4 g Gewürzmischung „Hello Harissa“",
+      "1,6 g Paprikapulver edelsüß (für die Harissa-Trockenmischung)",
+      "0,6 g Chiliflocken (für die Harissa-Trockenmischung)",
+      "0,6 g Kreuzkümmel, gemahlen (für die Harissa-Trockenmischung)",
+      "0,4 g Koriandersaat, gemahlen (für die Harissa-Trockenmischung)",
+      "0,4 g Knoblauchpulver (für die Harissa-Trockenmischung)",
+      "0,2 g Piment, gemahlen (für die Harissa-Trockenmischung)",
+      "0,2 g Salz (für die Harissa-Trockenmischung)",
       "6 g Hühnerbrühe",
       "250 g Conchiglie",
       "1 Esslöffel Öl",
@@ -9699,6 +10418,10 @@
     ],
     "lastUsed": null,
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Harissa-Trockenmischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze 5 00 ml [750 ml | 1.000 ml] Wasser im Wasserkocher. Oreganoblätter fein hacken. Zwiebel fein hacken. Knoblauchzehe abziehen.",
@@ -9711,7 +10434,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "Topfinhalt mit Kochsahne und 500 ml [750 ml | 1.000 ml] heißem Wasser* ablöschen. Hühnerbrühe, „Hello Harissa “ und nach Geschmack etwas gehackten Oregano dazugeben. Conchiglie unterrühren, a ufkochen und abgedeckt ca. 10 – 12 Min. köcheln lassen, bis die Nudeln bissfest sind. Zwischendurch mehrmals umrühren. Besonders zum Schluss, wenn das Wasser fast verkocht ist, musst Du öfter umrühren, damit die Nudeln nicht ansetzen!",
+        "text": "Topfinhalt mit Kochsahne und 500 ml [750 ml | 1.000 ml] heißem Wasser* ablöschen. Hühnerbrühe, Harissa-Trockenmischung und nach Geschmack etwas gehackten Oregano dazugeben. Conchiglie unterrühren, a ufkochen und abgedeckt ca. 10 – 12 Min. köcheln lassen, bis die Nudeln bissfest sind. Zwischendurch mehrmals umrühren. Besonders zum Schluss, wenn das Wasser fast verkocht ist, musst Du öfter umrühren, damit die Nudeln nicht ansetzen!",
         "imageUrl": "/images/hellofresh/tomatige-conchiglie-mit-rinderhackfleisch-step-3.jpg"
       },
       {
@@ -9776,7 +10499,14 @@
       "50 g vegane Mayonnaise",
       "25 g vegane weiße Misopaste",
       "20 g Erdnüsse, geröstet, gesalzen",
-      "4 g Gewürzmischung „Hello Fiesta“",
+      "1,6 g Paprikapulver edelsüß (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,8 g Kreuzkümmel, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,4 g Tomatenpulver (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,4 g Knoblauchpulver (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Piment, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Zimt, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Chiliflocken (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Salz (für die Paprika-Kreuzkümmel-Mischung)",
       "250 g Hähnchenbrustfilet in Lake",
       "nach Geschmack Zucker",
       "1 Esslöffel Öl",
@@ -9785,8 +10515,12 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprika-Kreuzkümmel-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
-        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Süßkartoffel schälen und in 2 cm Würfel schneiden. Zwiebel halbieren und in feine Streifen schneiden. Süßkartoffel und drei Viertel der Zwiebelstreifen auf ein mit Backpapier belegtes Backblech geben. Mit „Hello Fiesta“, 1 EL [1,5 EL | 2 EL] Öl*, Salz* und Pfeffer* vermengen und im Ofen 20 – 25 Min. backen.",
+        "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Süßkartoffel schälen und in 2 cm Würfel schneiden. Zwiebel halbieren und in feine Streifen schneiden. Süßkartoffel und drei Viertel der Zwiebelstreifen auf ein mit Backpapier belegtes Backblech geben. Mit Paprika-Kreuzkümmel-Mischung, 1 EL [1,5 EL | 2 EL] Öl*, Salz* und Pfeffer* vermengen und im Ofen 20 – 25 Min. backen.",
         "imageUrl": "/images/hellofresh/tropische-salat-bowl-mit-susskartoffel-step-1.jpg"
       },
       {
@@ -10043,7 +10777,14 @@
       "50 g vegane Mayonnaise",
       "1 Stück Limette, vegan",
       "1 Stück rote Chilischote",
-      "2 g Gewürzmischung „Hello Fiesta“",
+      "0,8 g Paprikapulver edelsüß (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,4 g Kreuzkümmel, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Tomatenpulver (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,2 g Knoblauchpulver (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,1 g Piment, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,1 g Zimt, gemahlen (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,1 g Chiliflocken (für die Paprika-Kreuzkümmel-Mischung)",
+      "0,1 g Salz (für die Paprika-Kreuzkümmel-Mischung)",
       "120 g Salatherz (Romana)",
       "1 Stück Tomate",
       "1 Stück rote Zwiebel",
@@ -10055,6 +10796,10 @@
       "nach Geschmack Salz"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprika-Kreuzkümmel-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Zwiebel halbieren und in feine Würfel schneiden. Tomate in 1 cm Würfel schneiden. Romanasalat in sehr feine Streifen schneiden. Limette heiß abwaschen, 1 TL [1,5 TL | 2 TL] der Schale fein abreiben. Limette in 4 Spalten schneiden.",
@@ -10077,7 +10822,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "In der großen Pfanne erneut 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Restliche Zwiebeln und gezupfte Portobello Pilze hinzugeben und 2 – 3 Min. scharf anbraten. Tomatenmark, „Hello Fiesta“ und 1 TL [1,5 TL | 2 TL] Zucker* hinzugeben und 1 weitere Min. anbraten. Mit der Gemüsebrühe ablöschen und 1 weitere Min. anbraten, bis die Soße eingedickt ist. Mit Salz* und Pfeffer* abschmecken.",
+        "text": "In der großen Pfanne erneut 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Restliche Zwiebeln und gezupfte Portobello Pilze hinzugeben und 2 – 3 Min. scharf anbraten. Tomatenmark, Paprika-Kreuzkümmel-Mischung und 1 TL [1,5 TL | 2 TL] Zucker* hinzugeben und 1 weitere Min. anbraten. Mit der Gemüsebrühe ablöschen und 1 weitere Min. anbraten, bis die Soße eingedickt ist. Mit Salz* und Pfeffer* abschmecken.",
         "imageUrl": "/images/hellofresh/vegan-carnitas-pulled-portobello-tacos-step-5.jpg"
       },
       {
@@ -10332,7 +11077,14 @@
       "2 Stück Knoblauchzehe",
       "1 Stück Zwiebel",
       "10 g Basilikum",
-      "4 g Gewürzmischung „Hello Buon Appetito“",
+      "1,6 g Tomatenpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,6 g Rosmarin, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,6 g Oregano, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,4 g Basilikum, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,2 g Thymian, getrocknet (für die Tomaten-Kräuter-Mischung)",
+      "0,2 g Zwiebelpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,2 g Knoblauchpulver (für die Tomaten-Kräuter-Mischung)",
+      "0,2 g Chiliflocken (für die Tomaten-Kräuter-Mischung)",
       "4 g Gemüsebrühpulver",
       "390 g braune Linsen",
       "300 g Tomatensugo",
@@ -10346,13 +11098,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Tomaten-Kräuter-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Erhitze reichlich Wasser im Wasserkocher. Zwiebel fein würfeln. Karotte längs halbieren und grob raspeln. Tomaten in 1 cm Würfel schneiden. Basilikumblätter in feine Streifen schneiden. Linsen in ein Sieb gießen und mit Wasser abspülen. In einer großen Pfanne ohne Fettzugabe Pinienkernen 1 – 2 Min. rösten. Aus der Pfanne nehmen und beiseite stellen. In derselben Pfanne 1 EL [1,5 EL | 2 EL] Olivenöl* erhitzen. Die Hälfte vom Knoblauch darein pressen, zusammen mit Zwiebel und Karotte darin 2 – 3 Min. farblos anschwitzen.",
         "imageUrl": "/images/hellofresh/vegane-linsen-bolognese-auf-frischen-linguine-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "Linsen, Tomatensugo, „Hello Buon Appetito“, Gemüsebrühe dazugeben und 1 – 2 weitere Min. anbraten. Mit 150 ml [225 ml | 300 ml] Wasser* ablöschen und kurz köcheln lassen. Mit Salz* und Pfeffer* abschmecken. In einer großen Schüssel Tomatenwürfel, Hälfte der Basilikumblätter, nach Belieben Knoblauch dazu pressen, 1 EL [1,5 EL | 2 EL] Olivenöl*, 1 TL [1,5 TL | 2 TL] Balsamicoessig*, Salz* und Pfeffer* vermengen und kurz marinieren lassen. Tipp: Falls Du keinen frischen Knoblauch magst, halte ihn zurück.",
+        "text": "Linsen, Tomatensugo, Tomaten-Kräuter-Mischung, Gemüsebrühe dazugeben und 1 – 2 weitere Min. anbraten. Mit 150 ml [225 ml | 300 ml] Wasser* ablöschen und kurz köcheln lassen. Mit Salz* und Pfeffer* abschmecken. In einer großen Schüssel Tomatenwürfel, Hälfte der Basilikumblätter, nach Belieben Knoblauch dazu pressen, 1 EL [1,5 EL | 2 EL] Olivenöl*, 1 TL [1,5 TL | 2 TL] Balsamicoessig*, Salz* und Pfeffer* vermengen und kurz marinieren lassen. Tipp: Falls Du keinen frischen Knoblauch magst, halte ihn zurück.",
         "imageUrl": "/images/hellofresh/vegane-linsen-bolognese-auf-frischen-linguine-step-2.jpg"
       },
       {
@@ -10421,7 +11177,12 @@
       "10 g Ingwerpaste (im Kühlbeutel)",
       "10 g Koriander",
       "4 g Madras-Curry-Pulver",
-      "4 g Gewürzmischung „Hello Curry“",
+      "1,2 g Koriandersaat, gemahlen (für die Milde Curry-Mischung)",
+      "1 g Kurkuma, gemahlen (für die Milde Curry-Mischung)",
+      "0,8 g Kreuzkümmel, gemahlen (für die Milde Curry-Mischung)",
+      "0,4 g Bockshornklee, gemahlen (für die Milde Curry-Mischung)",
+      "0,4 g Paprikapulver edelsüß (für die Milde Curry-Mischung)",
+      "0,2 g Muskatnuss, gemahlen (für die Milde Curry-Mischung)",
       "4 g Gemüsebrühpulver",
       "½ Teelöffel Salz",
       "1 Teelöffel Zucker",
@@ -10429,13 +11190,17 @@
     ],
     "instructions": [
       {
+        "title": "Gewürze mischen",
+        "text": "Für die Milde Curry-Mischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
+      {
         "title": "Schritt 1",
         "text": "Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Knoblauch fein reiben. Die Menge von einer Messerspitze beiseitelegen. Zwiebel fein würfeln. Bohnen-Mix durch ein Sieb abgießen und mit Wasser abspülen.",
         "imageUrl": "/images/hellofresh/veganes-dal-makhani-pikantes-bohnen-curry-step-1.jpg"
       },
       {
         "title": "Schritt 2",
-        "text": "In einer großen Pfanne 2 EL [3 EL | 4 EL] pflanzliche Margarine* erhitzen. Zwiebeln darin 3 – 4 Min. anschwitzen. Bohnen, Knoblauch, Ingwerpaste, „Hello Curry“, Madras Curry, 0,5 TL [0,75 TL | 1 TL] Salz*, Pfeffer* und 1 TL [1,5 TL | 2 TL] Zucker* in die Pfanne geben und 1 Min. mitbraten. Mit stückigen Tomaten, Dalsoße und Gemüsebrühe ablöschen. Soße 10 – 15 Min. köcheln lassen.",
+        "text": "In einer großen Pfanne 2 EL [3 EL | 4 EL] pflanzliche Margarine* erhitzen. Zwiebeln darin 3 – 4 Min. anschwitzen. Bohnen, Knoblauch, Ingwerpaste, Milde Curry-Mischung, Madras Curry, 0,5 TL [0,75 TL | 1 TL] Salz*, Pfeffer* und 1 TL [1,5 TL | 2 TL] Zucker* in die Pfanne geben und 1 Min. mitbraten. Mit stückigen Tomaten, Dalsoße und Gemüsebrühe ablöschen. Soße 10 – 15 Min. köcheln lassen.",
         "imageUrl": "/images/hellofresh/veganes-dal-makhani-pikantes-bohnen-curry-step-2.jpg"
       },
       {
@@ -10517,7 +11282,11 @@
       "12 ml Balsamicocreme",
       "4 g Gemüsebrühe",
       "400 g mehligk. Kartoffeln",
-      "5 g Gewürzmischung „Hello Muskat“",
+      "3 g Gemüsebrühpulver (für die Muskat-Gemüsewürze)",
+      "0,8 g Zwiebelpulver (für die Muskat-Gemüsewürze)",
+      "0,5 g Petersilie, getrocknet (für die Muskat-Gemüsewürze)",
+      "0,5 g Knoblauchpulver (für die Muskat-Gemüsewürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Muskat-Gemüsewürze)",
       "10 g Rosmarin/Thymian",
       "2 Stück Karotte",
       "300 ml Wasser",
@@ -10529,6 +11298,10 @@
       "4 g Maisstärke"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Muskat-Gemüsewürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze reichlich Wasser* im Wasserkocher. Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. Karotten schälen, längs vierteln und quer halbieren. Auf ein mit Backpapier belegtes Blech verteilen. Thymianblättchen von den Stängeln streifen und fein hacken. Karotten mit 1 EL [1,5 EL | 2 EL] Öl , der Hälfte vom Thymian, Salz und Pfeffer* mischen und im Ofen 15 – 20 Min. backen, bis die Karotten weich sind.",
@@ -10709,7 +11482,12 @@
       "100 g Sweet Chili Soße",
       "25 g vegane Mayonnaise",
       "16 ml Sriracha Sauce",
-      "2 g Gewürzmischung „Hello Paprika“",
+      "1,1 g Paprikapulver edelsüß (für die Paprikamischung)",
+      "0,3 g Zwiebelpulver (für die Paprikamischung)",
+      "0,2 g Tomatenpulver (für die Paprikamischung)",
+      "0,1 g Knoblauchpulver (für die Paprikamischung)",
+      "0,1 g Schwarzer Pfeffer, gemahlen (für die Paprikamischung)",
+      "0,2 g Salz (für die Paprikamischung)",
       "10 g Sesamsamen",
       "4 g Maisstärke",
       "350 ml Wasser",
@@ -10718,6 +11496,10 @@
       "nach Geschmack Zucker"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Paprikamischung die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "In einen kleinen Topf mit Deckel 350 ml [525 ml | 700 ml] heißes Wasser* füllen. 0,25 TL [0,5 TL | 0,5 TL] Salz* dazugeben und aufkochen lassen. Reis zugeben und bei niedriger Hitze 12 Min. abgedeckt köcheln lassen, bis das Wasser* aufgesaugt ist.",
@@ -10740,7 +11522,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "Vegane Filets in Streifen schneiden. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Filetstreifen darin 4 – 6 Min. rundherum goldbraun anbraten. Maisstärke und „Hello Paprika“ darüber verteilen und 30 Sek. weiterbraten. Mit 2 EL vom Sweet-Chili-Dip und 50 ml [75 ml | 100 ml] Wasser* ablöschen und kurz einköcheln lassen.",
+        "text": "Vegane Filets in Streifen schneiden. In einer großen Pfanne 1 EL [1,5 EL | 2 EL] Öl* erhitzen. Filetstreifen darin 4 – 6 Min. rundherum goldbraun anbraten. Maisstärke und Paprikamischung darüber verteilen und 30 Sek. weiterbraten. Mit 2 EL vom Sweet-Chili-Dip und 50 ml [75 ml | 100 ml] Wasser* ablöschen und kurz einköcheln lassen.",
         "imageUrl": "/images/hellofresh/veganes-bang-bang-chicken-step-5.jpg"
       },
       {
@@ -10882,7 +11664,13 @@
       "10 g Dill/Schnittlauch",
       "25 g Semmelbrösel",
       "75 g Naturjoghurt",
-      "4 g Hello Umami",
+      "1,2 g Getrocknete Steinpilze, gemahlen (für die Pilz-Tomaten-Würze)",
+      "0,8 g Tomatenpulver (für die Pilz-Tomaten-Würze)",
+      "0,4 g Zwiebelpulver (für die Pilz-Tomaten-Würze)",
+      "0,4 g Knoblauchpulver (für die Pilz-Tomaten-Würze)",
+      "0,4 g Sumach (für die Pilz-Tomaten-Würze)",
+      "0,4 g Paprikapulver geräuchert (für die Pilz-Tomaten-Würze)",
+      "0,4 g Salz (für die Pilz-Tomaten-Würze)",
       "10 ml mittelscharfer Senf",
       "2 Esslöffel Öl",
       "1 Teelöffel Salz",
@@ -10890,6 +11678,10 @@
       "2 Teelöffel Mehl"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Pilz-Tomaten-Würze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Kräuter fein hacken. Zitrone vierteln. Gurke längs halbieren und in dünne Halbmonde schneiden. Romanasalat in 2 cm Streifen schneiden. Auf einem weiteren Schneidebrett Fisch in 1 cm Würfel schneiden.",
@@ -10902,7 +11694,7 @@
       },
       {
         "title": "Schritt 3",
-        "text": "In einer großen Schüssel Fischwürfel zusammen mit 2 TL [3 TL I 4 TL] Mehl*, 0,5 TL [0,75 TL I 1 TL] Salz*, Hälfte der Kräuter, Senf, „Hello Umami“ und der Hälfte der Semmelbrösel in eine große Schüssel geben. Fischstücke ca. 1 Min. richtig gut mit den Restliche Semmelbrösel auf einen Teller geben, aus der Masse 2 [3 | 4] flache Bouletten formen und diese in den restlichen Semmelbröseln wälzen und diese andrücken.",
+        "text": "In einer großen Schüssel Fischwürfel zusammen mit 2 TL [3 TL I 4 TL] Mehl*, 0,5 TL [0,75 TL I 1 TL] Salz*, Hälfte der Kräuter, Senf, Pilz-Tomaten-Würze und der Hälfte der Semmelbrösel in eine große Schüssel geben. Fischstücke ca. 1 Min. richtig gut mit den Restliche Semmelbrösel auf einen Teller geben, aus der Masse 2 [3 | 4] flache Bouletten formen und diese in den restlichen Semmelbröseln wälzen und diese andrücken.",
         "imageUrl": "/images/hellofresh/wurzige-fischboulette-in-krauterpanade-step-3.jpg"
       },
       {
@@ -11066,7 +11858,12 @@
     ],
     "ingredients": [
       "600 g Kartoffeln (Drillinge)",
-      "4 g Gewürzmischung „Hello Patatas“",
+      "1,6 g Paprikapulver edelsüß (für die Kartoffelwürze)",
+      "0,8 g Zwiebelpulver (für die Kartoffelwürze)",
+      "0,6 g Kreuzkümmel, gemahlen (für die Kartoffelwürze)",
+      "0,4 g Kurkuma, gemahlen (für die Kartoffelwürze)",
+      "0,2 g Muskatnuss, gemahlen (für die Kartoffelwürze)",
+      "0,4 g Salz (für die Kartoffelwürze)",
       "160 g würzige Dalsoße",
       "4 g Gemüsebrühpulver",
       "1 Stück Fenchelknolle",
@@ -11083,6 +11880,10 @@
       "400 ml Wasser"
     ],
     "instructions": [
+      {
+        "title": "Gewürze mischen",
+        "text": "Für die Kartoffelwürze die in der Zutatenliste markierten Zutaten vermischen."
+      },
       {
         "title": "Schritt 1",
         "text": "Erhitze 1000 ml [1500 ml | 2000 ml] Wasser im Wasserkocher. Heize den Backofen auf 220 °C Ober-/Unterhitze (200 °C Umluft) vor. In einen großen Topf mit Deckel 1000 ml [1500 ml | 2000 ml] heißes Wasser* geben, 1 TL [1,5 TL | 2 TL] und aufkochen lassen. Gewaschene Drillinge darin 18 – 22 Min. weich garen. Danach durch ein Sieb abgießen.",
@@ -11105,7 +11906,7 @@
       },
       {
         "title": "Schritt 5",
-        "text": "Ofen auf die Grillfunktion umstellen. Kartoffeln neben den Fenchel auf das Backblech geben und mithilfe eines Topfdeckels leicht andrücken, sodass sie aufplatzen. Tipp: Wenn du für 3 oder 4 Personen kochst, benutze 2 Backbleche. Smashed Potatoes mit „Hello Patatas“, 1 EL [1,5 EL | 2 EL] Olivenöl*, Salz* und Pfeffer* würzen und im oberen Drittel des Ofens 5 Min. knusprig backen.",
+        "text": "Ofen auf die Grillfunktion umstellen. Kartoffeln neben den Fenchel auf das Backblech geben und mithilfe eines Topfdeckels leicht andrücken, sodass sie aufplatzen. Tipp: Wenn du für 3 oder 4 Personen kochst, benutze 2 Backbleche. Smashed Potatoes mit Kartoffelwürze, 1 EL [1,5 EL | 2 EL] Olivenöl*, Salz* und Pfeffer* würzen und im oberen Drittel des Ofens 5 Min. knusprig backen.",
         "imageUrl": "/images/hellofresh/wurziges-dal-curry-mit-smashed-potatoes-step-5.jpg"
       },
       {
