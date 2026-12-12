@@ -4155,16 +4155,6 @@ function RecipeDetail({
                 <button type="button" className="recipe-secondary-action" onClick={back}>
                   Zurück
                 </button>
-                {recipe.sourceUrl && (
-                  <a
-                    className="recipe-secondary-action link-button"
-                    href={recipe.sourceUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    Original öffnen
-                  </a>
-                )}
                 {recipe.sourceUrl && !isDemo && (
                   <button type="button" className="recipe-secondary-action" onClick={() => importRecipe(recipe)}>
                     <DownloadCloud size={18} /> Neu importieren

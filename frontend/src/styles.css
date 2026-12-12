@@ -6110,7 +6110,6 @@ button.tiny {
 }
 
 .recipe-actions-grid button,
-.recipe-actions-grid .link-button,
 .recipe-actions-card > button {
   width: 100%;
   min-height: 44px;
